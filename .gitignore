@@ -233,3 +233,5 @@ data/clean/greenery_progress.csv
 
 # Large raster datasets
 *.tif
+
+transportation/alternative_route_checkpoints/
