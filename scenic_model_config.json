@@ -1,0 +1,43 @@
+{
+  "version": "1.2-scenic-destinations",
+  "purpose": "Rank measured park landscape potential, not verified skyline visibility or beauty ratings.",
+  "weights": {
+    "vegetation": 0.3,
+    "landscape_mix": 0.2,
+    "terrain": 0.2,
+    "designed_features": 0.2,
+    "nature_trails": 0.1
+  },
+  "thresholds": {
+    "vegetation_full": 0.8,
+    "terrain_full_m": 20,
+    "monuments_full": 3,
+    "trail_full_m": 1000,
+    "min_raster_coverage": 0.8,
+    "min_raster_cells": 50,
+    "min_elevation_samples": 5
+  },
+  "eligible_types": [
+    "Neighborhood Park",
+    "Community Park",
+    "Flagship Park",
+    "Nature Area",
+    "Historic House Park",
+    "Waterfront Facility",
+    "Buildings/Institutions",
+    "Parkway",
+    "Mall",
+    "Triangle/Plaza",
+    "Garden"
+  ],
+  "notes": [
+    "Weights are explicit project assumptions, not learned coefficients.",
+    "No editorial park list, photograph, park name, or manual view tag is a scoring input.",
+    "No acreage term: canopy and landscape mix use proportions; counts and lengths saturate.",
+    "A missing mapped feature means no evidence in this source, not confirmed absence.",
+    "External park lists are diagnostic benchmarks, not training labels or a claim of accuracy.",
+    "Official scenic-landmark overlap meeting the existing 5% threshold qualifies a destination regardless of property category; access and land-cover checks still apply.",
+    "Waterfronts, gardens, plazas and parkways are in scope. Landscape score is a review aid, not a publication cutoff; source-supported scenery can qualify independently. Land-cover completeness and public-access checks remain in force for scored candidates."
+  ],
+  "include_designated_landscapes": true
+}

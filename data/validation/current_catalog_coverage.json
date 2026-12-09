@@ -1,0 +1,12 @@
+{
+  "checked_on": "2026-12-04",
+  "source": "https://www.timeout.com/newyork/attractions/best-nyc-parks",
+  "matched": 12,
+  "total": 15,
+  "missing": [
+    "Washington Square Park",
+    "Hudson River Park",
+    "Fort Greene Park"
+  ],
+  "limitation": "General best-parks list, not a scenic-quality ground truth. Previously consulted during development; not held-out validation."
+}

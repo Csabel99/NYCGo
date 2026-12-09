@@ -1,0 +1,615 @@
+[
+  {
+    "park_id": "B010",
+    "park_name": "Brooklyn Botanic Garden",
+    "data_score": 63.44,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Brooklyn Botanic Garden \u2014 Japanese Hill-and-Pond Garden",
+        "url": "https://www.bbg.org/collections/gardens/japanese_garden",
+        "evidence": "The operator documents the pond, hills, bridges, pavilion and planting."
+      }
+    ]
+  },
+  {
+    "park_id": "B029",
+    "park_name": "Eastern Parkway",
+    "data_score": 67.24,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Eastern Parkway \u2014 official landscape information",
+        "url": "https://www.nyc.gov/assets/planning/download/pdf/plans/transportation/epx_part2.pdf",
+        "evidence": "Tree-lined pedestrian malls run alongside this historic Brooklyn parkway."
+      },
+      {
+        "title": "NYC Open Data \u2014 Scenic Landmarks",
+        "url": "https://data.cityofnewyork.us/Housing-Development/Scenic-Landmarks/qexa-qpj6",
+        "evidence": "Official designation; matched to this destination and borough."
+      }
+    ]
+  },
+  {
+    "park_id": "B032",
+    "park_name": "Fort Greene Park",
+    "data_score": 76.88,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Fort Greene Park Conservancy",
+        "url": "https://www.fortgreenepark.org/park-map",
+        "evidence": "Rolling hills, meadows and a memorial landscape offer varied park scenes."
+      }
+    ]
+  },
+  {
+    "park_id": "B047",
+    "park_name": "Highland Park",
+    "data_score": 78.0,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "B035",
+    "park_name": "John Paul Jones Park",
+    "data_score": 62.63,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "B057",
+    "park_name": "Marine Park",
+    "data_score": 61.65,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Marine Park",
+        "url": "https://nycgovparks.org/parks/marine-park",
+        "evidence": "NYC Parks describes the Salt Marsh Nature Center and the public nature trail for observing the park\u2019s coastal habitat."
+      }
+    ]
+  },
+  {
+    "park_id": "B065",
+    "park_name": "Ocean Parkway Malls",
+    "data_score": 68.22,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Ocean Parkway Malls \u2014 official landscape information",
+        "url": "https://nycgovparks.org/parks/ocean-parkway-malls/history",
+        "evidence": "Tree-lined malls and paths follow the historic parkway through Brooklyn."
+      },
+      {
+        "title": "NYC Open Data \u2014 Scenic Landmarks",
+        "url": "https://data.cityofnewyork.us/Housing-Development/Scenic-Landmarks/qexa-qpj6",
+        "evidence": "Official designation; matched to this destination and borough."
+      }
+    ]
+  },
+  {
+    "park_id": "B073",
+    "park_name": "Prospect Park",
+    "data_score": 94.79,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Brooklyn/Queens Greenway Guide, page 21",
+        "url": "https://www.nycgovparks.org/sub_things_to_do/facilities/images/Brooklyn_Queens_Greenway_Guide.pdf#page=22",
+        "evidence": "The guide describes Prospect Lake and illustrates fall colors reflected in the lake. Used for landscape evidence only, not current road rules or visitor hours."
+      }
+    ]
+  },
+  {
+    "park_id": "M010",
+    "park_name": "Central Park",
+    "data_score": 94.06,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Central Park Conservancy \u2014 Bow Bridge",
+        "url": "https://www.centralparknyc.org/locations/bow-bridge",
+        "evidence": "The park's managing conservancy documents expansive views of the Lake and surrounding landscape from Bow Bridge."
+      },
+      {
+        "title": "Central Park Conservancy \u2014 Bow Bridge Boat Landing",
+        "url": "https://www.centralparknyc.org/locations/bow-bridge-boat-landing",
+        "evidence": "The landing provides views of Bow Bridge and the eastern side of the Lake."
+      }
+    ]
+  },
+  {
+    "park_id": "M029",
+    "park_name": "Fort Tryon Park",
+    "data_score": 86.53,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Fort Tryon Park",
+        "url": "https://nycgovparks.org/parks/forttryonpark",
+        "evidence": "NYC Parks documents Hudson River and Palisades views, gardens and park pathways."
+      },
+      {
+        "title": "NYC Parks \u2014 Before They Were Parks",
+        "url": "https://nycgovparks.org/about/history/before-they-were-parks/manhattan",
+        "evidence": "The Fort Tryon section identifies high points in Manhattan with views."
+      }
+    ]
+  },
+  {
+    "park_id": "M028",
+    "park_name": "Fort Washington Park",
+    "data_score": 80.56,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Fort Washington Park",
+        "url": "https://nycgovparks.org/parks/fort-washington-park",
+        "evidence": "NYC Parks describes views of the Hudson River, New Jersey Palisades and George Washington Bridge, and identifies the Little Red Lighthouse."
+      }
+    ]
+  },
+  {
+    "park_id": "M037",
+    "park_name": "Highbridge Park",
+    "data_score": 85.98,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "New York Restoration Project \u2014 Highbridge Park",
+        "url": "https://www.nyrp.org/en/gardens-and-parks/highbridge-park/",
+        "evidence": "The park\u2019s maintenance partner describes elevated Harlem River views, the public pedestrian High Bridge and the historic Highbridge Tower."
+      }
+    ]
+  },
+  {
+    "park_id": "M042",
+    "park_name": "Inwood Hill Park",
+    "data_score": 78.79,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Inwood Hill trail guide",
+        "url": "https://www.nycgovparks.org/pagefiles/107/Inwood-Hill-Park-Trail-Guide__57d30fccacf4d.pdf",
+        "evidence": "The official trail guide identifies Hudson and Palisades views after the blue trail incline."
+      }
+    ]
+  },
+  {
+    "park_id": "M043",
+    "park_name": "Isham Park",
+    "data_score": 81.48,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Scenery and visitor information",
+        "url": "https://forttryonpark.org/sites/isham-park/",
+        "evidence": "A hillside landscape with open lawns, mature trees and exposed rock."
+      },
+      {
+        "title": "Photo location and depicted landscape",
+        "url": "https://commons.wikimedia.org/wiki/File:Ishamparkapril2010.JPG",
+        "evidence": "Isham Park in April, 2010"
+      }
+    ]
+  },
+  {
+    "park_id": "M048",
+    "park_name": "Joan Of Arc Park",
+    "data_score": 63.6,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "M056",
+    "park_name": "Morningside Park",
+    "data_score": 79.6,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Friends of Morningside Park",
+        "url": "https://www.morningsidepark.org/history-of-the-park",
+        "evidence": "A pond and rocky landscape bring a quieter scene to the park."
+      }
+    ]
+  },
+  {
+    "park_id": "M071",
+    "park_name": "Riverside Park",
+    "data_score": 91.13,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/riversidepark",
+        "evidence": "NYC Parks describes the Hudson waterfront, terraced landscape and shoreline promenade."
+      }
+    ]
+  },
+  {
+    "park_id": "Q001",
+    "park_name": "Alley Pond Park",
+    "data_score": 81.6,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Scenery and visitor information",
+        "url": "https://www.alleypond.org/mission--history.html",
+        "evidence": "Woodlands, ponds and tidal wetlands create a varied natural landscape in Queens."
+      },
+      {
+        "title": "Photo location and depicted landscape",
+        "url": "https://commons.wikimedia.org/wiki/File:Alley_Pond_Environmental_Center_(518527029).jpg",
+        "evidence": "Alley Pond Environmental Center\n\n\"Dedicated to establishing an awareness, understanding and appreciation of the environment and the responsibilities associated with preserving the environment in an urban setting.\""
+      }
+    ]
+  },
+  {
+    "park_id": "Q052",
+    "park_name": "Captain Tilly Park",
+    "data_score": 67.84,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Captain Tilly Park",
+        "url": "https://nycgovparks.org/parks/captain-tilly-park",
+        "evidence": "NYC Parks describes the woodland setting and Goose Pond."
+      }
+    ]
+  },
+  {
+    "park_id": "Q135",
+    "park_name": "Cross Island Parkway",
+    "data_score": 72.91,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "Q021",
+    "park_name": "Cunningham Park",
+    "data_score": 69.97,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": [
+      {
+        "title": "Friends of Cunningham Park",
+        "url": "https://www.friendsofcunninghampark.org/sample-page-2/nature/",
+        "evidence": "Explore forest paths and seasonal kettle ponds."
+      }
+    ]
+  },
+  {
+    "park_id": "Q099",
+    "park_name": "Flushing Meadows Corona Park",
+    "data_score": 73.21,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Unisphere",
+        "url": "https://nycgovparks.org/parks/flushing-meadows-corona-park/highlights/12761",
+        "evidence": "NYC Parks identifies the Unisphere as the landmark centerpiece in the northern half of the park, surrounded by radial paths and a fountain."
+      }
+    ]
+  },
+  {
+    "park_id": "Q015",
+    "park_name": "Forest Park",
+    "data_score": 87.73,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Forest Park Trust",
+        "url": "https://theforestparktrust.squarespace.com/forest-park",
+        "evidence": "Walk through woodland and around Strack Pond."
+      }
+    ]
+  },
+  {
+    "park_id": "Q458",
+    "park_name": "Fort Totten Park",
+    "data_score": 62.89,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 2004\u20132005 report",
+        "url": "https://www.nycgovparks.org/download/biennialReport/parks_biennial_report_2004-2005.pdf#page=9",
+        "evidence": "The NYC Parks report describes public park pathways with East River views. Used for landscape evidence, not current hours."
+      },
+      {
+        "title": "NYC Parks \u2014 Fort Totten",
+        "url": "https://nycgovparks.org/parks/fort-totten-park",
+        "evidence": "The park page confirms the preserved Civil War fortress, historic buildings and visitor center."
+      }
+    ]
+  },
+  {
+    "park_id": "Q126",
+    "park_name": "Francis Lewis Park",
+    "data_score": 62.47,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "Q084",
+    "park_name": "Grand Central Parkway",
+    "data_score": 63.54,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "Q300",
+    "park_name": "Kissena Corridor Park",
+    "data_score": 63.99,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "Q024",
+    "park_name": "Kissena Park",
+    "data_score": 83.22,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/kissena-park",
+        "evidence": "The park page describes the lake flanked by willows and shade trees."
+      }
+    ]
+  },
+  {
+    "park_id": "Q452",
+    "park_name": "Udalls Park Preserve",
+    "data_score": 68.6,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R129",
+    "park_name": "Blood Root Valley",
+    "data_score": 64.09,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R005",
+    "park_name": "Clove Lakes Park",
+    "data_score": 91.79,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Clove Lakes Park",
+        "url": "https://nycgovparks.org/parks/CloveLakesPark",
+        "evidence": "NYC Parks describes the park's lakes, ponds, rock outcrops and scenic walks."
+      }
+    ]
+  },
+  {
+    "park_id": "R006",
+    "park_name": "Conference House Park",
+    "data_score": 77.78,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/conferencehousepark",
+        "evidence": "The official park description documents Raritan Bay views and historic houses."
+      },
+      {
+        "title": "Conference House Pavilion \u2014 project architect",
+        "url": "https://www.sageandcoombe.com/projects/conference-house-pavilion/",
+        "evidence": "The architect documents the replacement pavilion. The historical 2012 photo in this app shows the former structure, not the current design."
+      }
+    ]
+  },
+  {
+    "park_id": "R017",
+    "park_name": "Freshkills Park",
+    "data_score": 63.76,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R169",
+    "park_name": "Goodhue Park",
+    "data_score": 70.84,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R011",
+    "park_name": "Hero Park",
+    "data_score": 68.24,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R088",
+    "park_name": "High Rock Park",
+    "data_score": 69.97,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": [
+      {
+        "title": "Greenbelt Conservancy",
+        "url": "https://sigreenbelt.org/landmarks/high-rock-park/",
+        "evidence": "Woodland paths connect ponds and wetlands."
+      }
+    ]
+  },
+  {
+    "park_id": "R013",
+    "park_name": "LaTourette Park & Golf Course",
+    "data_score": 73.04,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R149",
+    "park_name": "Ocean Breeze Park",
+    "data_score": 64.01,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R065",
+    "park_name": "Richmond Parkway",
+    "data_score": 69.43,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R022",
+    "park_name": "Silver Lake Park",
+    "data_score": 72.98,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R116",
+    "park_name": "Snug Harbor Cultural Center",
+    "data_score": 79.91,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "Snug Harbor",
+        "url": "https://snug-harbor.org/things-to-do/outdoor-exploration/chinese-scholars-garden/",
+        "evidence": "Garden pavilions, stonework and water create intimate views."
+      },
+      {
+        "title": "Snug Harbor \u2014 Public Gardens",
+        "url": "https://snug-harbor.org/things-to-do/outdoor-exploration/public-gardens/",
+        "evidence": "The operator documents the public garden collection, including the Herb Garden."
+      }
+    ]
+  },
+  {
+    "park_id": "R047",
+    "park_name": "Willowbrook Parkway",
+    "data_score": 65.74,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "R031",
+    "park_name": "Wolfe's Pond Park",
+    "data_score": 64.74,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks \u2014 Wolfe\u2019s Pond natural-area guide",
+        "url": "https://www.nycgovparks.org/sub_about/parks_divisions/nrg/documents/NRG_Publication_Wolfes_Pond_Park_Staten_Island_A_Guide_to_the_Natural_Areas.pdf",
+        "evidence": "The official natural-area guide documents the pond-edge trail, woodland and bay landscape."
+      }
+    ]
+  },
+  {
+    "park_id": "X002",
+    "park_name": "Bronx Park",
+    "data_score": 76.68,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "X004",
+    "park_name": "Bronx River Parkway",
+    "data_score": 81.91,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "X080",
+    "park_name": "Henry Hudson Park",
+    "data_score": 63.71,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "X033",
+    "park_name": "Mosholu Parkway",
+    "data_score": 66.13,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "X039",
+    "park_name": "Pelham Bay Park",
+    "data_score": 87.4,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/pelham-bay-park",
+        "evidence": "NYC Parks describes the Long Island Sound shoreline and Orchard Beach."
+      }
+    ]
+  },
+  {
+    "park_id": "X003",
+    "park_name": "Pelham Parkway",
+    "data_score": 75.21,
+    "published": false,
+    "status": "Pending scenery/photo review; not a judgment that the park is unattractive",
+    "sources": []
+  },
+  {
+    "park_id": "X092",
+    "park_name": "Van Cortlandt Park",
+    "data_score": 91.47,
+    "published": true,
+    "status": "Source-supported scenery and credited photo",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/VanCortlandtPark",
+        "evidence": "The official park description identifies the freshwater lake and forested landscape."
+      }
+    ]
+  }
+]

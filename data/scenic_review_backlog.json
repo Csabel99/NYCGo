@@ -1,0 +1,51 @@
+[
+  {
+    "park_name": "Freshkills Park",
+    "status": "pending_review",
+    "reason": "North Park has official wetland-view evidence, but the licensed photos found were historical or from other sections. Need a current North Park photo and precise public-access context.",
+    "source_url": "https://freshkillspark.org/design-construction/north-park-phase-1",
+    "checked_on": "2026-12-04"
+  },
+  {
+    "park_name": "Silver Lake Park",
+    "status": "pending_review",
+    "reason": "Need a suitable licensed photo of the Staten Island reservoir. Searches returned similarly named lakes elsewhere and event photos.",
+    "source_url": "https://storymaps.arcgis.com/stories/916b995ed91040e99dab72964fa2a188",
+    "checked_on": "2026-12-04"
+  },
+  {
+    "park_name": "Hermon A. MacNeil Park",
+    "status": "pending_review",
+    "reason": "Waterfront evidence found; a suitable scenic photo with verified rights is still needed.",
+    "source_url": "https://coastalpreservation.org/the-parks/macneil-park/",
+    "checked_on": "2026-12-04"
+  },
+  {
+    "park_name": "Francis Lewis Park",
+    "status": "pending_review",
+    "reason": "Need a better scenic photo and direct park-operator view evidence for specific view tags.",
+    "source_url": "https://nycgovparks.org/parks/francis-lewis-park",
+    "checked_on": "2026-12-04"
+  },
+  {
+    "park_name": "Socrates Sculpture Park",
+    "status": "pending_review",
+    "reason": "Check waterfront construction and access before promising its river views; operator reports seawall work.",
+    "source_url": "https://socratessculpturepark.org/ar/a-communal-creative-act/",
+    "checked_on": "2026-12-04"
+  },
+  {
+    "park_name": "Alley Pond Park",
+    "status": "pending_review",
+    "reason": "Reliable pond and wetland evidence found, but the reviewed photos mainly show woodland trails; find a matching scenic outlook photo.",
+    "source_url": "https://lispartnership.org/2012/10/alley-pond/",
+    "checked_on": "2026-12-04"
+  },
+  {
+    "park_name": "Forest Park",
+    "status": "pending_review",
+    "reason": "Strack Pond evidence found; still needs a verified scenic photograph of the pond rather than unrelated forest or event images.",
+    "source_url": "https://nycbirdalliance.org/events-birding/birding-resources/birding-in-nyc/birding-in-queens/forest-park",
+    "checked_on": "2026-12-04"
+  }
+]

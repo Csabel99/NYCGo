@@ -1,0 +1,667 @@
+{
+  "id": "9uxf-ng6q",
+  "name": "NYC Planimetric Database: Elevation Points",
+  "assetType": "dataset",
+  "attribution": "Office of Technology and Innovation (OTI)",
+  "averageRating": 0,
+  "category": "Transportation",
+  "createdAt": 1457991865,
+  "description": "Elevation points were captured for all building footprint features.\t\t\t\r\nPlease see the following link for additional documentation- https://github.com/CityOfNewYork/nyc-planimetrics/blob/master/Capture_Rules.md.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 2942,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "indexUpdatedAt": 1536767564,
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 18874301,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationGroup": 8967843,
+  "publicationStage": "published",
+  "rowClass": "",
+  "rowsUpdatedAt": 1713991847,
+  "tableId": 8967843,
+  "totalTimesRated": 0,
+  "viewCount": 3737,
+  "viewLastModified": 1765382465,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1458066407,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 6177557,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1458066407,
+      "targetAudience": "public",
+      "workflowId": 2285,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "failureCount": 0,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "5fuc-pqz2",
+        "displayName": "NYC OpenData"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 246831318,
+      "name": "the_geom",
+      "dataTypeName": "point",
+      "description": "Geometry field used for mapping. Geometry Type: Point",
+      "fieldName": "the_geom",
+      "position": 1,
+      "renderTypeName": "point",
+      "tableColumnId": 35009920,
+      "cachedContents": {
+        "non_null": "1471855",
+        "null": "0",
+        "top": [
+          {
+            "item": {
+              "coordinates": [
+                -74.01262659758154,
+                40.71573701582747
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01607158329202,
+                40.713915816637616
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00087091378288,
+                40.715934669058704
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01220840819254,
+                40.715821932222745
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01001451656552,
+                40.71568435419674
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01078059448162,
+                40.715883554415285
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00705075895338,
+                40.71569250555442
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00548634212538,
+                40.71567271917759
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01489150003215,
+                40.715629534891065
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01476745183739,
+                40.71588483832014
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01066068628296,
+                40.71564894304219
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01014164314759,
+                40.7157249380698
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00844318150203,
+                40.715729850568735
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00860179883708,
+                40.71576093704709
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00587854127399,
+                40.7158152073647
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00658808850109,
+                40.715649637155266
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.007634210038,
+                40.71566920456109
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00545478383684,
+                40.715740213919624
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.00027310909864,
+                40.715630498584574
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          },
+          {
+            "item": {
+              "coordinates": [
+                -74.01532825350516,
+                40.70361959324842
+              ],
+              "type": "Point"
+            },
+            "count": "2"
+          }
+        ],
+        "count": "1471855",
+        "cardinality": "1470440"
+      },
+      "format": {}
+    },
+    {
+      "id": 246831316,
+      "name": "FEAT_CODE",
+      "dataTypeName": "number",
+      "description": "Feature Code Indicates the type of feature.",
+      "fieldName": "feat_code",
+      "position": 2,
+      "renderTypeName": "number",
+      "tableColumnId": 35009918,
+      "cachedContents": {
+        "largest": "3020",
+        "non_null": "1471855",
+        "null": "0",
+        "top": [
+          {
+            "item": "3020",
+            "count": "1083243"
+          },
+          {
+            "item": "3000",
+            "count": "387566"
+          },
+          {
+            "item": "3010",
+            "count": "1046"
+          }
+        ],
+        "smallest": "3000",
+        "count": "1471855",
+        "cardinality": "3"
+      },
+      "format": {}
+    },
+    {
+      "id": 246831317,
+      "name": "ELEVATION",
+      "dataTypeName": "number",
+      "description": "Elevation of the highest portion of the roof of a building, excluding antennas and roof fixtures such as air conditioning (AC), elevator shafts, chimneys, etc.",
+      "fieldName": "elevation",
+      "position": 3,
+      "renderTypeName": "number",
+      "tableColumnId": 35009919,
+      "cachedContents": {
+        "largest": "1626.01340011",
+        "non_null": "1471855",
+        "null": "0",
+        "top": [
+          {
+            "item": "53.99",
+            "count": "165"
+          },
+          {
+            "item": "42.0",
+            "count": "147"
+          },
+          {
+            "item": "50.0",
+            "count": "140"
+          },
+          {
+            "item": "46.97",
+            "count": "139"
+          },
+          {
+            "item": "39.77",
+            "count": "139"
+          },
+          {
+            "item": "61.83",
+            "count": "138"
+          },
+          {
+            "item": "42.85",
+            "count": "135"
+          },
+          {
+            "item": "49.64",
+            "count": "135"
+          },
+          {
+            "item": "47.96",
+            "count": "134"
+          },
+          {
+            "item": "59.11",
+            "count": "133"
+          },
+          {
+            "item": "58.97",
+            "count": "132"
+          },
+          {
+            "item": "53.92",
+            "count": "130"
+          },
+          {
+            "item": "60.33",
+            "count": "129"
+          },
+          {
+            "item": "60.22",
+            "count": "128"
+          },
+          {
+            "item": "48.85",
+            "count": "126"
+          },
+          {
+            "item": "52.07",
+            "count": "126"
+          },
+          {
+            "item": "62.38",
+            "count": "126"
+          },
+          {
+            "item": "43.38",
+            "count": "126"
+          },
+          {
+            "item": "48.7",
+            "count": "125"
+          },
+          {
+            "item": "55.79",
+            "count": "125"
+          }
+        ],
+        "smallest": "-14.1257",
+        "count": "1471855",
+        "cardinality": "652793"
+      },
+      "format": {}
+    },
+    {
+      "id": 246831319,
+      "name": "SOURCE_ID",
+      "dataTypeName": "number",
+      "description": "Unique feature Identification Number.",
+      "fieldName": "source_id",
+      "position": 4,
+      "renderTypeName": "number",
+      "tableColumnId": 35009921,
+      "cachedContents": {
+        "largest": "21302008822.0",
+        "non_null": "1471855",
+        "null": "0",
+        "top": [
+          {
+            "item": "0.0",
+            "count": "65667"
+          },
+          {
+            "item": "20302069134.0",
+            "count": "3"
+          },
+          {
+            "item": "2300005277.0",
+            "count": "2"
+          },
+          {
+            "item": "2300001308.0",
+            "count": "2"
+          },
+          {
+            "item": "2300002356.0",
+            "count": "2"
+          },
+          {
+            "item": "2300004822.0",
+            "count": "2"
+          },
+          {
+            "item": "2300000094.0",
+            "count": "2"
+          },
+          {
+            "item": "1300022982.0",
+            "count": "2"
+          },
+          {
+            "item": "2300000909.0",
+            "count": "2"
+          },
+          {
+            "item": "2300000938.0",
+            "count": "2"
+          },
+          {
+            "item": "2300001467.0",
+            "count": "2"
+          },
+          {
+            "item": "2300001611.0",
+            "count": "2"
+          },
+          {
+            "item": "2300002743.0",
+            "count": "2"
+          },
+          {
+            "item": "2300003791.0",
+            "count": "2"
+          },
+          {
+            "item": "1301480408.0",
+            "count": "2"
+          },
+          {
+            "item": "2300000100",
+            "count": "2"
+          },
+          {
+            "item": "1301480409.0",
+            "count": "2"
+          },
+          {
+            "item": "2300000014.0",
+            "count": "2"
+          },
+          {
+            "item": "2300000762.0",
+            "count": "2"
+          },
+          {
+            "item": "2300001406.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "1471855",
+        "cardinality": "1404887"
+      },
+      "format": {}
+    },
+    {
+      "id": 246831320,
+      "name": "SUB_CODE",
+      "dataTypeName": "number",
+      "description": "Sub Feature Code (where applicable) indicates a subset of features within a given \u201cFeature_Code\u201d set.",
+      "fieldName": "sub_code",
+      "position": 5,
+      "renderTypeName": "number",
+      "tableColumnId": 35009922,
+      "cachedContents": {
+        "largest": "302000",
+        "non_null": "1471855",
+        "null": "0",
+        "top": [
+          {
+            "item": "302000",
+            "count": "1083243"
+          },
+          {
+            "item": "300000",
+            "count": "376133"
+          },
+          {
+            "item": "300020",
+            "count": "11433"
+          },
+          {
+            "item": "301000",
+            "count": "1046"
+          }
+        ],
+        "smallest": "300000",
+        "count": "1471855",
+        "cardinality": "4"
+      },
+      "format": {}
+    },
+    {
+      "id": 246831321,
+      "name": "STATUS",
+      "dataTypeName": "text",
+      "description": "Field indicating the feature status as it fits into one of the following categories:    a) Newly collected in 2022 - feature captured for the first time during the 2022 planimetrics update project.    b) Feature has changed in 2022 collection - feature existed previously but has been updated during the 2022 planimetrics update project.    c) No change in 2022 collection - feature is unchanged from the source planimetrics database.",
+      "fieldName": "status",
+      "position": 6,
+      "renderTypeName": "text",
+      "tableColumnId": 35009923,
+      "cachedContents": {
+        "largest": "Unchanged",
+        "non_null": "1471855",
+        "null": "0",
+        "top": [
+          {
+            "item": "Unchanged",
+            "count": "1405707"
+          },
+          {
+            "item": "New",
+            "count": "66148"
+          }
+        ],
+        "smallest": "New",
+        "count": "1471855",
+        "cardinality": "2"
+      },
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "metadata": {
+    "rdfSubject": "0",
+    "rdfClass": "",
+    "attachments": [
+      {
+        "filename": "Elevation_Points_Data_Dictionary.xlsx",
+        "assetId": "73e9030d-dd3d-47f5-968d-6ff08554ffea",
+        "name": "Elevation_Points_Data_Dictionary.xlsx"
+      },
+      {
+        "filename": "NYC_Planimetrics_2022.gdb.zip",
+        "assetId": "89382ce6-0656-46c6-a26b-c6445047e41d",
+        "name": "NYC_Planimetrics_2022.gdb.zip"
+      },
+      {
+        "filename": "NYC_Planimetrics_Historical_Data 2000-2016.zip",
+        "assetId": "7bd38751-cb43-4ffb-863b-8bc3ca95bacd",
+        "name": "NYC_Planimetrics_Historical_Data 2000-2016.zip"
+      }
+    ],
+    "custom_fields": {
+      "Update": {
+        "Automation": "No",
+        "Date Made Public": "3/15/2016",
+        "Update Frequency": "As needed"
+      },
+      "Dataset Information": {
+        "Agency": "Office of Technology and Innovation (OTI)"
+      }
+    },
+    "rowLabel": "Location of the elevation point",
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "planimetrics",
+    "elevation"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

@@ -1,0 +1,494 @@
+station_id,complex_id,station_name,borough,latitude,longitude,ada,ada_northbound,ada_southbound,ada_notes,routes
+1,1,Astoria-Ditmars Blvd,Queens,40.775036,-73.912034,0,0,0,,N W
+2,2,Astoria Blvd,Queens,40.770258,-73.917843,1,1,1,,N W
+3,3,30 Av,Queens,40.766779,-73.921479,0,0,0,,N W
+4,4,Broadway,Queens,40.76182,-73.925508,0,0,0,,N W
+5,5,36 Av,Queens,40.756804,-73.929575,0,0,0,,N W
+6,6,39 Av-Dutch Kills,Queens,40.752882,-73.932755,0,0,0,,N W
+7,613,Lexington Av/59 St,Manhattan,40.76266,-73.967258,0,0,0,,N R W
+8,8,5 Av/59 St,Manhattan,40.764811,-73.973347,0,0,0,,N R W
+9,9,57 St-7 Av,Manhattan,40.764664,-73.980658,1,1,1,,N Q R W
+10,10,49 St,Manhattan,40.759901,-73.984139,2,1,0,Uptown only,N R W
+11,611,Times Sq-42 St,Manhattan,40.754672,-73.986754,1,1,1,,N Q R W
+12,607,34 St-Herald Sq,Manhattan,40.749567,-73.98795,1,1,1,,N Q R W
+13,13,28 St,Manhattan,40.745494,-73.988691,0,0,0,,R W
+14,14,23 St,Manhattan,40.741303,-73.989344,0,0,0,,R W
+15,602,14 St-Union Sq,Manhattan,40.735736,-73.990568,1,1,1,,N Q R W
+16,16,8 St-NYU,Manhattan,40.730328,-73.992629,0,0,0,,R W
+17,17,Prince St,Manhattan,40.724329,-73.997702,0,0,0,,R W
+18,623,Canal St,Manhattan,40.719527,-74.001775,0,0,0,,R W
+19,623,Canal St,Manhattan,40.718383,-74.00046,0,0,0,,N Q
+20,20,City Hall,Manhattan,40.713282,-74.006978,0,0,0,,R W
+21,624,Cortlandt St,Manhattan,40.710668,-74.011029,1,1,1,,R W
+22,22,Rector St,Manhattan,40.70722,-74.013342,0,0,0,,R W
+23,635,Whitehall St-South Ferry,Manhattan,40.703087,-74.012994,0,0,0,,R W
+24,620,Court St,Brooklyn,40.6941,-73.991777,0,0,0,,R
+25,636,Jay St-MetroTech,Brooklyn,40.69218,-73.985942,1,1,1,,R
+26,26,DeKalb Av,Brooklyn,40.690635,-73.981824,1,1,1,,B Q R
+27,617,Atlantic Av-Barclays Ctr,Brooklyn,40.683666,-73.97881,1,1,1,,D N R
+28,28,Union St,Brooklyn,40.677316,-73.98311,0,0,0,,R
+29,608,4 Av-9 St,Brooklyn,40.670847,-73.988302,0,0,0,,R
+30,30,Prospect Av,Brooklyn,40.665414,-73.992872,0,0,0,,R
+31,31,25 St,Brooklyn,40.660397,-73.998091,0,0,0,,R
+32,32,36 St,Brooklyn,40.655144,-74.003549,0,0,0,,D N R
+33,33,45 St,Brooklyn,40.648939,-74.010006,0,0,0,,R
+34,34,53 St,Brooklyn,40.645069,-74.014034,0,0,0,,R
+35,35,59 St,Brooklyn,40.641362,-74.017881,1,1,1,,N R
+36,36,Bay Ridge Av,Brooklyn,40.634967,-74.023377,0,0,0,,R
+37,37,77 St,Brooklyn,40.629742,-74.02551,0,0,0,,R
+38,38,86 St,Brooklyn,40.622687,-74.028398,1,1,1,,R
+39,39,Bay Ridge-95 St,Brooklyn,40.616622,-74.030876,1,1,1,,R
+40,617,Atlantic Av-Barclays Ctr,Brooklyn,40.68446,-73.97689,1,1,1,,B Q
+41,41,7 Av,Brooklyn,40.67705,-73.972367,0,0,0,,B Q
+42,42,Prospect Park,Brooklyn,40.661614,-73.962246,1,1,1,,B Q S
+43,43,Parkside Av,Brooklyn,40.655292,-73.961495,0,0,0,,Q
+44,44,Church Av,Brooklyn,40.650527,-73.962982,1,1,1,,B Q
+45,45,Beverley Rd,Brooklyn,40.644031,-73.964492,0,0,0,,Q
+46,46,Cortelyou Rd,Brooklyn,40.640927,-73.963891,0,0,0,,Q
+47,47,Newkirk Plaza,Brooklyn,40.635082,-73.962793,0,0,0,,B Q
+48,48,Avenue H,Brooklyn,40.62927,-73.961639,1,1,1,,Q
+49,49,Avenue J,Brooklyn,40.625039,-73.960803,0,0,0,,Q
+50,50,Avenue M,Brooklyn,40.617618,-73.959399,0,0,0,,Q
+51,51,Kings Hwy,Brooklyn,40.60867,-73.957734,1,1,1,,B Q
+52,52,Avenue U,Brooklyn,40.5993,-73.955929,0,0,0,,Q
+53,53,Neck Rd,Brooklyn,40.595246,-73.955161,0,0,0,,Q
+54,54,Sheepshead Bay,Brooklyn,40.586896,-73.954155,1,1,1,,B Q
+55,55,Brighton Beach,Brooklyn,40.577621,-73.961376,0,0,0,,B Q
+56,56,Ocean Pkwy,Brooklyn,40.576312,-73.968501,0,0,0,,Q
+57,57,W 8 St-NY Aquarium,Brooklyn,40.576127,-73.975939,0,0,0,,F Q
+58,58,Coney Island-Stillwell Av,Brooklyn,40.577422,-73.981233,1,1,1,,D F N Q
+59,59,9 Av,Brooklyn,40.646292,-73.994324,0,0,0,,D
+60,60,Fort Hamilton Pkwy,Brooklyn,40.640914,-73.994304,0,0,0,,D
+61,61,50 St,Brooklyn,40.63626,-73.994791,0,0,0,,D
+62,62,55 St,Brooklyn,40.631435,-73.995476,0,0,0,,D
+63,615,62 St,Brooklyn,40.626472,-73.996895,1,1,1,,D
+64,64,71 St,Brooklyn,40.619589,-73.998864,0,0,0,,D
+65,65,79 St,Brooklyn,40.613501,-74.00061,0,0,0,,D
+66,66,18 Av,Brooklyn,40.607954,-74.001736,0,0,0,,D
+67,67,20 Av,Brooklyn,40.604556,-73.998168,0,0,0,,D
+68,68,Bay Pkwy,Brooklyn,40.601875,-73.993728,1,1,1,,D
+69,69,25 Av,Brooklyn,40.597704,-73.986829,0,0,0,,D
+70,70,Bay 50 St,Brooklyn,40.588841,-73.983765,0,0,0,,D
+71,71,8 Av,Brooklyn,40.635064,-74.011719,1,1,1,,N
+72,72,Fort Hamilton Pkwy,Brooklyn,40.631386,-74.005351,0,0,0,,N
+73,615,New Utrecht Av,Brooklyn,40.624842,-73.996353,1,1,1,,N
+74,74,18 Av,Brooklyn,40.620671,-73.990414,0,0,0,,N
+75,75,20 Av,Brooklyn,40.61741,-73.985026,0,0,0,,N
+76,76,Bay Pkwy,Brooklyn,40.611815,-73.981848,0,0,0,,N
+77,77,Kings Hwy,Brooklyn,40.603923,-73.980353,0,0,0,,N
+78,78,Avenue U,Brooklyn,40.597473,-73.979137,0,0,0,,N
+79,79,86 St,Brooklyn,40.592721,-73.97823,0,0,0,,N
+80,80,121 St,Queens,40.700492,-73.828294,0,0,0,,J Z
+81,81,111 St,Queens,40.697418,-73.836345,0,0,0,,J
+82,82,104 St,Queens,40.695178,-73.84433,0,0,0,,J Z
+83,83,Woodhaven Blvd,Queens,40.693879,-73.851576,1,1,1,,J Z
+84,84,85 St-Forest Pkwy,Queens,40.692435,-73.86001,0,0,0,,J
+85,85,75 St-Elderts Ln,Queens,40.691324,-73.867139,0,0,0,,J Z
+86,86,Cypress Hills,Brooklyn,40.689941,-73.87255,0,0,0,,J
+87,87,Crescent St,Brooklyn,40.683194,-73.873785,0,0,0,,J Z
+88,88,Norwood Av,Brooklyn,40.68141,-73.880039,0,0,0,,J Z
+89,89,Cleveland St,Brooklyn,40.679947,-73.884639,0,0,0,,J
+90,90,Van Siclen Av,Brooklyn,40.678024,-73.891688,0,0,0,,J Z
+91,91,Alabama Av,Brooklyn,40.676992,-73.898654,0,0,0,,J Z
+92,621,Broadway Junction,Brooklyn,40.679498,-73.904512,0,0,0,,J Z
+93,93,Chauncey St,Brooklyn,40.682893,-73.910456,0,0,0,,J Z
+94,94,Halsey St,Brooklyn,40.68637,-73.916559,0,0,0,,J
+95,95,Gates Av,Brooklyn,40.68963,-73.92227,0,0,0,,J Z
+96,96,Kosciuszko St,Brooklyn,40.693342,-73.928814,0,0,0,,J
+97,97,Myrtle Av,Brooklyn,40.697207,-73.935657,0,0,0,,M J Z
+98,98,Flushing Av,Brooklyn,40.70026,-73.941126,1,1,1,,M J
+99,99,Lorimer St,Brooklyn,40.703869,-73.947408,0,0,0,,M J
+100,100,Hewes St,Brooklyn,40.70687,-73.953431,0,0,0,,M J
+101,101,Marcy Av,Brooklyn,40.708359,-73.957757,1,1,1,,M J Z
+102,625,Delancey St-Essex St,Manhattan,40.718315,-73.987437,0,0,0,,M J Z
+103,103,Bowery,Manhattan,40.72028,-73.993915,0,0,0,,J Z
+104,623,Canal St,Manhattan,40.718092,-73.999892,0,0,0,,J Z
+105,622,Chambers St,Manhattan,40.713243,-74.003401,1,1,1,,J Z
+106,628,Fulton St,Manhattan,40.710374,-74.007582,1,1,1,,J Z
+107,107,Broad St,Manhattan,40.706476,-74.011056,0,0,0,,J Z
+108,108,Middle Village-Metropolitan Av,Queens,40.711396,-73.889601,1,1,1,,M
+109,109,Fresh Pond Rd,Queens,40.706186,-73.895877,0,0,0,,M
+110,110,Forest Av,Queens,40.704423,-73.903077,0,0,0,,M
+111,111,Seneca Av,Queens,40.702762,-73.90774,0,0,0,,M
+112,630,Myrtle-Wyckoff Avs,Brooklyn,40.69943,-73.912385,1,1,1,,M
+113,113,Knickerbocker Av,Brooklyn,40.698664,-73.919711,0,0,0,,M
+114,114,Central Av,Brooklyn,40.697857,-73.927397,0,0,0,,M
+115,618,8 Av,Manhattan,40.739777,-74.002578,1,1,1,,L
+116,601,6 Av,Manhattan,40.737335,-73.996786,1,1,1,,L
+117,602,14 St-Union Sq,Manhattan,40.734789,-73.99073,1,1,1,,L
+118,118,3 Av,Manhattan,40.732849,-73.986122,0,0,0,,L
+119,119,1 Av,Manhattan,40.730953,-73.981628,1,1,1,,L
+120,120,Bedford Av,Brooklyn,40.717304,-73.956872,1,1,1,,L
+121,629,Lorimer St,Brooklyn,40.714063,-73.950275,1,1,1,,L
+122,122,Graham Av,Brooklyn,40.714565,-73.944053,0,0,0,,L
+123,123,Grand St,Brooklyn,40.711926,-73.94067,1,1,1,,L
+124,124,Montrose Av,Brooklyn,40.707739,-73.93985,0,0,0,,L
+125,125,Morgan Av,Brooklyn,40.706152,-73.933147,0,0,0,,L
+126,126,Jefferson St,Brooklyn,40.706607,-73.922913,0,0,0,,L
+127,127,DeKalb Av,Brooklyn,40.703811,-73.918425,0,0,0,,L
+128,630,Myrtle-Wyckoff Avs,Brooklyn,40.699814,-73.911586,1,1,1,,L
+129,129,Halsey St,Queens,40.695602,-73.904084,0,0,0,,L
+130,130,Wilson Av,Brooklyn,40.688764,-73.904046,2,1,0,Manhattan-bound only,L
+131,131,Bushwick Av-Aberdeen St,Brooklyn,40.682829,-73.905249,0,0,0,,L
+132,621,Broadway Junction,Brooklyn,40.678856,-73.90324,0,0,0,,L
+133,133,Atlantic Av,Brooklyn,40.675345,-73.903097,0,0,0,,L
+134,134,Sutter Av,Brooklyn,40.669367,-73.901975,0,0,0,,L
+135,135,Livonia Av,Brooklyn,40.664038,-73.900571,1,1,1,,L
+136,136,New Lots Av,Brooklyn,40.658733,-73.899232,0,0,0,,L
+137,137,East 105 St,Brooklyn,40.650573,-73.899485,0,0,0,,L
+138,138,Canarsie-Rockaway Pkwy,Brooklyn,40.646654,-73.90185,1,1,1,,L
+139,627,Franklin Av,Brooklyn,40.680596,-73.955827,1,1,1,,S
+141,141,Park Pl,Brooklyn,40.674772,-73.957624,1,1,1,,S
+142,626,Botanic Garden,Brooklyn,40.670343,-73.959245,0,0,0,,S
+143,143,Inwood-207 St,Manhattan,40.868072,-73.919899,1,1,1,,A
+144,144,Dyckman St,Manhattan,40.865491,-73.927271,0,0,0,,A
+145,145,190 St,Manhattan,40.859022,-73.93418,0,0,0,,A
+146,146,181 St,Manhattan,40.851695,-73.937969,1,1,1,,A
+147,147,175 St,Manhattan,40.847391,-73.939704,1,1,1,,A
+148,605,168 St,Manhattan,40.840719,-73.939561,1,1,1,,A C
+149,149,163 St-Amsterdam Av,Manhattan,40.836013,-73.939892,0,0,0,,C
+150,150,155 St,Manhattan,40.830518,-73.941514,0,0,0,,C
+151,151,145 St,Manhattan,40.824783,-73.944216,0,0,0,,A C B D
+152,152,135 St,Manhattan,40.817894,-73.947649,0,0,0,,C B
+153,153,125 St,Manhattan,40.811109,-73.952343,1,1,1,,A C B D
+154,154,116 St,Manhattan,40.805085,-73.954882,0,0,0,,C B
+155,155,Cathedral Pkwy (110 St),Manhattan,40.800603,-73.958161,0,0,0,,C B
+156,156,103 St,Manhattan,40.796092,-73.961454,0,0,0,,C B
+157,157,96 St,Manhattan,40.791642,-73.964696,0,0,0,,C B
+158,158,86 St,Manhattan,40.785868,-73.968916,0,0,0,,C B
+159,159,81 St-Museum of Natural History,Manhattan,40.781433,-73.972143,0,0,0,,C B
+160,160,72 St,Manhattan,40.775594,-73.97641,0,0,0,,C B
+161,614,59 St-Columbus Circle,Manhattan,40.768296,-73.981736,1,1,1,,A C B D
+162,162,50 St,Manhattan,40.762456,-73.985984,2,0,1,Downtown only,C E
+163,611,42 St-Port Authority Bus Terminal,Manhattan,40.757308,-73.989735,1,1,1,,A C E
+164,164,34 St-Penn Station,Manhattan,40.752287,-73.993391,1,1,1,,A C E
+165,165,23 St,Manhattan,40.745906,-73.998041,0,0,0,,C E
+166,618,14 St,Manhattan,40.740893,-74.00169,1,1,1,,A C E
+167,167,W 4 St-Wash Sq,Manhattan,40.732338,-74.000495,1,1,1,,A C E B D F M
+168,168,Spring St,Manhattan,40.726227,-74.003739,2,0,1,Downtown only,C E
+169,169,Canal St,Manhattan,40.720824,-74.005229,0,0,0,,A C E
+170,624,Chambers St,Manhattan,40.714111,-74.008585,0,0,0,,A C
+171,624,World Trade Center,Manhattan,40.712582,-74.009781,1,1,1,,E
+172,628,Fulton St,Manhattan,40.710197,-74.007691,1,1,1,,A C
+173,173,High St,Brooklyn,40.699337,-73.990531,0,0,0,,A C
+174,636,Jay St-MetroTech,Brooklyn,40.692338,-73.987342,1,1,1,,A C F
+175,175,Hoyt-Schermerhorn Sts,Brooklyn,40.688484,-73.985001,0,0,0,,A C G
+176,176,Lafayette Av,Brooklyn,40.686113,-73.973946,0,0,0,,C
+177,177,Clinton-Washington Avs,Brooklyn,40.683263,-73.965838,0,0,0,,C
+178,627,Franklin Av,Brooklyn,40.68138,-73.956848,1,1,1,,C
+179,179,Nostrand Av,Brooklyn,40.680438,-73.950426,0,0,0,,A C
+180,180,Kingston-Throop Avs,Brooklyn,40.679921,-73.940858,0,0,0,,C
+181,181,Utica Av,Brooklyn,40.679364,-73.930729,1,1,1,,A C
+182,182,Ralph Av,Brooklyn,40.678822,-73.920786,0,0,0,,C
+183,183,Rockaway Av,Brooklyn,40.67834,-73.911946,0,0,0,,C
+184,621,Broadway Junction,Brooklyn,40.678334,-73.905316,0,0,0,,A C
+185,185,Liberty Av,Brooklyn,40.674542,-73.896548,0,0,0,,C
+186,186,Van Siclen Av,Brooklyn,40.67271,-73.890358,0,0,0,,C
+187,187,Shepherd Av,Brooklyn,40.67413,-73.88075,0,0,0,,C
+188,188,Euclid Av,Brooklyn,40.675377,-73.872106,1,1,1,,A C
+189,189,Grant Av,Brooklyn,40.677044,-73.86505,0,0,0,,A
+190,190,80 St,Queens,40.679371,-73.858992,0,0,0,,A
+191,191,88 St,Queens,40.679843,-73.85147,0,0,0,,A
+192,192,Rockaway Blvd,Queens,40.680429,-73.843853,1,1,1,,A
+193,193,104 St,Queens,40.681711,-73.837683,0,0,0,,A
+194,194,111 St,Queens,40.684331,-73.832163,0,0,0,,A
+195,195,Ozone Park-Lefferts Blvd,Queens,40.685951,-73.825798,1,1,1,,A
+196,196,Aqueduct Racetrack,Queens,40.672097,-73.835919,1,1,1,,A
+197,197,Aqueduct-N Conduit Av,Queens,40.668234,-73.834058,0,0,0,,A
+198,198,Howard Beach-JFK Airport,Queens,40.660476,-73.830301,1,1,1,,A
+199,199,Broad Channel,Queens,40.608382,-73.815925,0,0,0,,A S
+200,200,Beach 90 St,Queens,40.588034,-73.813641,0,0,0,,A S
+201,201,Beach 98 St,Queens,40.585307,-73.820558,0,0,0,,A S
+202,202,Beach 105 St,Queens,40.583209,-73.827559,0,0,0,,A S
+203,203,Rockaway Park-Beach 116 St,Queens,40.580903,-73.835592,1,1,1,,A S
+204,204,Beach 67 St,Queens,40.590927,-73.796924,1,1,1,,A
+205,205,Beach 60 St,Queens,40.592374,-73.788522,0,0,0,,A
+206,206,Beach 44 St,Queens,40.592943,-73.776013,0,0,0,,A
+207,207,Beach 36 St,Queens,40.595398,-73.768175,0,0,0,,A
+208,208,Beach 25 St,Queens,40.600066,-73.761353,0,0,0,,A
+209,209,Far Rockaway-Mott Av,Queens,40.603995,-73.755405,1,1,1,,A
+210,210,Norwood-205 St,Bronx,40.874811,-73.878855,0,0,0,,D
+211,211,Bedford Park Blvd,Bronx,40.873244,-73.887138,1,1,1,,B D
+212,212,Kingsbridge Rd,Bronx,40.866978,-73.893509,1,1,1,,B D
+213,213,Fordham Rd,Bronx,40.861296,-73.897749,0,0,0,,B D
+214,214,182-183 Sts,Bronx,40.856093,-73.900741,0,0,0,,B D
+215,215,Tremont Av,Bronx,40.85041,-73.905227,1,1,1,,B D
+216,216,174-175 Sts,Bronx,40.8459,-73.910136,0,0,0,,B D
+217,217,170 St,Bronx,40.839306,-73.9134,0,0,0,,B D
+218,218,167 St,Bronx,40.833771,-73.91844,0,0,0,,B D
+219,604,161 St-Yankee Stadium,Bronx,40.827905,-73.925651,1,1,1,,B D
+220,220,155 St,Manhattan,40.830135,-73.938209,0,0,0,,B D
+221,221,21 St-Queensbridge,Queens,40.754203,-73.942836,1,1,1,,M
+222,222,Roosevelt Island,Manhattan,40.759145,-73.95326,1,1,1,,M
+223,223,Lexington Av/63 St,Manhattan,40.764629,-73.966113,1,1,1,,M Q
+224,224,57 St,Manhattan,40.763972,-73.97745,1,1,1,,M
+225,225,47-50 Sts-Rockefeller Ctr,Manhattan,40.758663,-73.981329,1,1,1,,B D F M
+226,609,42 St-Bryant Pk,Manhattan,40.754222,-73.984569,0,0,0,,B D F M
+227,607,34 St-Herald Sq,Manhattan,40.749719,-73.987823,1,1,1,,B D F M
+228,228,23 St,Manhattan,40.742878,-73.992821,0,0,0,,F M
+229,601,14 St,Manhattan,40.738228,-73.996209,1,1,1,,F M
+230,619,Broadway-Lafayette St,Manhattan,40.725297,-73.996204,1,1,1,,B D F M
+231,231,Grand St,Manhattan,40.718267,-73.993753,0,0,0,,B D
+232,232,2 Av,Manhattan,40.723402,-73.989938,0,0,0,,F
+233,625,Delancey St-Essex St,Manhattan,40.718611,-73.988114,0,0,0,,F
+234,234,East Broadway,Manhattan,40.713715,-73.990173,0,0,0,,F
+235,235,York St,Brooklyn,40.701397,-73.986751,0,0,0,,F
+236,236,Bergen St,Brooklyn,40.686145,-73.990862,0,0,0,,F G
+237,237,Carroll St,Brooklyn,40.680303,-73.995048,0,0,0,,F G
+238,238,Smith-9 Sts,Brooklyn,40.67358,-73.995959,0,0,0,,F G
+239,608,4 Av-9 St,Brooklyn,40.670272,-73.989779,0,0,0,,F G
+240,240,7 Av,Brooklyn,40.666271,-73.980305,1,1,1,,F G
+241,241,15 St-Prospect Park,Brooklyn,40.660365,-73.979493,0,0,0,,F G
+242,242,Fort Hamilton Pkwy,Brooklyn,40.650782,-73.975776,0,0,0,,F G
+243,243,Church Av,Brooklyn,40.644041,-73.979678,1,1,1,,F G
+244,244,Ditmas Av,Brooklyn,40.636119,-73.978172,0,0,0,,F
+245,245,18 Av,Brooklyn,40.629755,-73.976971,0,0,0,,F
+246,246,Avenue I,Brooklyn,40.625322,-73.976127,0,0,0,,F
+247,247,Bay Pkwy,Brooklyn,40.620769,-73.975264,0,0,0,,F
+248,248,Avenue N,Brooklyn,40.61514,-73.974197,0,0,0,,F
+249,249,Avenue P,Brooklyn,40.608944,-73.973022,0,0,0,,F
+250,250,Kings Hwy,Brooklyn,40.603217,-73.972361,1,1,1,,F
+251,251,Avenue U,Brooklyn,40.596063,-73.973357,0,0,0,,F
+252,252,Avenue X,Brooklyn,40.58962,-73.97425,0,0,0,,F
+253,253,Neptune Av,Brooklyn,40.581011,-73.974574,0,0,0,,F
+254,254,Jamaica-179 St,Queens,40.712646,-73.783817,1,1,1,,F
+255,255,169 St,Queens,40.71047,-73.793604,0,0,0,,F
+256,256,Parsons Blvd,Queens,40.707564,-73.803326,0,0,0,,F
+257,257,Sutphin Blvd,Queens,40.70546,-73.810708,0,0,0,,F
+258,258,Briarwood,Queens,40.709179,-73.820574,0,0,0,,E F
+259,259,Kew Gardens-Union Tpke,Queens,40.714441,-73.831008,1,1,1,,E F
+260,260,75 Av,Queens,40.718331,-73.837324,0,0,0,,E F
+261,261,Forest Hills-71 Av,Queens,40.721691,-73.844521,1,1,1,,E F M R
+262,262,67 Av,Queens,40.726523,-73.852719,0,0,0,,M R
+263,263,63 Dr-Rego Park,Queens,40.729846,-73.861604,0,0,0,,M R
+264,264,Woodhaven Blvd,Queens,40.733106,-73.869229,0,0,0,,M R
+265,265,Grand Av-Newtown,Queens,40.737015,-73.877223,0,0,0,,M R
+266,266,Elmhurst Av,Queens,40.742454,-73.882017,0,0,0,,M R
+267,616,Jackson Hts-Roosevelt Av,Queens,40.746644,-73.891338,1,1,1,,E F M R
+268,268,65 St,Queens,40.749669,-73.898453,0,0,0,,M R
+269,269,Northern Blvd,Queens,40.752885,-73.906006,1,1,1,,M R
+270,270,46 St,Queens,40.756312,-73.913333,0,0,0,,M R
+271,271,Steinway St,Queens,40.756879,-73.92074,0,0,0,,M R
+272,272,36 St,Queens,40.752039,-73.928781,0,0,0,,M R
+273,273,Queens Plaza,Queens,40.748973,-73.937243,1,1,1,,E F R
+274,606,Court Sq-23 St,Queens,40.747846,-73.946,2,0,1,Manhattan-bound only,E F
+275,612,Lexington Av/53 St,Manhattan,40.757552,-73.969055,1,1,1,,E F
+276,276,5 Av/53 St,Manhattan,40.760167,-73.975224,0,0,0,,E F
+277,277,7 Av,Manhattan,40.762862,-73.981637,0,0,0,,E B D
+278,278,Jamaica Center-Parsons/Archer,Queens,40.702147,-73.801109,1,1,1,,E J Z
+279,279,Sutphin Blvd-Archer Av-JFK Airport,Queens,40.700486,-73.807969,1,1,1,,E J Z
+280,280,Jamaica-Van Wyck,Queens,40.702566,-73.816859,1,1,1,,E
+281,606,Court Sq,Queens,40.746554,-73.943832,1,1,1,,G
+282,282,21 St,Queens,40.744065,-73.949724,0,0,0,,G
+283,283,Greenpoint Av,Brooklyn,40.731352,-73.954449,1,1,1,,G
+284,284,Nassau Av,Brooklyn,40.724635,-73.951277,0,0,0,,G
+285,629,Metropolitan Av,Brooklyn,40.712792,-73.951418,1,1,1,,G
+286,286,Broadway,Brooklyn,40.706092,-73.950308,0,0,0,,G
+287,287,Flushing Av,Brooklyn,40.700377,-73.950234,0,0,0,,G
+288,288,Myrtle-Willoughby Avs,Brooklyn,40.694568,-73.949046,0,0,0,,G
+289,289,Bedford-Nostrand Avs,Brooklyn,40.689627,-73.953522,0,0,0,,G
+290,290,Classon Av,Brooklyn,40.688873,-73.96007,0,0,0,,G
+291,291,Clinton-Washington Avs,Brooklyn,40.688089,-73.966839,0,0,0,,G
+292,292,Fulton St,Brooklyn,40.687119,-73.975375,0,0,0,,G
+293,293,Van Cortlandt Park-242 St,Bronx,40.889248,-73.898583,0,0,0,,1
+294,294,238 St,Bronx,40.884667,-73.90087,0,0,0,,1
+295,295,231 St,Bronx,40.878856,-73.904834,1,1,1,,1
+296,296,Marble Hill-225 St,Manhattan,40.874561,-73.909831,0,0,0,,1
+297,297,215 St,Manhattan,40.869444,-73.915279,0,0,0,,1
+298,298,207 St,Manhattan,40.864621,-73.918822,0,0,0,,1
+299,299,Dyckman St,Manhattan,40.860531,-73.925536,1,1,1,,1
+300,300,191 St,Manhattan,40.855225,-73.929412,0,0,0,,1
+301,301,181 St,Manhattan,40.849505,-73.933596,0,0,0,,1
+302,605,168 St-Washington Hts,Manhattan,40.840556,-73.940133,0,0,0,,1
+303,303,157 St,Manhattan,40.834041,-73.94489,0,0,0,,1
+304,304,145 St,Manhattan,40.826551,-73.95036,0,0,0,,1
+305,305,137 St-City College,Manhattan,40.822008,-73.953676,1,1,1,,1
+306,306,125 St,Manhattan,40.815581,-73.958372,0,0,0,,1
+307,307,116 St-Columbia University,Manhattan,40.807722,-73.96411,0,0,0,,1
+308,308,Cathedral Pkwy (110 St),Manhattan,40.803967,-73.966847,0,0,0,,1
+309,309,103 St,Manhattan,40.799446,-73.968379,0,0,0,,1
+310,310,96 St,Manhattan,40.793919,-73.972323,1,1,1,,1 2 3
+311,311,86 St,Manhattan,40.788644,-73.976218,0,0,0,,1
+312,312,79 St,Manhattan,40.783934,-73.979917,0,0,0,,1
+313,313,72 St,Manhattan,40.778453,-73.98197,1,1,1,,1 2 3
+314,314,66 St-Lincoln Center,Manhattan,40.77344,-73.982209,1,1,1,,1
+315,614,59 St-Columbus Circle,Manhattan,40.768247,-73.981929,1,1,1,,1
+316,316,50 St,Manhattan,40.761728,-73.983849,0,0,0,,1
+317,611,Times Sq-42 St,Manhattan,40.75529,-73.987495,1,1,1,,1 2 3
+318,318,34 St-Penn Station,Manhattan,40.750373,-73.991057,1,1,1,,1 2 3
+319,319,28 St,Manhattan,40.747215,-73.993365,0,0,0,,1
+320,320,23 St,Manhattan,40.744081,-73.995657,0,0,0,,1
+321,321,18 St,Manhattan,40.74104,-73.997871,0,0,0,,1
+322,601,14 St,Manhattan,40.737826,-74.000201,1,1,1,,1 2 3
+323,323,Christopher St-Stonewall,Manhattan,40.733422,-74.002906,0,0,0,,1
+324,324,Houston St,Manhattan,40.728251,-74.005367,0,0,0,,1
+325,325,Canal St,Manhattan,40.722854,-74.006277,0,0,0,,1
+326,326,Franklin St,Manhattan,40.719318,-74.006886,0,0,0,,1
+327,327,Chambers St,Manhattan,40.715478,-74.009266,1,1,1,,1 2 3
+328,328,WTC Cortlandt,Manhattan,40.711835,-74.012188,1,1,1,,1
+329,329,Rector St,Manhattan,40.707513,-74.013783,0,0,0,,1
+330,635,South Ferry,Manhattan,40.702068,-74.013664,1,1,1,,1
+331,624,Park Place,Manhattan,40.713051,-74.008811,0,0,0,,2 3
+332,628,Fulton St,Manhattan,40.709416,-74.006571,1,1,1,,2 3
+333,333,Wall St,Manhattan,40.706821,-74.0091,0,0,0,,2 3
+334,334,Clark St,Brooklyn,40.697466,-73.993086,0,0,0,,2 3
+335,620,Borough Hall,Brooklyn,40.693219,-73.989998,1,1,1,,2 3
+336,336,Hoyt St,Brooklyn,40.690545,-73.985065,2,0,1,Outbound only,2 3
+337,337,Nevins St,Brooklyn,40.688246,-73.980492,0,0,0,,2 3 4 5
+338,617,Atlantic Av-Barclays Ctr,Brooklyn,40.684359,-73.977666,1,1,1,,2 3 4 5
+339,339,Bergen St,Brooklyn,40.680829,-73.975098,0,0,0,,2 3
+340,340,Grand Army Plaza,Brooklyn,40.675235,-73.971046,0,0,0,,2 3
+341,341,Eastern Pkwy-Brooklyn Museum,Brooklyn,40.671987,-73.964375,1,1,1,,2 3
+342,626,Franklin Av-Medgar Evers College,Brooklyn,40.670682,-73.958131,0,0,0,,2 3 4 5
+343,343,Nostrand Av,Brooklyn,40.669847,-73.950466,0,0,0,,3
+344,344,Kingston Av,Brooklyn,40.669399,-73.942161,0,0,0,,3
+345,345,Crown Hts-Utica Av,Brooklyn,40.668897,-73.932942,1,1,1,,3 4
+346,346,Sutter Av-Rutland Rd,Brooklyn,40.664717,-73.92261,0,0,0,,3
+347,347,Saratoga Av,Brooklyn,40.661453,-73.916327,0,0,0,,3
+348,348,Rockaway Av,Brooklyn,40.662549,-73.908946,0,0,0,,3
+349,349,Junius St,Brooklyn,40.663515,-73.902447,0,0,0,,3
+350,350,Pennsylvania Av,Brooklyn,40.664635,-73.894895,0,0,0,,3
+351,351,Van Siclen Av,Brooklyn,40.665449,-73.889395,0,0,0,,3
+352,352,New Lots Av,Brooklyn,40.666235,-73.884079,0,0,0,,3
+353,353,President St-Medgar Evers College,Brooklyn,40.667883,-73.950683,0,0,0,,2 5
+354,354,Sterling St,Brooklyn,40.662742,-73.95085,0,0,0,,2 5
+355,355,Winthrop St,Brooklyn,40.656652,-73.9502,0,0,0,,2 5
+356,356,Church Av,Brooklyn,40.650843,-73.949575,1,1,1,,2 5
+357,357,Beverly Rd,Brooklyn,40.645098,-73.948959,0,0,0,,2 5
+358,358,Newkirk Av-Little Haiti,Brooklyn,40.639967,-73.948411,0,0,0,,2 5
+359,359,Flatbush Av-Brooklyn College,Brooklyn,40.632836,-73.947642,1,1,1,,2 5
+360,360,Pelham Bay Park,Bronx,40.852462,-73.828121,1,1,1,,6
+361,361,Buhre Av,Bronx,40.84681,-73.832569,0,0,0,,6
+362,362,Middletown Rd,Bronx,40.843863,-73.836322,0,0,0,,6
+363,363,Westchester Sq-E Tremont Av,Bronx,40.839892,-73.842952,1,1,1,,6
+364,364,Zerega Av,Bronx,40.836488,-73.847036,0,0,0,,6
+365,365,Castle Hill Av,Bronx,40.834255,-73.851222,0,0,0,,6
+366,366,Parkchester,Bronx,40.833226,-73.860816,1,1,1,,6
+367,367,St Lawrence Av,Bronx,40.831509,-73.867618,0,0,0,,6
+368,368,Morrison Av-Soundview,Bronx,40.829521,-73.874516,0,0,0,,6
+369,369,Elder Av,Bronx,40.828584,-73.879159,0,0,0,,6
+370,370,Whitlock Av,Bronx,40.826525,-73.886283,0,0,0,,6
+371,371,Hunts Point Av,Bronx,40.820948,-73.890549,1,1,1,,6
+372,372,Longwood Av,Bronx,40.816104,-73.896435,0,0,0,,6
+373,373,E 149 St,Bronx,40.812118,-73.904098,1,1,1,,6
+374,374,E 143 St-St Mary's St,Bronx,40.808719,-73.907657,0,0,0,,6
+375,375,Cypress Av,Bronx,40.805368,-73.914042,0,0,0,,6
+376,376,Brook Av,Bronx,40.807566,-73.91924,0,0,0,,6
+377,377,3 Av-138 St,Bronx,40.810476,-73.926138,0,0,0,,6
+378,378,Woodlawn,Bronx,40.886037,-73.878751,0,0,0,,4
+379,379,Mosholu Pkwy,Bronx,40.87975,-73.884655,1,1,1,,4
+380,380,Bedford Park Blvd-Lehman College,Bronx,40.873412,-73.890064,0,0,0,,4
+381,381,Kingsbridge Rd,Bronx,40.86776,-73.897174,0,0,0,,4
+382,382,Fordham Rd,Bronx,40.862803,-73.901034,1,1,1,,4
+383,383,183 St,Bronx,40.858407,-73.903879,0,0,0,,4
+384,384,Burnside Av,Bronx,40.853453,-73.907684,0,0,0,,4
+385,385,176 St,Bronx,40.84848,-73.911794,0,0,0,,4
+386,386,Mt Eden Av,Bronx,40.844434,-73.914685,0,0,0,,4
+387,387,170 St,Bronx,40.840075,-73.917791,1,1,1,,4
+388,388,167 St,Bronx,40.835537,-73.9214,0,0,0,,4
+389,604,161 St-Yankee Stadium,Bronx,40.827994,-73.925831,1,1,1,,4
+390,603,149 St-Hostos,Bronx,40.818375,-73.927351,1,1,1,,4
+391,391,138 St-Grand Concourse,Bronx,40.813224,-73.929849,0,0,0,,4 5
+392,392,125 St,Manhattan,40.804138,-73.937594,1,1,1,,4 5 6
+393,393,116 St,Manhattan,40.798629,-73.941617,0,0,0,,6
+394,394,110 St,Manhattan,40.79502,-73.94425,0,0,0,,6
+395,395,103 St,Manhattan,40.7906,-73.947478,0,0,0,,6
+396,396,96 St,Manhattan,40.785672,-73.95107,0,0,0,,6
+397,397,86 St,Manhattan,40.779492,-73.955589,2,1,0,Uptown local only,4 5 6
+398,398,77 St,Manhattan,40.77362,-73.959874,0,0,0,,6
+399,399,68 St-Hunter College,Manhattan,40.768141,-73.96387,1,1,1,,6
+400,613,59 St,Manhattan,40.762526,-73.967967,0,0,0,,4 5 6
+401,612,51 St,Manhattan,40.757107,-73.97192,1,1,1,,6
+402,610,Grand Central-42 St,Manhattan,40.751776,-73.976848,1,1,1,,4 5 6
+403,403,33 St,Manhattan,40.746081,-73.982076,0,0,0,,6
+404,404,28 St,Manhattan,40.74307,-73.984264,2,0,1,Downtown only,6
+405,405,23 St-Baruch College,Manhattan,40.739864,-73.986599,1,1,1,,6
+406,602,14 St-Union Sq,Manhattan,40.734673,-73.989951,0,0,0,,4 5 6
+407,407,Astor Pl,Manhattan,40.730054,-73.99107,0,0,0,,6
+408,619,Bleecker St,Manhattan,40.725915,-73.994659,1,1,1,,6
+409,409,Spring St,Manhattan,40.722301,-73.997141,0,0,0,,6
+410,623,Canal St,Manhattan,40.718803,-74.000193,1,1,1,,6
+411,622,Brooklyn Bridge-City Hall,Manhattan,40.713065,-74.004131,1,1,1,,4 5 6
+412,628,Fulton St,Manhattan,40.710368,-74.009509,1,1,1,,4 5
+413,413,Wall St,Manhattan,40.707557,-74.011862,0,0,0,,4 5
+414,414,Bowling Green,Manhattan,40.704817,-74.014065,1,1,1,,4 5
+415,620,Borough Hall,Brooklyn,40.692404,-73.990151,1,1,1,,4 5
+416,416,Wakefield-241 St,Bronx,40.903125,-73.85062,0,0,0,,2
+417,417,Nereid Av,Bronx,40.898379,-73.854376,0,0,0,,2 5
+418,418,233 St,Bronx,40.893193,-73.857473,1,1,1,,2 5
+419,419,225 St,Bronx,40.888022,-73.860341,0,0,0,,2 5
+420,420,219 St,Bronx,40.883895,-73.862633,0,0,0,,2 5
+421,421,Gun Hill Rd,Bronx,40.87785,-73.866256,1,1,1,,2 5
+422,422,Burke Av,Bronx,40.871356,-73.867164,0,0,0,,2 5
+423,423,Allerton Av,Bronx,40.865462,-73.867352,0,0,0,,2 5
+424,424,Pelham Pkwy,Bronx,40.857192,-73.867615,1,1,1,,2 5
+425,425,Bronx Park East,Bronx,40.848828,-73.868457,0,0,0,,2 5
+426,426,E 180 St,Bronx,40.841894,-73.873488,1,1,1,,2 5
+427,427,West Farms Sq-E Tremont Av,Bronx,40.840295,-73.880049,0,0,0,,2 5
+428,428,174 St,Bronx,40.837288,-73.887734,0,0,0,,2 5
+429,429,Freeman St,Bronx,40.829993,-73.891865,0,0,0,,2 5
+430,430,Simpson St,Bronx,40.824073,-73.893064,1,1,1,,2 5
+431,431,Intervale Av,Bronx,40.822181,-73.896736,0,0,0,,2 5
+432,432,Prospect Av,Bronx,40.819585,-73.90177,0,0,0,,2 5
+433,433,Jackson Av,Bronx,40.81649,-73.907807,0,0,0,,2 5
+434,434,3 Av-149 St,Bronx,40.816109,-73.917757,1,1,1,,2 5
+435,603,149 St-Hostos,Bronx,40.81841,-73.926718,1,1,1,,2 5
+436,436,Harlem-148 St,Manhattan,40.82388,-73.93647,1,1,1,,3
+437,437,145 St,Manhattan,40.820421,-73.936245,0,0,0,,3
+438,438,135 St,Manhattan,40.814229,-73.94077,1,1,1,,2 3
+439,439,125 St,Manhattan,40.807754,-73.945495,0,0,0,,2 3
+440,440,116 St,Manhattan,40.802098,-73.949625,0,0,0,,2 3
+441,441,110 St-Malcolm X Plaza,Manhattan,40.799075,-73.951822,0,0,0,,2 3
+442,442,Eastchester-Dyre Av,Bronx,40.8883,-73.830834,0,0,0,,5
+443,443,Baychester Av,Bronx,40.878663,-73.838591,0,0,0,,5
+444,444,Gun Hill Rd,Bronx,40.869526,-73.846384,1,1,1,,5
+445,445,Pelham Pkwy,Bronx,40.858985,-73.855359,0,0,0,,5
+446,446,Morris Park,Bronx,40.854364,-73.860495,0,0,0,,5
+447,447,Flushing-Main St,Queens,40.7596,-73.83003,1,1,1,,7
+448,448,Mets-Willets Point,Queens,40.754622,-73.845625,0,0,0,,7
+449,449,111 St,Queens,40.75173,-73.855334,0,0,0,,7
+450,450,103 St-Corona Plaza,Queens,40.749865,-73.8627,0,0,0,,7
+451,451,Junction Blvd,Queens,40.749145,-73.869527,1,1,1,,7
+452,452,90 St-Elmhurst Av,Queens,40.748408,-73.876613,0,0,0,,7
+453,453,82 St-Jackson Hts,Queens,40.747659,-73.883697,0,0,0,,7
+454,616,74 St-Broadway,Queens,40.746848,-73.891394,1,1,1,,7
+455,455,69 St,Queens,40.746325,-73.896403,0,0,0,,7
+456,456,61 St-Woodside,Queens,40.74563,-73.902984,1,1,1,,7
+457,457,52 St,Queens,40.744149,-73.912549,0,0,0,,7
+458,458,46 St-Bliss St,Queens,40.743132,-73.918435,0,0,0,,7
+459,459,40 St-Lowery St,Queens,40.743781,-73.924016,0,0,0,,7
+460,460,33 St-Rawson St,Queens,40.744587,-73.930997,0,0,0,,7
+461,461,Queensboro Plaza,Queens,40.750582,-73.940202,1,1,1,,N W 7
+462,606,Court Sq,Queens,40.747023,-73.945264,1,1,1,,7
+463,463,Hunters Point Av,Queens,40.742216,-73.948916,0,0,0,,7
+464,464,Vernon Blvd-Jackson Av,Queens,40.742626,-73.953581,0,0,0,,7
+465,610,Grand Central-42 St,Manhattan,40.751431,-73.976041,1,1,1,,7
+466,609,5 Av,Manhattan,40.753821,-73.981963,0,0,0,,7
+467,611,Times Sq-42 St,Manhattan,40.755477,-73.987691,1,1,1,,7
+468,611,Times Sq-42 St,Manhattan,40.755983,-73.986229,1,1,1,,S
+469,610,Grand Central-42 St,Manhattan,40.752769,-73.979189,1,1,1,,S
+471,471,34 St-Hudson Yards,Manhattan,40.755882,-74.00191,1,1,1,,7
+475,475,96 St,Manhattan,40.784318,-73.947152,1,1,1,,Q
+476,476,86 St,Manhattan,40.777891,-73.951787,1,1,1,,Q
+477,477,72 St,Manhattan,40.768799,-73.958424,1,1,1,,Q
+501,501,St George,Staten Island,40.643748,-74.073643,1,1,1,,SIR
+502,502,Tompkinsville,Staten Island,40.636949,-74.074835,0,0,0,,SIR
+503,503,Stapleton,Staten Island,40.627915,-74.075162,0,0,0,,SIR
+504,504,Clifton,Staten Island,40.621319,-74.071402,0,0,0,,SIR
+505,505,Grasmere,Staten Island,40.603117,-74.084087,0,0,0,,SIR
+506,506,Old Town,Staten Island,40.596612,-74.087368,0,0,0,,SIR
+507,507,Dongan Hills,Staten Island,40.588849,-74.09609,1,1,1,,SIR
+508,508,Jefferson Av,Staten Island,40.583591,-74.103338,0,0,0,,SIR
+509,509,Grant City,Staten Island,40.578965,-74.109704,0,0,0,,SIR
+510,510,New Dorp,Staten Island,40.57348,-74.11721,1,1,1,,SIR
+511,511,Oakwood Heights,Staten Island,40.56511,-74.12632,0,0,0,,SIR
+512,512,Bay Terrace,Staten Island,40.5564,-74.136907,0,0,0,,SIR
+513,513,Great Kills,Staten Island,40.551231,-74.151399,1,1,1,,SIR
+514,514,Eltingville,Staten Island,40.544601,-74.16457,0,0,0,,SIR
+515,515,Annadale,Staten Island,40.54046,-74.178217,0,0,0,,SIR
+516,516,Huguenot,Staten Island,40.533674,-74.191794,0,0,0,,SIR
+517,517,Prince's Bay,Staten Island,40.525507,-74.200064,0,0,0,,SIR
+518,518,Pleasant Plains,Staten Island,40.52241,-74.217847,0,0,0,,SIR
+519,519,Richmond Valley,Staten Island,40.519631,-74.229141,0,0,0,,SIR
+522,522,Tottenville,Staten Island,40.512764,-74.251961,1,1,1,,SIR
+523,523,Arthur Kill,Staten Island,40.516578,-74.242096,1,1,1,,SIR

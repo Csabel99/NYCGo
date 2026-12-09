@@ -1,0 +1,14 @@
+{
+  "source_url": "https://doi.org/10.6084/m9.figshare.11859993.v1",
+  "project_url": "https://www.media.mit.edu/projects/place-pulse-1/overview/",
+  "examined_on": "2026-12-04",
+  "total_comparisons": 1565723,
+  "nyc_beauty_comparisons": 13308,
+  "nyc_locations": 3388,
+  "locations_within_park_boundaries": 83,
+  "parks_with_at_least_one_location": 24,
+  "parks_with_at_least_three_locations": 8,
+  "coordinate_correction": "The cleaned file long_left/right fields contain latitude and lat_left/right contain longitude; NYC bounds were verified after correction.",
+  "decision": "Not used in ranking. Insufficient park coverage; sampled streets may not face park scenery, historical imagery, sparse votes. Raw win fractions in audit are descriptive, not calibrated beauty ratings.",
+  "license": "No license value specified in inspected Figshare API metadata; no raw votes or images redistributed."
+}

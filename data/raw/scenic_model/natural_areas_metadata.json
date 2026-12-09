@@ -1,0 +1,1689 @@
+{
+  "id": "48va-85tp",
+  "name": "NYC Parks Forever Wild Natural Areas",
+  "assetType": "dataset",
+  "attribution": "Department of Parks and Recreation (DPR)",
+  "averageRating": 0,
+  "category": "Environment",
+  "createdAt": 1623943083,
+  "description": "The Forever Wild Natural Areas dataset delineates the location of ecologically important natural resources within NYC Parks property. Approximately 12,500 acres of NYC Parks' 30,000 acres of land is comprised of natural areas \u2013 forests, salt marshes, open water, grasslands, streams, and freshwater wetlands. The vast majority of these natural areas are accessible to residents and visitors. These areas provide valuable habitat for wildlife and a variety of environmental services to all New Yorkers including carbon sequestration, air quality improvement, cooling, and stormwater capture. NYC Parks established the Forever Wild program in 2001. More information can be found on the Parks website at <a href=\"https://www.nycgovparks.org/facilities/natural-areas\">https://www.nycgovparks.org/facilities/natural-areas</a>. \n\nExplore the <a href=\"https://docs.google.com/spreadsheets/d/1GMtJknxC3wl-gHg_1KcTIGMeRSYL4_mH/edit?gid=1776010417#gid=1776010417\">data dictionary</a>.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 12636,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 42749120,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1794339297,
+  "publicationGroup": 18348464,
+  "publicationStage": "published",
+  "rowsUpdatedAt": 1795529284,
+  "rowsUpdatedBy": "yrqv-pmyz",
+  "tableId": 20715944,
+  "totalTimesRated": 0,
+  "viewCount": 17927,
+  "viewLastModified": 1795529283,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1624469777,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 7855510,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1624469777,
+      "targetAudience": "public",
+      "workflowId": 2285,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "endedAt": 1624469777,
+        "failureCount": 0,
+        "startedAt": 1624469777,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "yrqv-pmyz",
+        "displayName": "NYC Parks Open Data Team"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 651368091,
+      "name": "id",
+      "dataTypeName": "text",
+      "description": "Unique ID of Forever Wild site",
+      "fieldName": "id",
+      "position": 1,
+      "renderTypeName": "text",
+      "tableColumnId": 149485579,
+      "cachedContents": {
+        "non_null": "111",
+        "largest": "99",
+        "null": "0",
+        "top": [
+          {
+            "item": "22",
+            "count": "1"
+          },
+          {
+            "item": "98",
+            "count": "1"
+          },
+          {
+            "item": "3",
+            "count": "1"
+          },
+          {
+            "item": "50",
+            "count": "1"
+          },
+          {
+            "item": "89",
+            "count": "1"
+          },
+          {
+            "item": "16",
+            "count": "1"
+          },
+          {
+            "item": "90",
+            "count": "1"
+          },
+          {
+            "item": "26",
+            "count": "1"
+          },
+          {
+            "item": "84",
+            "count": "1"
+          },
+          {
+            "item": "63",
+            "count": "1"
+          },
+          {
+            "item": "71",
+            "count": "1"
+          },
+          {
+            "item": "72",
+            "count": "1"
+          },
+          {
+            "item": "70",
+            "count": "1"
+          },
+          {
+            "item": "106",
+            "count": "1"
+          },
+          {
+            "item": "8",
+            "count": "1"
+          },
+          {
+            "item": "75",
+            "count": "1"
+          },
+          {
+            "item": "108",
+            "count": "1"
+          },
+          {
+            "item": "96",
+            "count": "1"
+          },
+          {
+            "item": "13",
+            "count": "1"
+          },
+          {
+            "item": "41",
+            "count": "1"
+          }
+        ],
+        "smallest": "1",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368092,
+      "name": "url",
+      "dataTypeName": "url",
+      "description": "The online link to the natural site's webpage.",
+      "fieldName": "url",
+      "position": 2,
+      "renderTypeName": "url",
+      "tableColumnId": 173353917,
+      "format": {},
+      "subColumnTypes": [
+        "url",
+        "description"
+      ]
+    },
+    {
+      "id": 651368093,
+      "name": "Prop_ID",
+      "dataTypeName": "text",
+      "description": "A unique identifier for the property or properties the natural area belongs to. The first character is a abbreviation of the borough, followed by a 3 digit number. Anything after the first 4 characters represents a subproperty.",
+      "fieldName": "propid",
+      "position": 3,
+      "renderTypeName": "text",
+      "tableColumnId": 138333914,
+      "cachedContents": {
+        "non_null": "111",
+        "largest": "X308, X309",
+        "null": "0",
+        "top": [
+          {
+            "item": "M010",
+            "count": "3"
+          },
+          {
+            "item": "Q007",
+            "count": "1"
+          },
+          {
+            "item": "M071",
+            "count": "1"
+          },
+          {
+            "item": "R147",
+            "count": "1"
+          },
+          {
+            "item": "Q469",
+            "count": "1"
+          },
+          {
+            "item": "Q472",
+            "count": "1"
+          },
+          {
+            "item": "R153",
+            "count": "1"
+          },
+          {
+            "item": "R131",
+            "count": "1"
+          },
+          {
+            "item": "R136",
+            "count": "1"
+          },
+          {
+            "item": "R151",
+            "count": "1"
+          },
+          {
+            "item": "Q520",
+            "count": "1"
+          },
+          {
+            "item": "R005",
+            "count": "1"
+          },
+          {
+            "item": "R048",
+            "count": "1"
+          },
+          {
+            "item": "R027",
+            "count": "1"
+          },
+          {
+            "item": "R149",
+            "count": "1"
+          },
+          {
+            "item": "R124",
+            "count": "1"
+          },
+          {
+            "item": "R148",
+            "count": "1"
+          },
+          {
+            "item": "X142",
+            "count": "1"
+          },
+          {
+            "item": "R031",
+            "count": "1"
+          },
+          {
+            "item": "Q387B",
+            "count": "1"
+          }
+        ],
+        "smallest": "B018",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368094,
+      "name": "location",
+      "dataTypeName": "text",
+      "description": "",
+      "fieldName": "location",
+      "position": 4,
+      "renderTypeName": "text",
+      "tableColumnId": 173353922,
+      "cachedContents": {
+        "non_null": "111",
+        "largest": "Zoe St., Husson St., Naughton Ave., Seaver Ave.",
+        "null": "0",
+        "top": [
+          {
+            "item": "61 Ave. bet. Marathon Pkwy., Commonwealth Blvd. and 242 St.",
+            "count": "1"
+          },
+          {
+            "item": "Pralls River and Arthur Kill",
+            "count": "1"
+          },
+          {
+            "item": "Bergen Ave., E. 76 St., Paerdegat Ave. North",
+            "count": "1"
+          },
+          {
+            "item": "Fountain Ave., 75 St. bet. Belt Pkwy., Flatlands Ave.,",
+            "count": "1"
+          },
+          {
+            "item": "Gravesend Bay, Bay 44 St. to Bay 49 St., Shore Pkwy.",
+            "count": "1"
+          },
+          {
+            "item": "Billiou St. and Comely St. bet. Huguenot Ave. and Kingdom Ave.",
+            "count": "1"
+          },
+          {
+            "item": "Jamaica Bay west of Cross Bay Blvd. bet. E 1 Rd. and E. 10 Rd.",
+            "count": "1"
+          },
+          {
+            "item": "West Shore Exwy. to Kill Van Kull from River Rd. to South Ave.",
+            "count": "1"
+          },
+          {
+            "item": "10 Ave. bet. Academy St. and the Harlem River",
+            "count": "1"
+          },
+          {
+            "item": "Goethals Rd. N., Meeker Ave., Morrow St.",
+            "count": "1"
+          },
+          {
+            "item": "Page Ave., Hylan Blvd., and Amboy Rd.",
+            "count": "1"
+          },
+          {
+            "item": "Flatbush Ave., Belt Pkwy., Mill Basin",
+            "count": "1"
+          },
+          {
+            "item": "Palisade Av, Douglas Av bet. W 235 St and W 237 St.",
+            "count": "1"
+          },
+          {
+            "item": "Hylan Blvd. from Sharrott Ave. to Seguine Ave.",
+            "count": "1"
+          },
+          {
+            "item": "Broadway, Jerome Ave,City Line,Van Cortlandt Pk S",
+            "count": "1"
+          },
+          {
+            "item": "North of Arlington Yard; Richmond Terrace btw Catherine Pl. and Holland AVe.",
+            "count": "1"
+          },
+          {
+            "item": "Flatlands Ave, Louisiana Ave., E 108 St. and Belt Parkway",
+            "count": "1"
+          },
+          {
+            "item": "Northern Blvd., 244 St. to 247 St., Douglas Rd., Little Neck Bay",
+            "count": "1"
+          },
+          {
+            "item": "Newark Bay to Richmond Ter.",
+            "count": "1"
+          },
+          {
+            "item": "Forest Ave., Victory Blvd., bet. Clove Rd. and Brookside Ave., Royal Oak Rd.",
+            "count": "1"
+          }
+        ],
+        "smallest": "10 Ave. bet. Academy St. and the Harlem River",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368095,
+      "name": "Name",
+      "dataTypeName": "text",
+      "description": "The name of the natural area.\n",
+      "fieldName": "name",
+      "position": 5,
+      "renderTypeName": "text",
+      "tableColumnId": 173353916,
+      "cachedContents": {
+        "non_null": "111",
+        "largest": "Wolfe's Pond Park natural areas",
+        "null": "0",
+        "top": [
+          {
+            "item": "Ingram Woods natural area",
+            "count": "1"
+          },
+          {
+            "item": "Givans Creek Woods natural area",
+            "count": "1"
+          },
+          {
+            "item": "Old Place Creek natural area",
+            "count": "1"
+          },
+          {
+            "item": "Marine Park natural areas",
+            "count": "1"
+          },
+          {
+            "item": "Long Pond natural area",
+            "count": "1"
+          },
+          {
+            "item": "Pelham Bay Park natural areas",
+            "count": "1"
+          },
+          {
+            "item": "Douglaston Golf Course natural areas",
+            "count": "1"
+          },
+          {
+            "item": "Brady's Pond natural area",
+            "count": "1"
+          },
+          {
+            "item": "Clearview Park natural area",
+            "count": "1"
+          },
+          {
+            "item": "Prospect Park natural areas",
+            "count": "1"
+          },
+          {
+            "item": "Seton Falls Park natural area",
+            "count": "1"
+          },
+          {
+            "item": "Mill Rock natural area",
+            "count": "1"
+          },
+          {
+            "item": "Rockaway Beach and Boardwalk natural area",
+            "count": "1"
+          },
+          {
+            "item": "Fort Tryon natural areas",
+            "count": "1"
+          },
+          {
+            "item": "Gwen Ifill Park natural area",
+            "count": "1"
+          },
+          {
+            "item": "Inwood Hill natural area",
+            "count": "1"
+          },
+          {
+            "item": "Graniteville Swamp natural area",
+            "count": "1"
+          },
+          {
+            "item": "Ocean Breeze Park natural area",
+            "count": "1"
+          },
+          {
+            "item": "Pralls Island natural area",
+            "count": "1"
+          },
+          {
+            "item": "Arden Woods natural area",
+            "count": "1"
+          }
+        ],
+        "smallest": "Alley Pond Park natural areas",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368096,
+      "name": "lat",
+      "dataTypeName": "number",
+      "description": "Geographic coordinates for the center point of the natural area.",
+      "fieldName": "lat",
+      "position": 6,
+      "renderTypeName": "number",
+      "tableColumnId": 173353915,
+      "cachedContents": {
+        "non_null": "111",
+        "largest": "40.9002",
+        "null": "0",
+        "top": [
+          {
+            "item": "40.5207",
+            "count": "1"
+          },
+          {
+            "item": "40.637",
+            "count": "1"
+          },
+          {
+            "item": "40.5527",
+            "count": "1"
+          },
+          {
+            "item": "40.649",
+            "count": "1"
+          },
+          {
+            "item": "40.5982",
+            "count": "1"
+          },
+          {
+            "item": "40.6052",
+            "count": "1"
+          },
+          {
+            "item": "40.5917",
+            "count": "1"
+          },
+          {
+            "item": "40.8584",
+            "count": "1"
+          },
+          {
+            "item": "40.8802",
+            "count": "1"
+          },
+          {
+            "item": "40.6037",
+            "count": "1"
+          },
+          {
+            "item": "40.6786",
+            "count": "1"
+          },
+          {
+            "item": "40.6505",
+            "count": "1"
+          },
+          {
+            "item": "40.5402",
+            "count": "1"
+          },
+          {
+            "item": "40.7751",
+            "count": "1"
+          },
+          {
+            "item": "40.5977",
+            "count": "1"
+          },
+          {
+            "item": "40.533",
+            "count": "1"
+          },
+          {
+            "item": "40.6128",
+            "count": "1"
+          },
+          {
+            "item": "40.8787",
+            "count": "1"
+          },
+          {
+            "item": "40.5875",
+            "count": "1"
+          },
+          {
+            "item": "40.6194",
+            "count": "1"
+          }
+        ],
+        "smallest": "40.4999",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368097,
+      "name": "lon",
+      "dataTypeName": "number",
+      "description": "Geographic coordinates for the center point of the natural area.",
+      "fieldName": "lon",
+      "position": 7,
+      "renderTypeName": "number",
+      "tableColumnId": 173353914,
+      "cachedContents": {
+        "non_null": "111",
+        "largest": "-73.7327",
+        "null": "0",
+        "top": [
+          {
+            "item": "-74.175",
+            "count": "2"
+          },
+          {
+            "item": "-74.174",
+            "count": "2"
+          },
+          {
+            "item": "-74.1999",
+            "count": "1"
+          },
+          {
+            "item": "-73.8512",
+            "count": "1"
+          },
+          {
+            "item": "-74.0908",
+            "count": "1"
+          },
+          {
+            "item": "-73.7919",
+            "count": "1"
+          },
+          {
+            "item": "-73.7628",
+            "count": "1"
+          },
+          {
+            "item": "-74.1414",
+            "count": "1"
+          },
+          {
+            "item": "-73.9644",
+            "count": "1"
+          },
+          {
+            "item": "-74.1492",
+            "count": "1"
+          },
+          {
+            "item": "-73.7813",
+            "count": "1"
+          },
+          {
+            "item": "-74.2008",
+            "count": "1"
+          },
+          {
+            "item": "-73.835",
+            "count": "1"
+          },
+          {
+            "item": "-74.2341",
+            "count": "1"
+          },
+          {
+            "item": "-74.1584",
+            "count": "1"
+          },
+          {
+            "item": "-74.23",
+            "count": "1"
+          },
+          {
+            "item": "-74.1903",
+            "count": "1"
+          },
+          {
+            "item": "-73.8032",
+            "count": "1"
+          },
+          {
+            "item": "-73.8865",
+            "count": "1"
+          },
+          {
+            "item": "-73.8045",
+            "count": "1"
+          }
+        ],
+        "smallest": "-74.2535",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368098,
+      "name": "access_to_trails",
+      "dataTypeName": "checkbox",
+      "description": "Indicates whether the natural area has access to trails.\n",
+      "fieldName": "access_to_trails",
+      "position": 8,
+      "renderTypeName": "checkbox",
+      "tableColumnId": 173353913,
+      "cachedContents": {
+        "non_null": "110",
+        "null": "1",
+        "top": [
+          {
+            "item": true,
+            "count": "62"
+          },
+          {
+            "item": false,
+            "count": "48"
+          }
+        ],
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368099,
+      "name": "access_to_water",
+      "dataTypeName": "checkbox",
+      "description": "Indicates whether the natural area has access to water.\n",
+      "fieldName": "access_to_water",
+      "position": 9,
+      "renderTypeName": "checkbox",
+      "tableColumnId": 173353912,
+      "cachedContents": {
+        "non_null": "110",
+        "null": "1",
+        "top": [
+          {
+            "item": false,
+            "count": "57"
+          },
+          {
+            "item": true,
+            "count": "53"
+          }
+        ],
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368100,
+      "name": "access_to_kayak_canoe",
+      "dataTypeName": "checkbox",
+      "description": "Indicates whether the natural area has access to kayak/canoes.\n",
+      "fieldName": "access_to_kayak_canoe",
+      "position": 10,
+      "renderTypeName": "checkbox",
+      "tableColumnId": 173353911,
+      "cachedContents": {
+        "non_null": "110",
+        "null": "1",
+        "top": [
+          {
+            "item": false,
+            "count": "91"
+          },
+          {
+            "item": true,
+            "count": "19"
+          }
+        ],
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368101,
+      "name": "forest_acres",
+      "dataTypeName": "number",
+      "description": "Total acreage of the forests within the natural area.\n",
+      "fieldName": "forest_acres",
+      "position": 11,
+      "renderTypeName": "number",
+      "tableColumnId": 173353910,
+      "cachedContents": {
+        "non_null": "110",
+        "largest": "1234.97",
+        "null": "1",
+        "top": [
+          {
+            "item": "0",
+            "count": "11"
+          },
+          {
+            "item": "197.526",
+            "count": "1"
+          },
+          {
+            "item": "11.506",
+            "count": "1"
+          },
+          {
+            "item": "46.3822",
+            "count": "1"
+          },
+          {
+            "item": "30.805",
+            "count": "1"
+          },
+          {
+            "item": "2.80254",
+            "count": "1"
+          },
+          {
+            "item": "734.447",
+            "count": "1"
+          },
+          {
+            "item": "16.746",
+            "count": "1"
+          },
+          {
+            "item": "8.38433",
+            "count": "1"
+          },
+          {
+            "item": "8.94292",
+            "count": "1"
+          },
+          {
+            "item": "4.40855",
+            "count": "1"
+          },
+          {
+            "item": "3.36854",
+            "count": "1"
+          },
+          {
+            "item": "123.404",
+            "count": "1"
+          },
+          {
+            "item": "6.30365",
+            "count": "1"
+          },
+          {
+            "item": "3.87522",
+            "count": "1"
+          },
+          {
+            "item": "3.00547",
+            "count": "1"
+          },
+          {
+            "item": "2.61792",
+            "count": "1"
+          },
+          {
+            "item": "3.963",
+            "count": "1"
+          },
+          {
+            "item": "5.09362",
+            "count": "1"
+          },
+          {
+            "item": "27.275",
+            "count": "1"
+          }
+        ],
+        "smallest": "0",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368102,
+      "name": "salt_marsh_acres",
+      "dataTypeName": "number",
+      "description": "Total acreage of the salt marshes within the natural area.",
+      "fieldName": "salt_marsh_acres",
+      "position": 12,
+      "renderTypeName": "number",
+      "tableColumnId": 173353909,
+      "cachedContents": {
+        "non_null": "110",
+        "largest": "231.121",
+        "null": "1",
+        "top": [
+          {
+            "item": "0",
+            "count": "57"
+          },
+          {
+            "item": "0.00785125",
+            "count": "1"
+          },
+          {
+            "item": "2.71291",
+            "count": "1"
+          },
+          {
+            "item": "0.839731",
+            "count": "1"
+          },
+          {
+            "item": "25.4913",
+            "count": "1"
+          },
+          {
+            "item": "1.56794",
+            "count": "1"
+          },
+          {
+            "item": "13.7592",
+            "count": "1"
+          },
+          {
+            "item": "13.5884",
+            "count": "1"
+          },
+          {
+            "item": "37.79",
+            "count": "1"
+          },
+          {
+            "item": "16.9226",
+            "count": "1"
+          },
+          {
+            "item": "4.16426",
+            "count": "1"
+          },
+          {
+            "item": "102.204",
+            "count": "1"
+          },
+          {
+            "item": "0.161778",
+            "count": "1"
+          },
+          {
+            "item": "1.1022",
+            "count": "1"
+          },
+          {
+            "item": "129.09",
+            "count": "1"
+          },
+          {
+            "item": "0.54328",
+            "count": "1"
+          },
+          {
+            "item": "1.80088",
+            "count": "1"
+          },
+          {
+            "item": "231.121",
+            "count": "1"
+          },
+          {
+            "item": "0.0402891",
+            "count": "1"
+          },
+          {
+            "item": "0.252222",
+            "count": "1"
+          }
+        ],
+        "smallest": "0",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368103,
+      "name": "freshwater_wetland_acres",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "freshwater_wetland_acres",
+      "position": 13,
+      "renderTypeName": "number",
+      "tableColumnId": 173353921,
+      "cachedContents": {
+        "non_null": "110",
+        "largest": "96.3616",
+        "null": "1",
+        "top": [
+          {
+            "item": "0",
+            "count": "45"
+          },
+          {
+            "item": "1.52929",
+            "count": "1"
+          },
+          {
+            "item": "2.64452",
+            "count": "1"
+          },
+          {
+            "item": "3.98712",
+            "count": "1"
+          },
+          {
+            "item": "0.598522",
+            "count": "1"
+          },
+          {
+            "item": "8.54088",
+            "count": "1"
+          },
+          {
+            "item": "96.3616",
+            "count": "1"
+          },
+          {
+            "item": "2.8155",
+            "count": "1"
+          },
+          {
+            "item": "8.11037",
+            "count": "1"
+          },
+          {
+            "item": "0.85989",
+            "count": "1"
+          },
+          {
+            "item": "49.6893",
+            "count": "1"
+          },
+          {
+            "item": "0.0500555",
+            "count": "1"
+          },
+          {
+            "item": "0.00883031",
+            "count": "1"
+          },
+          {
+            "item": "0.279728",
+            "count": "1"
+          },
+          {
+            "item": "0.170982",
+            "count": "1"
+          },
+          {
+            "item": "0.33865",
+            "count": "1"
+          },
+          {
+            "item": "0.00851067",
+            "count": "1"
+          },
+          {
+            "item": "0.246901",
+            "count": "1"
+          },
+          {
+            "item": "2.17279",
+            "count": "1"
+          },
+          {
+            "item": "22.9554",
+            "count": "1"
+          }
+        ],
+        "smallest": "0",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368104,
+      "name": "grassland_acres",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "grassland_acres",
+      "position": 14,
+      "renderTypeName": "number",
+      "tableColumnId": 173353920,
+      "cachedContents": {
+        "non_null": "110",
+        "largest": "221.339",
+        "null": "1",
+        "top": [
+          {
+            "item": "0",
+            "count": "14"
+          },
+          {
+            "item": "0.37113",
+            "count": "1"
+          },
+          {
+            "item": "0.278819",
+            "count": "1"
+          },
+          {
+            "item": "221.339",
+            "count": "1"
+          },
+          {
+            "item": "16.8547",
+            "count": "1"
+          },
+          {
+            "item": "0.00951832",
+            "count": "1"
+          },
+          {
+            "item": "179.648",
+            "count": "1"
+          },
+          {
+            "item": "2.59817",
+            "count": "1"
+          },
+          {
+            "item": "4.53498",
+            "count": "1"
+          },
+          {
+            "item": "0.0581179",
+            "count": "1"
+          },
+          {
+            "item": "0.401451",
+            "count": "1"
+          },
+          {
+            "item": "6.16788",
+            "count": "1"
+          },
+          {
+            "item": "6.7202",
+            "count": "1"
+          },
+          {
+            "item": "4.75129",
+            "count": "1"
+          },
+          {
+            "item": "0.0454546",
+            "count": "1"
+          },
+          {
+            "item": "0.660803",
+            "count": "1"
+          },
+          {
+            "item": "1.60803",
+            "count": "1"
+          },
+          {
+            "item": "0.0101726",
+            "count": "1"
+          },
+          {
+            "item": "1.07854",
+            "count": "1"
+          },
+          {
+            "item": "28.901",
+            "count": "1"
+          }
+        ],
+        "smallest": "0",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368105,
+      "name": "streams_miles",
+      "dataTypeName": "number",
+      "description": "Total length of water streams in the natural area in miles.",
+      "fieldName": "streams_miles",
+      "position": 15,
+      "renderTypeName": "number",
+      "tableColumnId": 173353908,
+      "cachedContents": {
+        "non_null": "110",
+        "largest": "231.121",
+        "null": "1",
+        "top": [
+          {
+            "item": "0",
+            "count": "57"
+          },
+          {
+            "item": "0.00785125",
+            "count": "1"
+          },
+          {
+            "item": "2.71291",
+            "count": "1"
+          },
+          {
+            "item": "0.839731",
+            "count": "1"
+          },
+          {
+            "item": "25.4913",
+            "count": "1"
+          },
+          {
+            "item": "1.56794",
+            "count": "1"
+          },
+          {
+            "item": "13.7592",
+            "count": "1"
+          },
+          {
+            "item": "13.5884",
+            "count": "1"
+          },
+          {
+            "item": "37.79",
+            "count": "1"
+          },
+          {
+            "item": "16.9226",
+            "count": "1"
+          },
+          {
+            "item": "4.16426",
+            "count": "1"
+          },
+          {
+            "item": "102.204",
+            "count": "1"
+          },
+          {
+            "item": "0.161778",
+            "count": "1"
+          },
+          {
+            "item": "1.1022",
+            "count": "1"
+          },
+          {
+            "item": "129.09",
+            "count": "1"
+          },
+          {
+            "item": "0.54328",
+            "count": "1"
+          },
+          {
+            "item": "1.80088",
+            "count": "1"
+          },
+          {
+            "item": "231.121",
+            "count": "1"
+          },
+          {
+            "item": "0.0402891",
+            "count": "1"
+          },
+          {
+            "item": "0.252222",
+            "count": "1"
+          }
+        ],
+        "smallest": "0",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368106,
+      "name": "description",
+      "dataTypeName": "text",
+      "description": "Text description of the natural area.",
+      "fieldName": "description",
+      "position": 16,
+      "renderTypeName": "text",
+      "tableColumnId": 173353906,
+      "cachedContents": {
+        "non_null": "111",
+        "largest": "Willow and Meadow Lakes together represent the largest mostly-freshwater water bodies in Queens, and among the largest freshwater water bodies in the city. The 98.5-acre Willow Lake natural area has been managed as habitat since the 1930s when it was constructed out of salt marsh for the 1939 World's Fair. New York State later designated it a protected freshwater wetland in 1976. In 1996, members of Boy Scout Troop 530 and students from John Bowne High School reconstructed the nature trail around Willow Lake. The half-mile wood chip trail is an enjoyable ramble through 55 acres of plant life, migratory bird habitats, and wildlife native to New York State. True to its namesake, the Willow Lake area is home to a wide variety of willows, plants belonging to the Salix genus, including the tall white willow (Salix alba), the weeping willow (Salix babylonica), the shorter goat willow (Salix caprea), and the pussy willow (Salix discolor). Other plants, trees, and flowers one might encounter while on a stroll are the blue flag iris (Iris versicolor), eastern cottonwood (Populus deltoides), staghorn suman (Rhus typhina), phragmites (Phragmites australis), black cherry (Prunus serotina), elderberry (Sambucus canadensis), and white waterlilies (Nymphaea odorata). Willow Lake is a bird watcher's paradise. Northern shovelers (Spatula clypeata), yellow warblers (Setophaga petechia), black-throated green warblers (Setophaga virens), savannah sparrows (Passerculus sandwichensis), northern rough-winged swallows (Stelgidopteryx serripennis), northern flickers (Colaptes auratus), white-crowned sparrows (Zonotrichia leucophrys), swamp sparrows (Melospiza georgiana), eastern meadowlarks (Sturnella magna), American pipits (Anthus rubescens), marsh wrens (Cistothorus palustris), red-winged blackbirds (Agelaius phoeniceus), great egret (Ardea alba), mallards (Anas platyrhynchos), and ring-necked pheasants (Phasianus colchicus) have all been recorded at Willow Lake. In and around the lake one can also spot the eastern painted turtle (Chrysemys picta), muskrats (Ondatra zibethicus), carp (Cyprinus carpio), and killfish (Fundulus spp.).",
+        "null": "0",
+        "top": [
+          {
+            "item": "Nestled between sport fields and open water in City Island are 1.5 acres of embayments with thriving salt marsh dominated by smooth cordgrass (Sporobolus alterniflorus), rock boulders, and mudflats that become tidally submerged twice daily. Visitors and students at the adjacent P.S. 175 can observe herons, horseshoe crabs, fiddler crabs, and ribbed mussel beds. Note: Access is by appointment only.",
+            "count": "1"
+          },
+          {
+            "item": "Last Chance Pond is a 4-acre park in the New Creek Watershed. The park is dominated by an open water pond with emergent freshwater wetlands flanking the pond's edge. These freshwater wetlands contain species such as arrow arum (Peltandra virginica) and cattails (Typha spp). The surrounding floodplain forest and forested freshwater wetland is home to silver maples (Acer saccharinum), blueberries (Vaccinium spp), and skunk cabbage (Symplocarpus foetidus). In 2022, the New York City Department\u00a0of Environmental Protection reconstructed the wetlands in the park to contribute to a \"Bluebelt\" system that slows and detains stormwater from upstream in the watershed to help manage flooding in the neighborhood.",
+            "count": "1"
+          },
+          {
+            "item": "Mill Rock is a small 2.7-acre rocky island in the East River. It was enlargened with blasted rock from the East River in the 20th\u00a0century, and after no longer being used for military or commercial purposes, soil accumulated and trees and shrubs volunteered. It has been home to nesting colonies of wading shorebirds and is still surveyed as part of NYC Bird Alliance's Harbor Herons survey. While experienced kayakers may approach the island by water, no landing should occur because birds can be easily disturbed.",
+            "count": "1"
+          },
+          {
+            "item": "Van Cortlandt Park's natural areas are the City's third largest, and comprise more than half of the 1,150-acre park. The northern section of the park has five distinct natural areas totalling 640 acres: the Northwest and Northeast Forests, Croton Woods, Tibbetts Brook/Hester & Piero's Mill Pond, and Vault Hill. Among the many animals that burrow, nest, feed, and rest in this park, some of the most noteworthy are red fox (Vulpes vulpes), which have been seen in the hilly forests, and a small flock of eastern bluebirds (Sialia sialis), New York\u2019s state bird, which have been glimpsed crossing the Vault Hill meadow. In recent years, coyotes (Canis latrans) have also denned in Van Cortlandt Park, with the first report of coyote pups in the park in 2002. The park is best experienced by exploring one of its many nature trails. Fordham gneiss, one of the oldest rock formations on Earth, creates Van Cortlandt\u2019s dramatic cliffs in the Northwest Forest, the largest forest in the park (188 acres). This oak-hickory forest grows on rocky heights overlooking valleys dominated by tulip trees (Liriodendron tulipifera) and century-old oaks. Ground layer wildflowers are extraordinarily diverse in the Northwest Forest, including bloodroot (Sanguinaria canadensis), trout lily (Erythronium americanum), rattlesnake root (Prenantles racemosa), and many asters, such as heart-leafed aster (Aster divaricatus). The forest contains one of the highest concentrations of rare plants in the city, including giant yellow hyssop (Agastache neptoides), golden seal (Hydrastis canadensis), and wingstem (Verbesina alternifolia). The Northeast Forest's low-lying, moisture-retaining land is ideal for sweetgum (Liquidambar styraciflua), red maple (Acer rubrum), and pin oak (Quercus palustris). Meadows are not typically found within the city, yet Vault Hill, the Van Cortlandt family burial grounds, boasts one of the prettiest and most varied, composed of switchgrass (Panicum virgatum), little bluestem (Schizachyrium scoparium), and such wildflowers as birdsfoot trefoil (Lotus corniculatus), ironweed (Veronia noveboracensis), and Joe-Pye weed (Eutrochum sp.). Tibbetts Brook and its associated wetlands are a must-see for bird watchers, who have observed predators like barred owls (Strix varia) and red-tailed hawks (Buteo jamaicensis) hunt, and wood ducks (Aix sponsa), known for jumping from their high nests soon after hatching. Tibbetts Brook\u00a0flows north-south through the Park and cuts through soft Inwood marble on its way from Westchester to Spuyten Duyvil (now the Harlem River), and feeds Hester & Piero's Mill Pond (previously known as Van Cortlandt Lake), which was first created by a mill dam around 1700. Through community advocacy and a collaboration with NYC Parks and New York\u00a0State, the New York City Department of Environmental Protection is reconnecting Tibbetts Brook to the Harlem River by constructing a new channel and diverting it out of the sewer system into which it was piped in the early 1900s.",
+            "count": "1"
+          },
+          {
+            "item": "The Staten Island Greenbelt is a flagship park located in the heart of Staten Island, comprised of eight unique properties that are connected by a network of hiking trails and bisected by roads in some locations. Blood Root Valley, Deere Park, High Rock Park, LaTourette Park, Reed's Basket Willow Swamp, Willowbrook Park, Willowbrook Parkway, and the William T.\u00a0Davis Wildlife Refuge are all considered part of the Greenbelt system. Together they comprise almost 3,000 acres of land dedicated to a range of passive and active recreational activities. Within its boundaries are mature forests, wetlands, lakes, ponds, and streams where one can hike, explore nature, and relax. Blood Root Valley includes 140 acres of natural areas, featuring streams, red maple swamp forests, and geologic features remaining after the last ice age. It is also home to nearly an acre of the globally rare plant community serpentine grassland. This habitat consists of mostly herbaceous plant species that can thrive in soils that contain naturally high levels of heavy metals as a result of serpentinite bedrock. Several rare plant species can be found in Blood Root Valley including green milkweed (Asclepias viridiflora) and globe flatsedge (Cyperus echinatus). Many bird species use the park for nesting and foraging, including the pileated woodpecker (Dryocopus pileatus). Deere Park also includes evidence of glacial movement from the last Ice Age, which ended about 15,000 years ago. The variety of soils deposited during the glacier\u2019s passage allowed a diversity of plant and animal species to inhabit the region. Today, these areas function as resting places for migratory birds. A thick oak forest dominates the property, with an undergrowth speckled by azaleas (Rhododendron spp.) and wild blueberries (Vaccinum spp.). Often referred to as one of the most tranquil places in New York City, High Rock Park is noted for its quiet ponds and deep woods. The variety of habitats, including forests, meadows, and freshwater wetlands supports a diverse array of plants and wildlife. Dense forests of red maple (Acer rubrum), American beech (Fagus grandifolia), oaks (Quercus spp.), and hickory (Carya spp.) provide deep shade that is punctuated in the spring by the abundant pink flowers of pinxter azalea (Rhododendron periclymenoides) is abundant. Visitors can also view a rare grove of persimmon (Diospyros virginiana), a tree more common to the South. LaTourette Park, like much of the surrounding area, was once the farm property of David (1786-1864) and Ann (1794-1862) LaTourette. Near the Rockland Avenue and Brielle Avenue intersection are the serpentine uplands of Heyerdahl Hill. In the northeastern section of LaTourette Park is Bucks Hollow, which has habitat for the tiny spring peeper frog (Pseudacris crucifer), and the gray tree frog (Hyla veriscolor). Reed's Basket Willow Swamp Park is a steep wooded site that was once headwaters to the New Creek, before the creek in the park was directed into pipe and covered. The highest elevations of the Park slope down to a swamp dominated by common reed (Phragmites australis) that outcompetes native marsh plants in the wetland. In 1978, Reed's Basket Willow Swamp was designated as a protected freshwater wetland by the New York State Department of Environmental Conservation, ensuring its preservation under state law. The swamp, and its associated springs and creek, provide breeding habitat for dusky (Desmognathus fuscus) and northern red salamanders (Pseudotriton ruber), both rare on Staten Island and elsewhere in the city. Willowbrook Park and Parkway include ecosystems such as red maple-sweetgum forest, forested wetlands, and coastal oak hickory forest. Undisturbed areas have mid-late succesional tree species, with minimal understory shrubs and herbaceous species due to heavy deer browse. There was a farm in this area historically, with the abandoned farm areas consisting of open canopy areas and rock dumps. Willowbrook Parkway represents a never-built vehicular thoroughfare that now weaves a nature trail through two neighborhoods. The William T. Davis Wildlife refuge was the first designated wildlife preserve in New York. In 1928, William T. Davis (a renowned naturalist and entomologist) and the Audubon Society successfully secured 52 acres as a wildlife and bird sanctuary. Over time, the refuge property was transferred to Parks and parcels were acquired \u2013 today it is over 400 acres in size. The refuge is remarkably diverse, containing broad expanses of salt meadow fringed by low marsh, forested uplands, rock outcrops, a swamp forest, and small, spring-fed ponds. The variety of habitat is reflected by abundant birdlife.",
+            "count": "1"
+          },
+          {
+            "item": "Spanning 5.3 acres, Springfield Park, named after the surrounding neighborhood of Springfield Gardens, was originally known as \u201cSpring Fields\u201d because of its system of natural ponds and creeks. In 2015, restoration actions at Springfield Pond included construction of freshwater treatment wetlands upstream of the pond as well as dredging in the pond itself, as a part of the New York City Department of Environmental Protection Bluebelt system for managing stormwater runoff. The pond is brackish with some tidal influence from Springfield Creek, which flows through salt marshes adjacent to the Idlewild Nature Center, under Rockaway Boulevard to Thurston Basin behind JFK Airport, and into Jamaica Bay. Springfield pond supports a diversity of native grasses and shrubs along its shoreline, as well as fish and the occassional blue crab.",
+            "count": "1"
+          },
+          {
+            "item": "Brant Point Wildlife Sanctuary, a 19.7-acre wetland area on Jamaica Bay, was established as a protected area under the Buffer the Bay program, a joint effort in the late 1980s by the Trust for Public Land and New York City Audubon (now called NYC Bird Alliance). The goal of this initiative was to reclaim land around Jamaica Bay in order to protect New York City\u2019s largest and most vital natural marshland. Brant Point Wildlife Sanctuary, located on the southern portion of the bay, was assigned to Parks in 1992. An additional parcel of land was acquired by condemnation for the City of New York in 1997 and then transferred to Parks. The Brant Point Wildlife Sanctuary provides nesting grounds for waterfowl and shore birds, which can be reliably observed every year. Notables include the snowy egret (Egretta thula) and the glossy ibis (Plegadis falcinellus).",
+            "count": "1"
+          },
+          {
+            "item": "Adjacent to Co-op City\u2019s urban development, Givans Creek Woods is a 10-acre natural area comprised of successional upland forests of oak and hickory, a low-lying wooded wetland, surrounding meadows, and rocky outcrops covered with mosses and lichens. The site contains fragments of several original habitats otherwise lost on the west bank of the Hutchinson River. The forest understory boasts flowering dogwood and several native ferns.",
+            "count": "1"
+          },
+          {
+            "item": "Mariners Marsh Park, located on the North Shore of Staten Island, is a unique and ecologically rich site characterized by its post-industrial landscape and diverse habitats. Spanning more than 100 acres, the park is notable for its large, contiguous freshwater system, a rarity in New York City. The park's landscape features a variety of ecosystems, including freshwater ponds, wooded wetlands, wet meadows, and upland forests, making it one of the largest remaining areas of wetlands and forest on Staten Island's North Shore. This ecological diversity supports a wide range of wildlife, including several high-priority species of greatest conservation need (SCGN) in New York State, such as the rusty blackbird (Euphagus carolinus), American black duck (Anas rubripes), and bay-breasted warbler (Setophaga castanea). The park also provides crucial habitats for amphibians such as green frogs (Lithobates clamitans), bullfrogs (Lithobates catesbeianus), spring-peepers (Pseudacris crucifer), and red-backed salamanders (Plethodon cinereus). Mariners Marsh Park has been closed to the public since 2001 due to significant contamination from its industrial past. The site requires substantial investment for rehabilitation, including efforts to restore its forest and wetland habitats and provide public access. Efforts to accomplish these goals are ongoing, with investments from both New York City and New York State to design and implement restoration and safe access.",
+            "count": "1"
+          },
+          {
+            "item": "Riverdale Park is known for its secluded beauty, thick woods, spectacular views of the Palisades along the Hudson, and for being a haven for birds. Twenty-seven bird species, including the screech owl (Otus asio), have been confirmed as breeding in the park. The bedrock of Riverdale is billion-year-old Fordham gneiss, the oldest rock formation in New York City. On top of the gneiss lies Inwood marble, which was once quarried in Riverdale for the production of lime. Remains of two lime kilns stand in the park today. Riverdale Park contains about 50 forested acres, including mature oak-hickory forest, a forest that occurs on well-drained sites, often on ridge tops, upper slopes, or south and west facing slopes. Composed mainly of five species of oak with black birch (Betula lenta) and hickory (Carya spp.) interspersed, the woods are on their way to becoming a mature or \"climax\" forest: a forest whose shade-tolerant seedlings will survive beneath their parents. Red oak (Quercus rubra) is most common here, identifiable by its bristle-tipped leaves and vertically striped bark. Other oaks include black (Quercus velutina), chestnut (Quercus montana), white (Quercus alba), and the water-favoring pin oak (Quercus palustris) growing further downslope. Although much of Riverdale Park has been cleared at one time or another, the southern end is covered by the same type of forest that existed in pre-colonial times, where tulip trees as tall as 110-feet rise from the slopes of the ravine. Red oaks, black birch, black cherry (Prunus serotina), and hickory are scattered throughout the canopy. At the end of the ravine, a small grove of witch hazel (Hamamelis vriginiana) grows on the eroded bluffs overlooking the Hudson. In the spring, woodland wildflowers like jack-in-the-pulpit (Arisaema spp.), bloodroot (Sanguinaria canadensis), and blue violet (Viola spp.) bloom along the shaded path. Later in summer, spikenard (Aralia racemosa), blue-stemmed goldenrod (Solidago caesia), and joe-pye weed (Eutrochium spp.) flower as well. The Alderbrook wetland and surrounding forest was the site of restoration efforts in 2003 to reduce the dominant knotweed (Reynoutria japonica) and make space for native, locally evolved plant species. Breeding birds found in this area include yellow warblers (Setophaga petechia) and common yellowthroats (Geothlypis trichas), both of whom nest in the dense shrubbery. The trails offer spectacular views and are at their most magical just before sunset, as light fades over the Hudson River. The Red Trail loop is easily accessible from the parking lot at Spaulding Lane and the entrance into the park at West 254th Street. At just under a mile long, it offers hikers views of the Hudson River through the shading mature canopy trees along the western ridge of this Forever Wild area while also passing through a small pine grove and mature oak-hickory forest. The Blue Trail is a short 0.6 miles hike through a red oak and tulip tree-dominated forest with varying sloping terrain.",
+            "count": "1"
+          },
+          {
+            "item": "In addition to its ballfields and playgrounds, Canarsie Park boasts more than 50 acres of natural area. The waters of Jamaica Bay historically stretched landward to cover all of where Canarsie Park is located today. By 1950, land reclamation activities had expanded the Brooklyn shoreline in this area by more than a quarter of a mile into the Bay, where the Belt Parkway now runs. By 2010, NYC Parks had completed the construction of a freshwater wetland in the west side of the Park, close to Paerdegat Basin, and in 2018 built a new greenway to connect park goers between the park's natural areas and its active recreation amenities. Today, the park's natural areas are home to coastal forest ecosystems with native tree species such staghorn sumac (Rhus typhina) and hackberry (Celtis occidentalis) in the midstory and towering eastern cottonwood (Populus deltoides) in the canopy. NYC Parks continues to manage the forest understory to control introduced plants that crowd out other species and plant more native tree species to establish in forest canopy gaps.",
+            "count": "1"
+          },
+          {
+            "item": "In the midst of a developed residential area, this 30-acre natural area, which includes an inlet off of Little Neck Bay, is an important habitat area for northeastern Queens. The natural area was protected in 1972 to save precious wetlands and forest from the increasing development. In the salt marsh of Udalls Cove Park, clapper rails (Rallus crepitans) stalk silently through the salt grasses. Snowy egrets (Egretta thula) carefully wade through the calm waters and osprey (Pandion haliaetus) dive for fish. Aurora Pond is located in the middle of the park, its placid waters alive with dragonflies and wood ducks (Aix sponsa). Raccoons (Procyon lotor) also hunt along the edges. Common reed (Phragmites australis) lines the brackish inlet known as Gabler's Creek, which flows into Little Neck Bay. Wooded uplands of silver maple (Acer saccharinum), black locust (Robinia pseudoacacia), and box elder (Acer negundo) are scattered about the cove.",
+            "count": "1"
+          },
+          {
+            "item": "Powell\u2019s Cove Park, within the College Point neighborhood of northern Queens, hugs the south and west shoreline of Powell\u2019s Cove, with stunning views of the East River and the Whitestone Bridge. The upland areas include informal trails and paths winding through a dense forest with a mix of native and introduced vegetation. Transitional scrub-shrub vegetation grows closer to the shoreline such as fragrant sumac (Rhus aromatica), juneberries (Amelanchier canadensis), and choke cherries (Prunus virginiana). Park users enjoy the peaceful setting and the winding walking trails.\u00a0A steep bank drops down to the water\u2019s edge where fringing low marsh wetlands give way to a broad intertidal mudflat and the waters of the western Long Island Sound. Some visitors also seek out the park to access the water\u2019s edge for fishing (although crabbing and collecting shellfish is prohibited due to contaminants and human health concerns). Wading birds such as snowy egrets (Egretta thula) and yellow-crowned night herons (Nyctanassa violacea) can be seen foraging in the cove\u2019s shallow waters, while Carolina wrens (Thryothorus ludovicianus), northern cardinals (Cardinalis cardinalis), and mourning doves (Zenaida macroura) are commonly observed in the upland. In 2022, a parcel of land at the park\u2019s northern edge was added to the park. A capital project will restore habitat and provide public access to this parcel with a new entrance from Powell\u2019s Cove Boulevard. New amenities will include an accessible outdoor classroom and gathering space with a get-down at the water\u2019s edge, several viewpoints with seating, as well as improved trail surfaces connecting the park addition to the existing park.",
+            "count": "1"
+          },
+          {
+            "item": "The 31-acre North Brother and South Brother Harbor Heron Islands are part of the Harbor Herons Region, a national recognized complex of uninhabited islands and expansive marshes essential for shorebirds, located right here in New York City. Gulls, herons, cormorants, ibises, and egrets prefer the seclusion of islands for nesting and rearing their young. They congregate at South Brother in the East River, and at several islands off Staten Island and in Jamaica Bay every spring. These birds have been the focus of extensive research, as their numbers fluctuate significantly between years and locations. However, even keeping these fluctuations in mind, the decline in number of birds in the New York Harbor is a source of significant concern for regional conservation biologists. While the numbers of great egrets and snowy egrets are holding steady or slightly increasing, black-crowned night heron and glossy ibis numbers are decreasing. The decline of the glossy ibis, a less abundant species locally, is less concerning because it had only recently expanded its historical range to include New York City. Black-crowned night herons, on the other hand, are in danger of disappearing from NYC by 2035 if current trends continue. NYC Bird Alliance, Parks staff, and many dedicated volunteers visit and count the number of nests, eggs, and/or baby birds at South Brother and the other Harbor Heron Islands. In order to gain an understanding of the population dynamics of these birds, data is shared and analyzed among scientists throughout the region.",
+            "count": "1"
+          },
+          {
+            "item": "The narrow bank of natural areas, totaling\u00a049 acres along the Cross Island Parkway, border Little Neck Bay and include tidally-inundated shoreline and salt marsh habitats. These natural areas serve as a connector between the larger natural areas in Fort Totten Park to the north and Alley Pond Park to the south. Tidal wetlands in this area are a mix of salt marsh grasses and Phragmites australis. Sea level rise threatens these fringing marshes and NYC Parks is working to restore them, as in the living shoreline restoration in adjacent parts of Alley Pond Park. Cyclists and joggers can observe these natural areas along Joe Michaels Mile.",
+            "count": "1"
+          },
+          {
+            "item": "This small 11-acre shoreline park was transferred to NYC Parks in 2010. In 2019, the park underwent capital improvements that included restoring the wooded slope to a maritime forest plant community and a coastal wetland transitional zone with plantings that are adapted to flooding. The overlook pier, paths, and seating areas provide excellent views of the Kill Van Kull, old piers, and a small fringing salt marsh.",
+            "count": "1"
+          },
+          {
+            "item": "Arbutus Woods Park consists of 3 acres of forested wetlands and a wet meadow. The park, part of the Arbutus Creek watershed and assigned to NYC Parks in 1994, was named after the trailing arbutus (Epigaea repens), a springtime ephemeral wildflower species that has been locally extinct since the 1940s. Many birds use this park, including five woodpecker species. While at one time NYC Parks planned to construct ballfields at this site, we have since designated this site as Forever Wild, reflecting the value we place on the natural area's role in stormwater management and habitat protection. Arbutus Woods Park is surrounded by a larger forested area managed by the New York City Department\u00a0of Environmental Protection.",
+            "count": "1"
+          },
+          {
+            "item": "Great Kills Park's natural areas cover 251 of the 330 total acres managed by NYC Parks at Great Kills Park. It is contiguous with\u00a0the National Park Service\u2019s Gateway National Recreation Area.\u00a0Together, these parks play a vital role in preserving Staten Island's coastal ecosystems. Great Kills Park's salt marshes, mudflats, dunes, beaches, and woodlands are an important stopover for migrating birds along the island\u2019s coast and nesting sites for osprey (Pandion haliaetus), killdeer (Charadrius vociferus), boat-tailed grackles (Quiscalus major), orchard orioles (Icterus spurius), and red-winged blackbirds (Agelaius phoeniceus). Birders have recorded over 271 species across the park, including rarities like the king eider (Somateria spectabilis), sandhill crane (Antigone canadensis), short-eared owl (Asio flammeus), and yellow-headed blackbird (Xanthocephalus xanthocephalus). Newly created paths link the community with woodlands, beaches, dunes, and coastal grasslands. Wild native flowering plants, including common milkweed (Asclepias syriaca), host to the monarch butterfly, saltmarsh fleabane (Pluchea odorata), New England aster (Symphyotrichum novae-angliae), and low bush blueberry (Vaccinium angustifolium), are abundant in the park and play a large role in providing food and habitat for pollinators such as bees, birds, bats, and other wildlife.",
+            "count": "1"
+          },
+          {
+            "item": "Ingram Woods is a small, 3.7-acre park in the Westerleigh neighborhood of Staten Island. Upland deciduous forests support groves of red oak (Quercus rubra), American beech (Fagus grandifolia), and sweetgum (Liquidambar styraciflua), which is the most common tree in New York City. The midstory is dominated by tangles of greenbriar (Smilax rotundifolia) and burning bush (Euonymus alatus), an introduced species that is commonly planted in gardens because of its attractive red foliage in the fall. The understory is dotted with white wood aster (Eurybia divaricata), false solomon's seal (Maianthemum racemosum), and maple leaf viburnum (Viburnum acerifolium). This small park, nestled within a residential development, offers locals a refreshing dose of nature, where they can pause to listen to the songbirds, take a leisurely stroll with their dog, or catch some fresh air.",
+            "count": "1"
+          },
+          {
+            "item": "The 3.5-acre restored natural area within Calvert Vaux Park features a sandy beach along Coney Island Creek specifically designed in 2011 to provide horseshoe crab spawning habitat. Hundreds of horseshoe crabs gather each May and June during the full and new moon high tides to lay their eggs. Park staff lead volunteers to monitor horseshoe crabs every year. Salt marsh and maritime shrubland provide additional foraging and nesting habitat for a variety of migratory shorebirds that visitors can observe from the overlook at this Forever Wild site.",
+            "count": "1"
+          }
+        ],
+        "smallest": "Adjacent to Co-op City\u2019s urban development, Givans Creek Woods is a 10-acre natural area comprised of successional upland forests of oak and hickory, a low-lying wooded wetland, surrounding meadows, and rocky outcrops covered with mosses and lichens. The site contains fragments of several original habitats otherwise lost on the west bank of the Hutchinson River. The forest understory boasts flowering dogwood and several native ferns.",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368107,
+      "name": "accessible_to_public",
+      "dataTypeName": "checkbox",
+      "description": "Indicates if the natural area is accessible to the public.\n",
+      "fieldName": "accessible_to_public",
+      "position": 17,
+      "renderTypeName": "checkbox",
+      "tableColumnId": 173353907,
+      "cachedContents": {
+        "non_null": "108",
+        "null": "3",
+        "top": [
+          {
+            "item": true,
+            "count": "75"
+          },
+          {
+            "item": false,
+            "count": "33"
+          }
+        ],
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368108,
+      "name": "best_access_point",
+      "dataTypeName": "text",
+      "description": "Google Maps link to the best point to access and enter the natural area.\n",
+      "fieldName": "best_access_point",
+      "position": 18,
+      "renderTypeName": "text",
+      "tableColumnId": 173353918,
+      "cachedContents": {
+        "non_null": "108",
+        "largest": "n/a - no public access",
+        "null": "3",
+        "top": [
+          {
+            "item": "n/a - no public access",
+            "count": "35"
+          },
+          {
+            "item": "https://maps.app.goo.gl/GHoSiWBsUM1zoe9e9",
+            "count": "2"
+          },
+          {
+            "item": "https://maps.app.goo.gl/njcoW7PGTZn1Ba7n6",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/jK47fCuH62oohHjp8",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/xFFZRf4HbSFoM2ty5",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/p48vhXutSHyu35px9",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/1w2eGhivyuQ25cCS9",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/pS42i6dnx7GvNjj8A",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/oMEN3KL4jktYrjeC9",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/RTED1Go3RBbr3jGq5",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/o6Au1zkHtWNdxNTs6",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/QZzC5yzia79Gg6VRA",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/931L7Z8sQQDXknW47",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/QNaaUhTrB52erRsDA",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/u5wb1afhE67W2G919",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/q2VnbMHFfDziUXu2A",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/p72E2BsGfHyoJfu37",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/f2TWD9aUNLFX4tdV9",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/Rj51hoXfuFDw5CtbA",
+            "count": "1"
+          },
+          {
+            "item": "https://maps.app.goo.gl/haSiM6UknE1Hezuz8",
+            "count": "1"
+          }
+        ],
+        "smallest": "https://maps.app.goo.gl/1w2eGhivyuQ25cCS9",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368110,
+      "name": "trail_url",
+      "dataTypeName": "url",
+      "description": "Link to the webpage of an available hiking trail within the natural area.",
+      "fieldName": "trail_url",
+      "position": 19,
+      "renderTypeName": "url",
+      "tableColumnId": 173353919,
+      "format": {},
+      "subColumnTypes": [
+        "url",
+        "description"
+      ]
+    },
+    {
+      "id": 651368111,
+      "name": "Acres",
+      "dataTypeName": "number",
+      "description": "Area size of polygon (in acres)",
+      "fieldName": "acres",
+      "position": 20,
+      "renderTypeName": "number",
+      "tableColumnId": 173612436,
+      "cachedContents": {
+        "non_null": "111",
+        "largest": "1886.56",
+        "null": "0",
+        "top": [
+          {
+            "item": "14.7467",
+            "count": "1"
+          },
+          {
+            "item": "147.239",
+            "count": "1"
+          },
+          {
+            "item": "508.375",
+            "count": "1"
+          },
+          {
+            "item": "127.586",
+            "count": "1"
+          },
+          {
+            "item": "63.29",
+            "count": "1"
+          },
+          {
+            "item": "29.163",
+            "count": "1"
+          },
+          {
+            "item": "7.001",
+            "count": "1"
+          },
+          {
+            "item": "251.08",
+            "count": "1"
+          },
+          {
+            "item": "9.18771",
+            "count": "1"
+          },
+          {
+            "item": "51.2668",
+            "count": "1"
+          },
+          {
+            "item": "13.4082",
+            "count": "1"
+          },
+          {
+            "item": "5.30511",
+            "count": "1"
+          },
+          {
+            "item": "21.3582",
+            "count": "1"
+          },
+          {
+            "item": "53.2975",
+            "count": "1"
+          },
+          {
+            "item": "91.0862",
+            "count": "1"
+          },
+          {
+            "item": "45.8345",
+            "count": "1"
+          },
+          {
+            "item": "341.129",
+            "count": "1"
+          },
+          {
+            "item": "70.4917",
+            "count": "1"
+          },
+          {
+            "item": "22.8822",
+            "count": "1"
+          },
+          {
+            "item": "8.00235",
+            "count": "1"
+          }
+        ],
+        "smallest": "1.53245",
+        "count": "111",
+        "cardinality": "111"
+      },
+      "format": {}
+    },
+    {
+      "id": 651368112,
+      "name": "shape",
+      "dataTypeName": "multipolygon",
+      "description": "",
+      "fieldName": "shape1",
+      "position": 21,
+      "renderTypeName": "multipolygon",
+      "tableColumnId": 173669575,
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "metadata": {
+    "custom_fields": {
+      "Update": {
+        "Automation": "Yes",
+        "Update Frequency": "Daily",
+        "Data Change Frequency": "As Needed"
+      },
+      "Dataset Information": {
+        "Agency": "Department of Parks and Recreation (DPR)"
+      }
+    },
+    "rowLabel": "Forever Wild natural area site\t",
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "yrqv-pmyz",
+    "displayName": "NYC Parks Open Data Team",
+    "screenName": "NYC Parks Open Data Team",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "yrqv-pmyz",
+    "displayName": "NYC Parks Open Data Team",
+    "screenName": "NYC Parks Open Data Team",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "nature",
+    "forever wild",
+    "natural area",
+    "nature preserves"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

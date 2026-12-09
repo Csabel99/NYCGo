@@ -1,0 +1,139 @@
+[
+  {
+    "file": "data/raw/scenic_model/natural_areas.json",
+    "dataset_id": "48va-85tp",
+    "title": "NYC Parks Forever Wild Natural Areas",
+    "source_url": "https://data.cityofnewyork.us/d/48va-85tp",
+    "api": "https://data.cityofnewyork.us/resource/48va-85tp.json",
+    "retrieved_on": "2026-12-04",
+    "rows": 111,
+    "sha256": "ddd7c35eef24c24e4db0bf777fb46bc8b1f6f4d86e0173b85ba08be525b1619d",
+    "publisher_rows_updated_at": 1795529284,
+    "role": "Access restriction screening only; not a complete public-access inventory",
+    "download_query": {
+      "$order": ":id",
+      "$limit": 100000,
+      "$offset": "paginated until complete"
+    }
+  },
+  {
+    "file": "data/raw/scenic_model/trails.json",
+    "dataset_id": "vjbm-hsyr",
+    "title": "Parks Trails",
+    "source_url": "https://data.cityofnewyork.us/d/vjbm-hsyr",
+    "api": "https://data.cityofnewyork.us/resource/vjbm-hsyr.json",
+    "retrieved_on": "2026-12-04",
+    "rows": 7112,
+    "sha256": "5d0b62f647ba5155751abcc8685e85de9a96559e09602d536f922cbcdcfd3a90",
+    "publisher_rows_updated_at": 1794751268,
+    "role": "Length of mapped nature trails within park",
+    "download_query": {
+      "$order": ":id",
+      "$limit": 100000,
+      "$offset": "paginated until complete"
+    }
+  },
+  {
+    "file": "data/raw/scenic_model/monuments.json",
+    "dataset_id": "6rrm-vxj9",
+    "title": "NYC Parks Monuments",
+    "source_url": "https://data.cityofnewyork.us/d/6rrm-vxj9",
+    "api": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json",
+    "retrieved_on": "2026-12-04",
+    "rows": 839,
+    "sha256": "c713cb814831526fee5464bf73f67db0a3da18ef9157caaef67673506315bf2c",
+    "publisher_rows_updated_at": 1791922757,
+    "role": "Active outdoor focal features",
+    "download_query": {
+      "$order": ":id",
+      "$limit": 100000,
+      "$offset": "paginated until complete"
+    }
+  },
+  {
+    "file": "data/raw/scenic_model/elevation.json",
+    "dataset_id": "9uxf-ng6q",
+    "title": "NYC Planimetric Database: Elevation Points",
+    "source_url": "https://data.cityofnewyork.us/d/9uxf-ng6q",
+    "api": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json",
+    "retrieved_on": "2026-12-04",
+    "rows": 1471855,
+    "sha256": "68d9d039ae316d2bdc30c7358a83c802d2da1da8736f1355cd2d2e7154a03818",
+    "publisher_rows_updated_at": 1713991847,
+    "role": "Elevation variation among sampled terrain points",
+    "download_query": {
+      "$order": ":id",
+      "$limit": 100000,
+      "$offset": "paginated until complete"
+    }
+  },
+  {
+    "file": "data/raw/scenic_model/hydrography.json",
+    "dataset_id": "pjs3-c3z5",
+    "title": "NYC Planimetric Database: Hydrography",
+    "source_url": "https://data.cityofnewyork.us/d/pjs3-c3z5",
+    "api": "https://data.cityofnewyork.us/resource/pjs3-c3z5.json",
+    "retrieved_on": "2026-12-04",
+    "rows": 2206,
+    "sha256": "b00240aed9e5947962c46f89c36df11620eb553244b988bfd63c176b0d3f2b94",
+    "publisher_rows_updated_at": 1713989305,
+    "role": "Lake/pond labels, not direct score",
+    "download_query": {
+      "$order": ":id",
+      "$limit": 100000,
+      "$offset": "paginated until complete"
+    }
+  },
+  {
+    "file": "data/raw/scenic_model/scenic_landmarks.json",
+    "dataset_id": "qexa-qpj6",
+    "title": "Scenic Landmarks",
+    "source_url": "https://data.cityofnewyork.us/d/qexa-qpj6",
+    "api": "https://data.cityofnewyork.us/resource/qexa-qpj6.json",
+    "retrieved_on": "2026-12-04",
+    "rows": 12,
+    "sha256": "c8e8f344af7eb6833e583557cb5058b68ebd57b25680414a48a1bcaa5b2dbfa1",
+    "publisher_rows_updated_at": 1796316255,
+    "role": "Designated landscape overlap",
+    "download_query": {
+      "$order": ":id",
+      "$limit": 100000,
+      "$offset": "paginated until complete"
+    }
+  },
+  {
+    "file": "data/raw/scenic_model/open_space.json",
+    "dataset_id": "y6ja-fw4f",
+    "title": "NYC Planimetric Database: Open Space (Parks)",
+    "source_url": "https://data.cityofnewyork.us/d/y6ja-fw4f",
+    "api": "https://data.cityofnewyork.us/resource/y6ja-fw4f.json",
+    "retrieved_on": "2026-12-04",
+    "rows": 13205,
+    "sha256": "82df3dbd3f325b567c01a39301460f8fcd9221bbd417dc1a74c61853de43e6cc",
+    "publisher_rows_updated_at": 1714063822,
+    "role": "Investigated, not used: overlaps existing park boundary source",
+    "download_query": {
+      "$order": ":id",
+      "$limit": 100000,
+      "$offset": "paginated until complete"
+    }
+  },
+  {
+    "file": "data/raw/scenic_model/landcover_2021_overview.tif",
+    "title": "New York City Land Cover, Tree Canopy Change, and Estimated Tree Location Data, 2021",
+    "source_url": "https://zenodo.org/records/14053441",
+    "publisher": "The Nature Conservancy; developed by University of Vermont Spatial Analysis Lab",
+    "retrieved_on": "2026-12-04",
+    "sha256": "7e0acfe28f3511daf333c2b7fd5759aea0ec2716aa210bbc197b611a6a638ce9",
+    "role": "Tree, grass/shrub, water and impervious cover proportions",
+    "license": "CC BY-NC-SA 4.0",
+    "derivation": "Publisher factor-16 internal overview (OVERVIEW_LEVEL=3), extracted as a complete raster; approximately 8 US survey feet per pixel. Original full-resolution raster was not downloaded or analysed. Overview aggregation method not assumed; small-park proportions are approximate.",
+    "original_metadata": "data/raw/scenic_model/landcover_2021_metadata.xml"
+  },
+  {
+    "file": "data/raw/Parks_Properties_20261126.geojson",
+    "source_url": "https://data.cityofnewyork.us/d/enfh-gkve",
+    "sha256": "4eb34cc0146c77c48f5a72fa45d84396cc4d6fe8de412d6e5b0cd3daa1243d1d",
+    "role": "Park boundaries, identity, category and location; existing project snapshot"
+  }
+]

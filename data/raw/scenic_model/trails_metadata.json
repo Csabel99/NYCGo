@@ -1,0 +1,840 @@
+{
+  "id": "vjbm-hsyr",
+  "name": "Parks Trails",
+  "assetType": "dataset",
+  "attribution": "Department of Parks and Recreation (DPR)",
+  "averageRating": 0,
+  "category": "Environment",
+  "createdAt": 1538429768,
+  "description": "Location of paths or trails in designated Forever Wild areas of NYC Parks.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 3390,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "locale": "en_US",
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 40999708,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1733501024,
+  "publicationGroup": 15554370,
+  "publicationStage": "published",
+  "rowClass": "",
+  "rowsUpdatedAt": 1794751268,
+  "rowsUpdatedBy": "yrqv-pmyz",
+  "tableId": 19709783,
+  "totalTimesRated": 0,
+  "viewCount": 7837,
+  "viewLastModified": 1794751264,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1539104743,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 6647334,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1539104743,
+      "targetAudience": "public",
+      "workflowId": 2285,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "failureCount": 0,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "5fuc-pqz2",
+        "displayName": "NYC OpenData"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 602633295,
+      "name": "Park_Name",
+      "dataTypeName": "text",
+      "description": "Approximate name of the Park",
+      "fieldName": "park_name",
+      "position": 1,
+      "renderTypeName": "text",
+      "tableColumnId": 69975806,
+      "width": 208,
+      "cachedContents": {
+        "non_null": "7112",
+        "largest": "Wolfe's Pond Park",
+        "null": "0",
+        "top": [
+          {
+            "item": "Pelham Bay Park",
+            "count": "766"
+          },
+          {
+            "item": "Van Cortlandt Park",
+            "count": "665"
+          },
+          {
+            "item": "Alley Pond Park",
+            "count": "516"
+          },
+          {
+            "item": "Prospect Park",
+            "count": "376"
+          },
+          {
+            "item": "Central Park",
+            "count": "346"
+          },
+          {
+            "item": "Forest Park",
+            "count": "268"
+          },
+          {
+            "item": "Inwood Hill Park",
+            "count": "255"
+          },
+          {
+            "item": "Wolfe's Pond Park",
+            "count": "253"
+          },
+          {
+            "item": "Cunningham Park",
+            "count": "242"
+          },
+          {
+            "item": "Marine Park",
+            "count": "218"
+          },
+          {
+            "item": "Clove Lakes Park",
+            "count": "213"
+          },
+          {
+            "item": "LaTourette Park & Golf Course",
+            "count": "178"
+          },
+          {
+            "item": "Blue Heron Park",
+            "count": "155"
+          },
+          {
+            "item": "Bronx Park",
+            "count": "149"
+          },
+          {
+            "item": "Fort Tryon Park",
+            "count": "149"
+          },
+          {
+            "item": "Highbridge Park",
+            "count": "119"
+          },
+          {
+            "item": "High Rock Park",
+            "count": "118"
+          },
+          {
+            "item": "Brookfield Park",
+            "count": "115"
+          },
+          {
+            "item": "Kissena Park",
+            "count": "103"
+          },
+          {
+            "item": "Long Pond Park",
+            "count": "100"
+          }
+        ],
+        "smallest": "Alley Pond Park",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633296,
+      "name": "Width_ft",
+      "dataTypeName": "text",
+      "description": "Approximate width of the trail segment in feet",
+      "fieldName": "width_ft",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 86578177,
+      "width": 196,
+      "cachedContents": {
+        "non_null": "7108",
+        "largest": "Over 8 feet",
+        "null": "4",
+        "top": [
+          {
+            "item": "Over 8 feet",
+            "count": "2593"
+          },
+          {
+            "item": "2 feet to less than 4 feet",
+            "count": "1923"
+          },
+          {
+            "item": "4 feet to less than 6 feet",
+            "count": "1553"
+          },
+          {
+            "item": "6 feet to less than 8 feet",
+            "count": "975"
+          },
+          {
+            "item": "Less than 2 feet",
+            "count": "64"
+          }
+        ],
+        "smallest": "2 feet to less than 4 feet",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "decimalSeparator": ".",
+        "groupSeparator": ",",
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633297,
+      "name": "Class",
+      "dataTypeName": "text",
+      "description": "US Forest Service Trail Class",
+      "fieldName": "class",
+      "position": 3,
+      "renderTypeName": "text",
+      "tableColumnId": 69975808,
+      "width": 160,
+      "cachedContents": {
+        "non_null": "7112",
+        "largest": "Class V : Fully Developed",
+        "null": "0",
+        "top": [
+          {
+            "item": "Class V : Fully Developed",
+            "count": "2175"
+          },
+          {
+            "item": "Class III : Developed/Improved",
+            "count": "2087"
+          },
+          {
+            "item": "Class IV : Highly Developed",
+            "count": "2045"
+          },
+          {
+            "item": "Class II : Simple/Minor Developed",
+            "count": "727"
+          },
+          {
+            "item": "Class I : Minimal/Undeveloped",
+            "count": "78"
+          }
+        ],
+        "smallest": "Class III : Developed/Improved",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633298,
+      "name": "Surface",
+      "dataTypeName": "text",
+      "description": "Surface Type of the trail",
+      "fieldName": "surface",
+      "position": 4,
+      "renderTypeName": "text",
+      "tableColumnId": 69975809,
+      "width": 184,
+      "cachedContents": {
+        "non_null": "7107",
+        "largest": "Wood Chips",
+        "null": "5",
+        "top": [
+          {
+            "item": "Dirt",
+            "count": "2849"
+          },
+          {
+            "item": "Paved",
+            "count": "2613"
+          },
+          {
+            "item": "Gravel",
+            "count": "585"
+          },
+          {
+            "item": "Wood Chips",
+            "count": "441"
+          },
+          {
+            "item": "Sand",
+            "count": "258"
+          },
+          {
+            "item": "Concrete",
+            "count": "126"
+          },
+          {
+            "item": "Boardwalk",
+            "count": "120"
+          },
+          {
+            "item": "Grasses",
+            "count": "97"
+          },
+          {
+            "item": "Crushed Rock",
+            "count": "16"
+          },
+          {
+            "item": "Road",
+            "count": "2"
+          }
+        ],
+        "smallest": "Boardwalk",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633299,
+      "name": "Gen_Topog",
+      "dataTypeName": "text",
+      "description": "General topography of the trail",
+      "fieldName": "gen_topog",
+      "position": 5,
+      "renderTypeName": "text",
+      "tableColumnId": 69975810,
+      "width": 208,
+      "cachedContents": {
+        "non_null": "7111",
+        "largest": "Wavy",
+        "null": "1",
+        "top": [
+          {
+            "item": "Level",
+            "count": "5407"
+          },
+          {
+            "item": "Wavy",
+            "count": "957"
+          },
+          {
+            "item": "Sloped",
+            "count": "747"
+          }
+        ],
+        "smallest": "Level",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633300,
+      "name": "Difficulty",
+      "dataTypeName": "text",
+      "description": "Approximate Trail Difficulty",
+      "fieldName": "difficulty",
+      "position": 6,
+      "renderTypeName": "text",
+      "tableColumnId": 145764012,
+      "width": 220,
+      "cachedContents": {
+        "non_null": "7094",
+        "largest": "4: strenuous climbs of moderate duration, short but steep climbs",
+        "null": "18",
+        "top": [
+          {
+            "item": "2: flat terrain, uneven treadway, slight elevation change",
+            "count": "4260"
+          },
+          {
+            "item": "1: flat and smooth",
+            "count": "2346"
+          },
+          {
+            "item": "3: moderate elevation change, welll-graded trail, flat trail with rough treadway",
+            "count": "386"
+          },
+          {
+            "item": "4: strenuous climbs of moderate duration, short but steep climbs",
+            "count": "102"
+          }
+        ],
+        "smallest": "1: flat and smooth",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "decimalSeparator": ".",
+        "groupSeparator": ",",
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633306,
+      "name": "Date_Collected",
+      "dataTypeName": "calendar_date",
+      "description": "Date Collected",
+      "fieldName": "date_collected",
+      "position": 7,
+      "renderTypeName": "calendar_date",
+      "tableColumnId": 155799775,
+      "width": 268,
+      "cachedContents": {
+        "non_null": "7108",
+        "largest": "2026-11-10T14:54:55.000",
+        "null": "4",
+        "top": [
+          {
+            "item": "2013-12-23T19:49:36.000",
+            "count": "135"
+          },
+          {
+            "item": "2013-12-03T20:30:15.000",
+            "count": "131"
+          },
+          {
+            "item": "2013-12-02T20:45:53.000",
+            "count": "112"
+          },
+          {
+            "item": "2014-01-01T01:12:09.000",
+            "count": "104"
+          },
+          {
+            "item": "2014-06-26T18:40:56.000",
+            "count": "98"
+          },
+          {
+            "item": "2014-05-30T19:51:03.000",
+            "count": "97"
+          },
+          {
+            "item": "2013-12-18T20:24:07.000",
+            "count": "96"
+          },
+          {
+            "item": "2015-06-08T08:00:00.000",
+            "count": "82"
+          },
+          {
+            "item": "2013-12-17T20:53:14.000",
+            "count": "78"
+          },
+          {
+            "item": "2013-12-19T21:45:04.000",
+            "count": "76"
+          },
+          {
+            "item": "2013-11-15T19:57:29.000",
+            "count": "76"
+          },
+          {
+            "item": "2014-01-06T20:49:36.000",
+            "count": "72"
+          },
+          {
+            "item": "2014-01-28T19:18:43.000",
+            "count": "70"
+          },
+          {
+            "item": "2014-01-17T19:28:19.000",
+            "count": "66"
+          },
+          {
+            "item": "2013-10-22T08:00:00.000",
+            "count": "64"
+          },
+          {
+            "item": "2013-11-22T19:28:34.000",
+            "count": "62"
+          },
+          {
+            "item": "2013-12-19T19:39:24.000",
+            "count": "61"
+          },
+          {
+            "item": "2015-06-25T21:09:43.000",
+            "count": "59"
+          },
+          {
+            "item": "2014-01-10T00:53:44.000",
+            "count": "58"
+          },
+          {
+            "item": "2013-12-19T23:46:33.000",
+            "count": "57"
+          }
+        ],
+        "smallest": "2013-10-17T17:47:05.000",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633302,
+      "name": "Trail_Name",
+      "dataTypeName": "text",
+      "description": "Observed or Identified Trail Name",
+      "fieldName": "trail_name",
+      "position": 8,
+      "renderTypeName": "text",
+      "tableColumnId": 69975813,
+      "width": 220,
+      "cachedContents": {
+        "non_null": "6764",
+        "largest": "Yellow Trail",
+        "null": "348",
+        "top": [
+          {
+            "item": "Unnamed Official Trail",
+            "count": "3455"
+          },
+          {
+            "item": "Blue Trail",
+            "count": "548"
+          },
+          {
+            "item": "Orange Trail",
+            "count": "326"
+          },
+          {
+            "item": "White Trail",
+            "count": "251"
+          },
+          {
+            "item": "Red Trail",
+            "count": "215"
+          },
+          {
+            "item": "Biking Trail",
+            "count": "169"
+          },
+          {
+            "item": "Yellow Trail",
+            "count": "154"
+          },
+          {
+            "item": "Bridle Trail",
+            "count": "119"
+          },
+          {
+            "item": "Cross Country Trail",
+            "count": "74"
+          },
+          {
+            "item": "Siwanoy Trail",
+            "count": "61"
+          },
+          {
+            "item": "Bridle Path",
+            "count": "60"
+          },
+          {
+            "item": "John Muir Trail",
+            "count": "47"
+          },
+          {
+            "item": "Old Croton Aqueduct Trail",
+            "count": "41"
+          },
+          {
+            "item": "Bronx River Greenway",
+            "count": "39"
+          },
+          {
+            "item": "Blue Loop",
+            "count": "36"
+          },
+          {
+            "item": "5K",
+            "count": "32"
+          },
+          {
+            "item": "Name TBD",
+            "count": "32"
+          },
+          {
+            "item": "Cass Gallagher Nature Trail",
+            "count": "29"
+          },
+          {
+            "item": "Blue Trail, Orange Trail",
+            "count": "28"
+          },
+          {
+            "item": "Teal Trail",
+            "count": "28"
+          }
+        ],
+        "smallest": "5K",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633303,
+      "name": "ParkID",
+      "dataTypeName": "text",
+      "description": "GIS Property Number ID",
+      "fieldName": "parkid",
+      "position": 9,
+      "renderTypeName": "text",
+      "tableColumnId": 69975815,
+      "width": 172,
+      "cachedContents": {
+        "non_null": "7112",
+        "largest": "X259",
+        "null": "0",
+        "top": [
+          {
+            "item": "X039",
+            "count": "766"
+          },
+          {
+            "item": "X092",
+            "count": "665"
+          },
+          {
+            "item": "Q001",
+            "count": "516"
+          },
+          {
+            "item": "B073",
+            "count": "376"
+          },
+          {
+            "item": "M010",
+            "count": "346"
+          },
+          {
+            "item": "Q015",
+            "count": "268"
+          },
+          {
+            "item": "M042",
+            "count": "255"
+          },
+          {
+            "item": "R031",
+            "count": "252"
+          },
+          {
+            "item": "Q021",
+            "count": "242"
+          },
+          {
+            "item": "B057",
+            "count": "218"
+          },
+          {
+            "item": "R005",
+            "count": "213"
+          },
+          {
+            "item": "R013",
+            "count": "178"
+          },
+          {
+            "item": "R119",
+            "count": "155"
+          },
+          {
+            "item": "X002",
+            "count": "149"
+          },
+          {
+            "item": "M029",
+            "count": "149"
+          },
+          {
+            "item": "M037",
+            "count": "119"
+          },
+          {
+            "item": "R088",
+            "count": "118"
+          },
+          {
+            "item": "R172",
+            "count": "115"
+          },
+          {
+            "item": "Q024",
+            "count": "103"
+          },
+          {
+            "item": "R027",
+            "count": "100"
+          }
+        ],
+        "smallest": "B018",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633304,
+      "name": "TrailMarkersInstalled",
+      "dataTypeName": "text",
+      "description": "Indicates if trail markers were installed on this trail segment",
+      "fieldName": "trailmarkersinstalled",
+      "position": 10,
+      "renderTypeName": "text",
+      "tableColumnId": 69975814,
+      "width": 352,
+      "cachedContents": {
+        "non_null": "7112",
+        "largest": "Yes",
+        "null": "0",
+        "top": [
+          {
+            "item": "Yes",
+            "count": "4036"
+          },
+          {
+            "item": "No",
+            "count": "3076"
+          }
+        ],
+        "smallest": "No",
+        "count": "7112",
+        "cardinality": "7112"
+      },
+      "format": {
+        "align": "left"
+      }
+    },
+    {
+      "id": 602633305,
+      "name": "SHAPE",
+      "dataTypeName": "multiline",
+      "description": "",
+      "fieldName": "shape",
+      "position": 11,
+      "renderTypeName": "multiline",
+      "tableColumnId": 86578484,
+      "width": 160,
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "metadata": {
+    "rdfSubject": "0",
+    "rdfClass": "",
+    "attachments": [
+      {
+        "filename": "ParksTrails_DataDictionary.xlsx",
+        "assetId": "0965afb6-2d20-40c5-8b9e-78a93c97d759",
+        "name": "ParksTrails_DataDictionary.xlsx"
+      }
+    ],
+    "custom_fields": {
+      "Update": {
+        "Automation": "Yes",
+        "Date Made Public": "10/9/2018",
+        "Update Frequency": "Monthly"
+      },
+      "Dataset Information": {
+        "Agency": "Department of Parks and Recreation (DPR)"
+      }
+    },
+    "rowLabel": "Parks Trail Segment",
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ],
+    "renderTypeConfig": {
+      "visible": {
+        "table": true
+      }
+    }
+  },
+  "owner": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "trail",
+    "path",
+    "walking",
+    "pedestrian"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

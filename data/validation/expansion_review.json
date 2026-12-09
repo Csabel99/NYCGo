@@ -1,0 +1,38 @@
+{
+  "checked_on": "2026-12-08",
+  "changes": [
+    "Expanded scored eligibility to Parkway, Mall, Triangle/Plaza and Garden.",
+    "Retained public-access and raster-quality checks.",
+    "Retained five landscape score weights; these do not measure skyline or ocean visibility.",
+    "Source-reviewed photographed destinations are publishable independently of score or top-50 membership."
+  ],
+  "added_ids": [
+    "M376",
+    "M043",
+    "Q162",
+    "Q465",
+    "Q001",
+    "M052",
+    "B401",
+    "B432",
+    "R117"
+  ],
+  "published_count": 76,
+  "pending_photo_review": [
+    {
+      "park_id": "R022",
+      "name": "Silver Lake Park",
+      "reason": "Searches returned historical postcards, cemetery photos and unrelated images; no suitable modern landscape photo verified in this pass."
+    },
+    {
+      "park_id": "R088",
+      "name": "High Rock Park",
+      "reason": "Searches returned historic activity photos and a tower outside NYC; no suitable landscape photo verified in this pass."
+    },
+    {
+      "park_id": "Q126",
+      "name": "Francis Lewis Park",
+      "reason": "Suitable location-verified licensed photo not found in this pass."
+    }
+  ]
+}

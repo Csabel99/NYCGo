@@ -1,0 +1,8 @@
+{
+ "purpose": "External coverage check only. Never imported by the feature builder or app. Editorial lists are not objective beauty labels; overlap cannot establish precision.",
+ "reviewed_on": "2026-12-04",
+ "lists": [
+  {"name":"Time Out — 15 best NYC parks", "url":"https://www.timeout.com/newyork/attractions/best-nyc-parks", "parks":["Prospect Park","Central Park","Brooklyn Bridge Park","Bryant Park","Flushing Meadows Corona Park","Little Island","Governors Island — The Hills","Washington Square Park","The High Line","Riverside Park","Hudson River Park","Fort Greene Park","Pelham Bay Park","Inwood Hill Park","Snug Harbor"]},
+  {"name":"Lonely Planet — 16 best NYC parks", "url":"https://www.lonelyplanet.com/articles/best-parks-new-york-city", "parks":["Central Park","Brooklyn Bridge Park","Prospect Park","Hudson River Park","Flushing Meadows Corona Park","Staten Island Greenbelt","Battery Park","Bryant Park","Washington Square Park","Van Cortlandt Park","Fort Greene Park","Riverside Park","Inwood Hill Park","Columbus Park","The High Line","Pelham Bay Park"]}
+ ]
+}

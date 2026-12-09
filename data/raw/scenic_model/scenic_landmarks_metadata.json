@@ -1,0 +1,714 @@
+{
+  "id": "qexa-qpj6",
+  "name": "Scenic Landmarks",
+  "assetType": "dataset",
+  "attribution": "Landmarks Preservation Commission (LPC)",
+  "averageRating": 0,
+  "category": "Housing & Development",
+  "createdAt": 1702060079,
+  "description": "Provides boundary information regarding all scenic landmarks that have been calendared, heard, or designated by the Landmarks Preservation Commission, or for which an LP number has been issued.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 1778,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 42818527,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1796316273,
+  "publicationGroup": 19391939,
+  "publicationStage": "published",
+  "rowsUpdatedAt": 1796316255,
+  "rowsUpdatedBy": "d5dp-fses",
+  "tableId": 20761230,
+  "totalTimesRated": 0,
+  "viewCount": 2211,
+  "viewLastModified": 1796316273,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1702060571,
+      "reviewedAutomatically": false,
+      "state": "approved",
+      "submissionId": 7904812,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1702060533,
+      "targetAudience": "public",
+      "workflowId": 2285,
+      "reviewer": {
+        "id": "d5dp-fses",
+        "displayName": "afinkel"
+      },
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "endedAt": 1702060571,
+        "failureCount": 0,
+        "startedAt": 1702060571,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "d5dp-fses",
+        "displayName": "afinkel"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 652973405,
+      "name": "the_geom",
+      "dataTypeName": "multipolygon",
+      "description": "Geometry column",
+      "fieldName": "the_geom",
+      "position": 1,
+      "renderTypeName": "multipolygon",
+      "tableColumnId": 168608329,
+      "format": {}
+    },
+    {
+      "id": 652973406,
+      "name": "Borough",
+      "dataTypeName": "text",
+      "description": "Borough expressed as a two character abbreviation (MN=Manhattan, BX=Bronx, BK=Brooklyn, QN=Queens, and SI=Staten Island)",
+      "fieldName": "borough",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 150307818,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "MN",
+        "null": "0",
+        "top": [
+          {
+            "item": "MN",
+            "count": "7"
+          },
+          {
+            "item": "BK",
+            "count": "4"
+          },
+          {
+            "item": "BX",
+            "count": "1"
+          }
+        ],
+        "smallest": "BK",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    },
+    {
+      "id": 652973407,
+      "name": "LP_NUMBER",
+      "dataTypeName": "text",
+      "description": "Internal LPC identifier (LP-XXXXX) used to identify a single designation (one LP number is assigned per Historic District, Individual, Scenic, or Interior Landmark)",
+      "fieldName": "lp_number",
+      "position": 3,
+      "renderTypeName": "text",
+      "tableColumnId": 150307817,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "LP-02673",
+        "null": "0",
+        "top": [
+          {
+            "item": "LP-00871",
+            "count": "1"
+          },
+          {
+            "item": "LP-00879",
+            "count": "1"
+          },
+          {
+            "item": "LP-00857",
+            "count": "1"
+          },
+          {
+            "item": "LP-02002",
+            "count": "1"
+          },
+          {
+            "item": "LP-00860",
+            "count": "1"
+          },
+          {
+            "item": "LP-02673",
+            "count": "1"
+          },
+          {
+            "item": "LP-00851",
+            "count": "1"
+          },
+          {
+            "item": "LP-02254",
+            "count": "1"
+          },
+          {
+            "item": "LP-02583",
+            "count": "1"
+          },
+          {
+            "item": "LP-00998",
+            "count": "1"
+          },
+          {
+            "item": "LP-01417",
+            "count": "1"
+          },
+          {
+            "item": "LP-00901",
+            "count": "1"
+          }
+        ],
+        "smallest": "LP-00851",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    },
+    {
+      "id": 652973408,
+      "name": "MOST_CURRENT",
+      "dataTypeName": "text",
+      "description": "Indicates whether a record in the database is presently active/current (No=Not active/current; Yes=Active/current)",
+      "fieldName": "current_",
+      "position": 4,
+      "renderTypeName": "text",
+      "tableColumnId": 150307816,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "Yes",
+        "null": "0",
+        "top": [
+          {
+            "item": "Yes",
+            "count": "12"
+          }
+        ],
+        "smallest": "Yes",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    },
+    {
+      "id": 652973409,
+      "name": "LM_NAME",
+      "dataTypeName": "text",
+      "description": "Name of the proposed (i.e. calendared) or designated scenic landmark",
+      "fieldName": "scen_lm_na",
+      "position": 5,
+      "renderTypeName": "text",
+      "tableColumnId": 150307815,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "Verdi Square",
+        "null": "0",
+        "top": [
+          {
+            "item": "Riverside Park and Riverside Drive",
+            "count": "1"
+          },
+          {
+            "item": "Eastern Parkway",
+            "count": "1"
+          },
+          {
+            "item": "Bryant Park",
+            "count": "1"
+          },
+          {
+            "item": "Central Park",
+            "count": "1"
+          },
+          {
+            "item": "Ocean Parkway",
+            "count": "1"
+          },
+          {
+            "item": "Verdi Square",
+            "count": "1"
+          },
+          {
+            "item": "Coney Island (Riegelmann) Boardwalk",
+            "count": "1"
+          },
+          {
+            "item": "Morningside Park",
+            "count": "1"
+          },
+          {
+            "item": "Fort Tryon Park",
+            "count": "1"
+          },
+          {
+            "item": "Grand Army Plaza",
+            "count": "1"
+          },
+          {
+            "item": "Old Croton Aqueduct Walk",
+            "count": "1"
+          },
+          {
+            "item": "Prospect Park",
+            "count": "1"
+          }
+        ],
+        "smallest": "Bryant Park",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    },
+    {
+      "id": 652973410,
+      "name": "SITE_STATUS",
+      "dataTypeName": "text",
+      "description": "Present designation status of the item associated with the record (may not be the same as the last action taken on the particular LP number); NOTE: To determine the present status of any boundary in the shapefile, the fields \"CURRENT_\", \"STATUS \", \"LAST_ACTION_ON_LP\", and \"STATUS_NOTE\" must be looked at collectively. For example, a designated record will appear as \"CURRENT\"=Yes, \"STATUS \"=\"DESIGNATED\", \"LAST_ACTION_ON_LP\"= \"DESIGNATED\".",
+      "fieldName": "status",
+      "position": 6,
+      "renderTypeName": "text",
+      "tableColumnId": 150307814,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "DESIGNATED",
+        "null": "0",
+        "top": [
+          {
+            "item": "DESIGNATED",
+            "count": "12"
+          }
+        ],
+        "smallest": "DESIGNATED",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    },
+    {
+      "id": 652973411,
+      "name": "LAST_ACTION",
+      "dataTypeName": "text",
+      "description": "Last action taken as part of the LP number (i.e. the LP action), specific to the boundary; NOTE: To determine the present status of any boundary in the shapefile, the fields \"CURRENT_\", \"STATUS \", \"LAST_ACTION_ON_LP\", and \"STATUS_NOTE\" must be looked at collectively. For example, a designated record will appear as \"CURRENT\"=Yes, \"STATUS \"=\"DESIGNATED\", \"LAST_ACTION_ON_LP\"= \"DESIGNATED\".",
+      "fieldName": "last_actio",
+      "position": 7,
+      "renderTypeName": "text",
+      "tableColumnId": 150307813,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "DESIGNATED",
+        "null": "0",
+        "top": [
+          {
+            "item": "DESIGNATED",
+            "count": "12"
+          }
+        ],
+        "smallest": "DESIGNATED",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    },
+    {
+      "id": 652973412,
+      "name": "PUBLIC_HEARING",
+      "dataTypeName": "text",
+      "description": "Date of public hearing(s); Note: It is possible for one item to have multiple public hearing dates; this field will be blank for items which have not yet had a public hearing",
+      "fieldName": "public_hea",
+      "position": 8,
+      "renderTypeName": "text",
+      "tableColumnId": 150307812,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "9/23/1975",
+        "null": "0",
+        "top": [
+          {
+            "item": "5/30/1974; 6/25/1974; 7/23/1974; 10/8/1974",
+            "count": "1"
+          },
+          {
+            "item": "3/26/1974",
+            "count": "1"
+          },
+          {
+            "item": "9/11/1979",
+            "count": "1"
+          },
+          {
+            "item": "11/14/2023",
+            "count": "1"
+          },
+          {
+            "item": "4/17/2018",
+            "count": "1"
+          },
+          {
+            "item": "9/23/1975",
+            "count": "1"
+          },
+          {
+            "item": "1/11/1983",
+            "count": "1"
+          },
+          {
+            "item": "5/30/1974",
+            "count": "1"
+          },
+          {
+            "item": "10/8/1974; 11/26/1974",
+            "count": "1"
+          },
+          {
+            "item": "10/8/1974",
+            "count": "1"
+          },
+          {
+            "item": "4/10/2007",
+            "count": "1"
+          },
+          {
+            "item": "5/9/1978",
+            "count": "1"
+          }
+        ],
+        "smallest": "10/8/1974",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    },
+    {
+      "id": 652973413,
+      "name": "DESIG_DATE",
+      "dataTypeName": "calendar_date",
+      "description": "Date of designation; Note: This field will be blank for items not designated",
+      "fieldName": "desdate",
+      "position": 9,
+      "renderTypeName": "calendar_date",
+      "tableColumnId": 150307811,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "2024-04-16T00:00:00.000",
+        "null": "0",
+        "top": [
+          {
+            "item": "1975-01-28T00:00:00.000",
+            "count": "2"
+          },
+          {
+            "item": "2018-05-15T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "1974-07-23T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "1975-11-25T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "1978-08-22T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "1974-11-12T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "2024-04-16T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "1983-09-20T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "1980-02-19T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "1974-04-16T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "2008-07-15T00:00:00.000",
+            "count": "1"
+          }
+        ],
+        "smallest": "1974-04-16T00:00:00.000",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {
+        "view": "date"
+      }
+    },
+    {
+      "id": 652973414,
+      "name": "CALEN_DATE",
+      "dataTypeName": "calendar_date",
+      "description": "Date of calendaring; Note: Not all items have a date of calendaring (date of calendaring was not tracked until the 1990s)",
+      "fieldName": "caldate",
+      "position": 10,
+      "renderTypeName": "calendar_date",
+      "tableColumnId": 150307810,
+      "cachedContents": {
+        "non_null": "3",
+        "largest": "2023-10-03T00:00:00.000",
+        "null": "9",
+        "top": [
+          {
+            "item": "2007-01-30T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "2018-03-20T00:00:00.000",
+            "count": "1"
+          },
+          {
+            "item": "2023-10-03T00:00:00.000",
+            "count": "1"
+          }
+        ],
+        "smallest": "2007-01-30T00:00:00.000",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {
+        "view": "date"
+      }
+    },
+    {
+      "id": 652973418,
+      "name": "Shape_Leng",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "shape_leng",
+      "position": 11,
+      "renderTypeName": "number",
+      "tableColumnId": 174213462,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "51667.9374226",
+        "null": "0",
+        "top": [
+          {
+            "item": "51667.9374226",
+            "count": "1"
+          },
+          {
+            "item": "10687.4950881",
+            "count": "1"
+          },
+          {
+            "item": "1195.31819781",
+            "count": "1"
+          },
+          {
+            "item": "8661.39980939",
+            "count": "1"
+          },
+          {
+            "item": "32387.7975034",
+            "count": "1"
+          },
+          {
+            "item": "30081.7614398",
+            "count": "1"
+          },
+          {
+            "item": "25688.2848261",
+            "count": "1"
+          },
+          {
+            "item": "11454.2364933",
+            "count": "1"
+          },
+          {
+            "item": "576.06761317",
+            "count": "1"
+          },
+          {
+            "item": "26275.0943982",
+            "count": "1"
+          },
+          {
+            "item": "1896.83260028",
+            "count": "1"
+          },
+          {
+            "item": "33353.9203321",
+            "count": "1"
+          }
+        ],
+        "smallest": "576.06761317",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    },
+    {
+      "id": 652973417,
+      "name": "Shape_Area",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "shape_area",
+      "position": 12,
+      "renderTypeName": "number",
+      "tableColumnId": 174213461,
+      "cachedContents": {
+        "non_null": "12",
+        "largest": "37362420.2592",
+        "null": "0",
+        "top": [
+          {
+            "item": "4567108.07151",
+            "count": "1"
+          },
+          {
+            "item": "328109.853591",
+            "count": "1"
+          },
+          {
+            "item": "2230721.79648",
+            "count": "1"
+          },
+          {
+            "item": "21790725.6575",
+            "count": "1"
+          },
+          {
+            "item": "37362420.2592",
+            "count": "1"
+          },
+          {
+            "item": "1375344.3265",
+            "count": "1"
+          },
+          {
+            "item": "14339.5483196",
+            "count": "1"
+          },
+          {
+            "item": "227702.366469",
+            "count": "1"
+          },
+          {
+            "item": "3199759.16598",
+            "count": "1"
+          },
+          {
+            "item": "17386226.511",
+            "count": "1"
+          },
+          {
+            "item": "1538474.59135",
+            "count": "1"
+          },
+          {
+            "item": "71260.3521548",
+            "count": "1"
+          }
+        ],
+        "smallest": "14339.5483196",
+        "count": "12",
+        "cardinality": "12"
+      },
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "metadata": {
+    "attachments": [
+      {
+        "filename": "Scenic Landmarks Data Dictionary.xlsx",
+        "assetId": "4fe6d394-1521-4d79-90fc-80698ee89669",
+        "name": "Scenic Landmarks Data Dictionary.xlsx"
+      }
+    ],
+    "custom_fields": {
+      "Update": {
+        "Automation": "No",
+        "Date Made Public": "3/11/2015",
+        "Update Frequency": "Quarterly"
+      },
+      "Dataset Information": {
+        "Agency": "Landmarks Preservation Commission (LPC)"
+      }
+    },
+    "rowLabel": "Scenic Landmarks",
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "landmark",
+    "landmarks",
+    "landmarks preservation commission",
+    "historic preservation",
+    "preservation",
+    "lpc",
+    "landmark list",
+    "scenic landmark",
+    "boundaries"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

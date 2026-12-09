@@ -1,0 +1,25 @@
+park_id,park_name,sampled_locations,total_votes,mean_win_fraction
+M010,Central Park,21,85,0.8272283272283273
+M039,Harlem River Park,11,56,0.7069329660238751
+Q099,Flushing Meadows Corona Park,7,24,0.5446428571428571
+B028,Dyker Beach Park,5,17,0.7216666666666667
+X039,Pelham Bay Park,5,22,0.7566666666666666
+X002,Bronx Park,5,18,0.4366666666666667
+Q015,Forest Park,5,25,0.885
+B166,Belt Parkway/Shore Parkway,3,16,0.4777777777777778
+B065,Ocean Parkway Malls,2,18,0.54375
+B047,Highland Park,2,13,0.7738095238095238
+M081,Carl Schurz Park,2,9,0.1
+M104,Randall's Island Park,2,8,0.8333333333333333
+M107,Wards Island Park,2,5,0.4375
+M144,John V. Lindsay East River Park,1,2,0.75
+X088B,Clason Point Park,1,2,0.5
+Q020,Highland Park,1,2,0.75
+M042,Inwood Hill Park,1,4,0.75
+M033,Hamilton Fish Park,1,7,0.5
+M029,Fort Tryon Park,1,4,0.875
+B529,Bushwick Inlet Park,1,6,0.0
+B431,Brooklyn Bridge Park,1,2,0.0
+B219,Callahan-Kelly Playground,1,5,0.3
+B057,Marine Park,1,1,0.5
+X126,Ferry Point Park,1,6,0.16666666666666666

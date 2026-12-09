@@ -1,0 +1,1713 @@
+[
+  {
+    "park_id": "B087",
+    "view_tags": [
+      "Skyline",
+      "Elevated views",
+      "Landmarks",
+      "Sunset"
+    ],
+    "headline": "Manhattan, from a Brooklyn hilltop.",
+    "view_description": "Look across to Manhattan's skyline and the Statue of Liberty, with the hills of Staten Island and New Jersey in the distance.",
+    "viewpoint": "The park's highest point",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/sunset-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Sunset Park",
+        "url": "https://nycgovparks.org/parks/sunset-park",
+        "evidence": "NYC Parks describes skyline views at sunset and other times, and the Statue of Liberty and distant hills from the highest point."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/B087.jpg",
+    "photo_title": "Battery Park, Manhattan",
+    "photo_author": "Rebecca Wilson",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/34048699@N07/4972593384/",
+    "photo_download_url": "https://live.staticflickr.com/4091/4972593384_e4a19dc809_c.jpg",
+    "photo_description": "A close view of Lower Manhattan against a golden sunset, photographed from Sunset Park in Brooklyn. Zoomed skyline photograph.",
+    "photo_date": "2010-09-08 19:22:49",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M029",
+    "view_tags": [
+      "River views",
+      "Elevated views",
+      "Gardens"
+    ],
+    "headline": "The Hudson, with the Palisades beyond.",
+    "view_description": "Look out over the Hudson River toward the Palisades, with gardens and winding park paths nearby.",
+    "viewpoint": "Hudson-facing overlooks",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/forttryonpark",
+    "sources": [
+      {
+        "title": "NYC Parks — Fort Tryon Park",
+        "url": "https://nycgovparks.org/parks/forttryonpark",
+        "evidence": "NYC Parks documents Hudson River and Palisades views, gardens and park pathways."
+      },
+      {
+        "title": "NYC Parks — Before They Were Parks",
+        "url": "https://nycgovparks.org/about/history/before-they-were-parks/manhattan",
+        "evidence": "The Fort Tryon section identifies high points in Manhattan with views."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/M029.jpg",
+    "photo_title": "Fort Tryon",
+    "photo_author": "TheTurducken",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/38699914@N00/49982645912/",
+    "photo_download_url": "https://live.staticflickr.com/65535/49982645912_d117ae4434_b.jpg",
+    "photo_description": "The Hudson River and Palisades framed by green trees in Fort Tryon Park.",
+    "photo_date": "2020-06-07 11:24:44",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M028",
+    "view_tags": [
+      "River views",
+      "Bridges",
+      "Landmarks"
+    ],
+    "headline": "A little lighthouse. A very big bridge.",
+    "view_description": "The George Washington Bridge rises above the Little Red Lighthouse, beside the Hudson River and opposite the Palisades.",
+    "viewpoint": "The Little Red Lighthouse area",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/fort-washington-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Fort Washington Park",
+        "url": "https://nycgovparks.org/parks/fort-washington-park",
+        "evidence": "NYC Parks describes views of the Hudson River, New Jersey Palisades and George Washington Bridge, and identifies the Little Red Lighthouse."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/M028.jpg",
+    "photo_title": "2014 Little Red Lighthouse and George Washington Bridge landscape.jpg",
+    "photo_author": "Beyond My Ken",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:2014_Little_Red_Lighthouse_and_George_Washington_Bridge_landscape.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2014_Little_Red_Lighthouse_and_George_Washington_Bridge_landscape.jpg/1280px-2014_Little_Red_Lighthouse_and_George_Washington_Bridge_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "The Little Red Lighthouse, officially Jeffrey's Hook Light, is a small lighthouse in Fort Washington Park on the Hudson River in New York City, under the George Washington Bridge. It was made famous by the 1942 children's book The Little Red Lighthouse and the Great Gray Bridge by Hildegarde Swift, illustrated by Lynd Ward. The lighthouse stands on Jeffrey’s Hook, a small point of land that supports the base of the eastern pier of the bridge, which connects the Washington Heights neighborhood in Manhattan to Fort Lee, New Jersey.",
+    "photo_date": "2014-05-26",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M010",
+    "view_tags": [
+      "Lakes & ponds",
+      "Bridges"
+    ],
+    "headline": "Bow Bridge, reflected in the Lake.",
+    "view_description": "A low, curved bridge frames the Lake and its surrounding landscape. Nearby boat landings offer another angle on the bridge.",
+    "viewpoint": "Bow Bridge, mid-park at 74th Street",
+    "visit_note": "",
+    "official_url": "https://www.centralparknyc.org/locations/bow-bridge",
+    "sources": [
+      {
+        "title": "Central Park Conservancy — Bow Bridge",
+        "url": "https://www.centralparknyc.org/locations/bow-bridge",
+        "evidence": "The park's managing conservancy documents expansive views of the Lake and surrounding landscape from Bow Bridge."
+      },
+      {
+        "title": "Central Park Conservancy — Bow Bridge Boat Landing",
+        "url": "https://www.centralparknyc.org/locations/bow-bridge-boat-landing",
+        "evidence": "The landing provides views of Bow Bridge and the eastern side of the Lake."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/M010.jpg",
+    "photo_title": "Bow Bridge over the Lake, Central Park, Manhattan, New York.jpg",
+    "photo_author": "Christian David",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Bow_Bridge_over_the_Lake,_Central_Park,_Manhattan,_New_York.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bow_Bridge_over_the_Lake%2C_Central_Park%2C_Manhattan%2C_New_York.jpg/1280px-Bow_Bridge_over_the_Lake%2C_Central_Park%2C_Manhattan%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Bow Bridge (1862, Calvert Vaux and Jacob Wrey Mould), the cast-iron bridge spanning the Lake in Central Park. Manhattan, New York City.",
+    "photo_date": "2026-04-18 08:28:54",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B073",
+    "view_tags": [
+      "Lakes & ponds"
+    ],
+    "headline": "Lake reflections in Brooklyn.",
+    "view_description": "Prospect Lake offers open water framed by trees, with seasonal foliage reflected along its edges.",
+    "viewpoint": "Prospect Lake",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/prospect-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Brooklyn/Queens Greenway Guide, page 21",
+        "url": "https://www.nycgovparks.org/sub_things_to_do/facilities/images/Brooklyn_Queens_Greenway_Guide.pdf#page=22",
+        "evidence": "The guide describes Prospect Lake and illustrates fall colors reflected in the lake. Used for landscape evidence only, not current road rules or visitor hours."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/B073.jpg",
+    "photo_title": "Prospect Park lake in the fall (70311p).jpg",
+    "photo_author": "Rhododendrites",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Prospect_Park_lake_in_the_fall_(70311p).jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Prospect_Park_lake_in_the_fall_%2870311p%29.jpg/1280px-Prospect_Park_lake_in_the_fall_%2870311p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Prospect Park Lake and foliage",
+    "photo_date": "2021-11-27 15:58:28",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q471",
+    "view_tags": [
+      "Skyline",
+      "River views",
+      "Elevated views"
+    ],
+    "headline": "A front-row seat to Midtown.",
+    "view_description": "Look across the East River to the Midtown Manhattan skyline from the promenade and the park's raised viewing platform.",
+    "viewpoint": "The cantilevered viewing platform and promenade",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/hunters-point-south-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Hunter's Point South Park",
+        "url": "https://nycgovparks.org/parks/hunters-point-south-park",
+        "evidence": "NYC Parks identifies Midtown skyline views, a waterside promenade and a 30-foot-tall cantilevered viewing platform."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/Q471.jpg",
+    "photo_title": "Midtown Manhattan Skyline 080.jpg",
+    "photo_author": "Kidfly182",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_080.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Midtown_Manhattan_Skyline_080.jpg/1280px-Midtown_Manhattan_Skyline_080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Midtown Manhattan skyline from Hunters Point South Park",
+    "photo_date": "2022-04-29 13:18:57",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q004",
+    "view_tags": [
+      "Skyline",
+      "River views",
+      "Bridges"
+    ],
+    "headline": "Two bridges, one riverside park.",
+    "view_description": "See the Hell Gate and RFK bridges from the East River edge, with views toward Manhattan along Shore Boulevard.",
+    "viewpoint": "The Shore Boulevard edge of Astoria Park",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/astoria-park",
+    "sources": [
+      {
+        "title": "NYC Planning — Astoria Cove visual resources, page 8-20",
+        "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/astoria_cove/08_feis.pdf#page=20",
+        "evidence": "The assessment identifies bridge and Manhattan skyline views from Shore Boulevard and Astoria Park South. It is historical visual evidence, not a current sightline survey."
+      },
+      {
+        "title": "NYC Parks — Astoria Park Open Run",
+        "url": "https://nycgovparks.org/events/2026/10/31/nyrr-open-run-astoria-park",
+        "evidence": "The park description confirms Manhattan views. Event dates are not used as current visitor information."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/Q004.jpg",
+    "photo_title": "Astoria Park Panorama of Triborough and Hell's Gate Bridges.jpg",
+    "photo_author": "onefivefour",
+    "photo_license": "CC BY-SA 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Astoria_Park_Panorama_of_Triborough_and_Hell%27s_Gate_Bridges.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Astoria_Park_Panorama_of_Triborough_and_Hell%27s_Gate_Bridges.jpg/1280px-Astoria_Park_Panorama_of_Triborough_and_Hell%27s_Gate_Bridges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "A panoramic view of the East River from Astoria Park in Astoria, Queens. The two bridges in view are the Triborough (Robert F. Kennedy) Bridge and the Hell Gate Bridge.",
+    "photo_date": "2009-04-25 10:08",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "R005",
+    "view_tags": [
+      "Lakes & ponds"
+    ],
+    "headline": "A slower moment beside Clove Lake.",
+    "view_description": "Lakes, ponds and rocky scenery create a waterside setting in Staten Island, with paths for exploring the park.",
+    "viewpoint": "The paths beside Clove Lake",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/CloveLakesPark",
+    "sources": [
+      {
+        "title": "NYC Parks — Clove Lakes Park",
+        "url": "https://nycgovparks.org/parks/CloveLakesPark",
+        "evidence": "NYC Parks describes the park's lakes, ponds, rock outcrops and scenic walks."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/R005.jpg",
+    "photo_title": "Clove Lake in Clove Lakes Park, Staten Island, NYC.jpg",
+    "photo_author": "Aude",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Clove_Lake_in_Clove_Lakes_Park,_Staten_Island,_NYC.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Clove_Lake_in_Clove_Lakes_Park%2C_Staten_Island%2C_NYC.jpg/1280px-Clove_Lake_in_Clove_Lakes_Park%2C_Staten_Island%2C_NYC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Clove Lake in Clove Lakes Park, in Staten Island, NYC",
+    "photo_date": "2026-06-28 15:24:25",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X118",
+    "view_tags": [
+      "River views"
+    ],
+    "headline": "Where the Bronx River meets the East River.",
+    "view_description": "The river-facing paths offer views across the water at the meeting of the Bronx and East Rivers.",
+    "viewpoint": "River-facing paths in Soundview Park",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/soundview-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Soundview Park Open Run",
+        "url": "https://nycgovparks.org/events/2026/11/28/nyrr-open-run-soundview-park",
+        "evidence": "The park description documents views of the Bronx and East Rivers and waterfront views along the back of the running course. No event availability is inferred."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X118.jpg",
+    "photo_title": "Soundview Park HDR 2022 jeh.jpg",
+    "photo_author": "Jim.henderson",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Soundview_Park_HDR_2022_jeh.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Soundview_Park_HDR_2022_jeh.jpg/1280px-Soundview_Park_HDR_2022_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Soundview Park (Park in the Bronx, New York)",
+    "photo_date": "5 May 2022 (according to Exif data)",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M081",
+    "view_tags": [
+      "River views",
+      "Bridges",
+      "Landmarks"
+    ],
+    "headline": "Follow the East River promenade for views of the Roosevelt Island Lighthouse, RFK Bridge and nearby islands.",
+    "view_description": "Follow the East River promenade for views of the Roosevelt Island Lighthouse, RFK Bridge and nearby islands.",
+    "viewpoint": "The riverside promenade",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/carl-schurz-park",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/carl-schurz-park",
+        "evidence": "The park description explicitly identifies the river, lighthouse, Triborough Bridge and islands visible from the promenade."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/M081.jpg",
+    "photo_title": "All We Need is Love",
+    "photo_author": "Billie Grace Ward",
+    "photo_license": "CC0",
+    "photo_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photo_source_url": "https://www.flickr.com/photos/15802578@N00/51239580014/",
+    "photo_download_url": "https://live.staticflickr.com/65535/51239580014_39e9f86fc7_b.jpg",
+    "photo_description": "The riverside promenade, benches and East River at Carl Schurz Park.",
+    "photo_date": "2021-06-09 11:14:28",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "R006",
+    "view_tags": [
+      "Bay & harbor views",
+      "Landmarks"
+    ],
+    "headline": "Look across Raritan Bay, then explore the grounds around the historic Conference House.",
+    "view_description": "Look across Raritan Bay, then explore the grounds around the historic Conference House.",
+    "viewpoint": "The bay-facing grounds and pavilion",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/conferencehousepark",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/conferencehousepark",
+        "evidence": "The official park description documents Raritan Bay views and historic houses."
+      },
+      {
+        "title": "Conference House Pavilion — project architect",
+        "url": "https://www.sageandcoombe.com/projects/conference-house-pavilion/",
+        "evidence": "The architect documents the replacement pavilion. The historical 2012 photo in this app shows the former structure, not the current design."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/R006.jpg",
+    "photo_title": "Conference House Park",
+    "photo_author": "Mélisande*",
+    "photo_license": "CC BY-NC-SA 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/32618149@N00/7495342144/",
+    "photo_download_url": "https://live.staticflickr.com/8164/7495342144_bb2a9a23ed_b.jpg",
+    "photo_description": "The shoreline and bay at Conference House Park, with the former pavilion visible in this 2012 photograph. Historical 2012 photo: the former pavilion shown here has since been replaced.",
+    "photo_date": "2012-06-27 19:21:45",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q024",
+    "view_tags": [
+      "Lakes & ponds"
+    ],
+    "headline": "Weeping willows and shade trees frame Kissena Lake, giving you a quiet waterside scene in Queens.",
+    "view_description": "Weeping willows and shade trees frame Kissena Lake, giving you a quiet waterside scene in Queens.",
+    "viewpoint": "The paths beside Kissena Lake",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/kissena-park",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/kissena-park",
+        "evidence": "The park page describes the lake flanked by willows and shade trees."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/Q024.jpg",
+    "photo_title": "Kissena Park. Lake view. 20200920 145656.jpg",
+    "photo_author": "Renata3",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Kissena_Park._Lake_view._20200920_145656.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kissena_Park._Lake_view._20200920_145656.jpg/960px-Kissena_Park._Lake_view._20200920_145656.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Blue water and leafy trees surrounding Kissena Lake.",
+    "photo_date": "2020-09-20 14:56:56",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X010",
+    "view_tags": [
+      "Lakes & ponds"
+    ],
+    "headline": "Indian Lake brings open water, trees and visiting waterbirds into the middle of this Bronx park.",
+    "view_description": "Indian Lake brings open water, trees and visiting waterbirds into the middle of this Bronx park.",
+    "viewpoint": "Indian Lake",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/crotona-park",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/crotona-park",
+        "evidence": "NYC Parks describes the lake, tree variety and resident ducks and turtles."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X010.jpg",
+    "photo_title": "Crotona Park Indian Lake Bridge and Amphitheater.jpg",
+    "photo_author": "RoySmith",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Crotona_Park_Indian_Lake_Bridge_and_Amphitheater.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Crotona_Park_Indian_Lake_Bridge_and_Amphitheater.jpg/1280px-Crotona_Park_Indian_Lake_Bridge_and_Amphitheater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Stone bridge and amphitheater at the south end of Indian Lake in Crotona Park, Bronx, New York",
+    "photo_date": "2021-05-17",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "R030",
+    "view_tags": [
+      "Lakes & ponds"
+    ],
+    "headline": "A small lake and surrounding woods offer a peaceful scene in the Staten Island Greenbelt.",
+    "view_description": "A small lake and surrounding woods offer a peaceful scene in the Staten Island Greenbelt.",
+    "viewpoint": "Willowbrook Lake",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/willowbrookpark",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/willowbrookpark",
+        "evidence": "NYC Parks documents the five-acre lake and wooded setting."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/R030.jpg",
+    "photo_title": "Willowbrook Park",
+    "photo_author": "Andy Cross",
+    "photo_license": "CC BY-NC 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/49135144@N00/2146762797/",
+    "photo_download_url": "https://live.staticflickr.com/2393/2146762797_8eab6b0b0f_b.jpg",
+    "photo_description": "Winter sunlight reflected on Willowbrook Park’s lake.",
+    "photo_date": "2007-12-29 14:43:32",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q012",
+    "view_tags": [
+      "Bay & harbor views",
+      "Lakes & ponds"
+    ],
+    "headline": "Choose the scenic pond at the southern end or look out toward Little Neck Bay.",
+    "view_description": "Choose the scenic pond at the southern end or look out toward Little Neck Bay.",
+    "viewpoint": "The southern pond and bay-facing side",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/crocheron-park",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/crocheron-park",
+        "evidence": "NYC Parks explicitly describes a scenic southern pond and views out to Little Neck Bay."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/Q012.jpg",
+    "photo_title": "Autumn in Queens",
+    "photo_author": "John Gillespie",
+    "photo_license": "CC BY-SA 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/48662797@N00/22781336683/",
+    "photo_download_url": "https://live.staticflickr.com/5654/22781336683_f40f69e8c4_b.jpg",
+    "photo_description": "Autumn trees reflected in the pond at Crocheron Park.",
+    "photo_date": "2015-11-29 15:48:32",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B431",
+    "view_tags": [
+      "Skyline",
+      "River views",
+      "Bay & harbor views",
+      "Bridges",
+      "Landmarks",
+      "Elevated views"
+    ],
+    "headline": "See Lower Manhattan across the water, the Brooklyn Bridge overhead, and the Statue of Liberty from Harbor View Lawn.",
+    "view_description": "See Lower Manhattan across the water, the Brooklyn Bridge overhead, and the Statue of Liberty from Harbor View Lawn.",
+    "viewpoint": "Pier 1, Harbor View Lawn and Emily Warren Roebling Plaza",
+    "visit_note": "",
+    "official_url": "https://brooklynbridgepark.org/about/",
+    "sources": [
+      {
+        "title": "Brooklyn Bridge Park — Pier 1",
+        "url": "https://brooklynbridgepark.org/places-to-see/pier-1/",
+        "evidence": "The park operator documents Lower Manhattan and harbor panoramas from Pier 1 and Granite Prospect."
+      },
+      {
+        "title": "Brooklyn Bridge Park — Harbor View Lawn",
+        "url": "https://brooklynbridgepark.org/places-to-see/lawns/harbor-view-lawn/",
+        "evidence": "The operator identifies the elevated lawn and views of the Statue of Liberty and Downtown Manhattan."
+      },
+      {
+        "title": "Brooklyn Bridge Park — Brooklyn Bridge",
+        "url": "https://brooklynbridgepark.org/places-to-see/brooklyn-bridge/",
+        "evidence": "The operator documents bridge views from the riverfront and directly beneath at Emily Warren Roebling Plaza."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/B431.jpg",
+    "photo_title": "Lower Manhattan from Brooklyn May 2015 panorama.jpg",
+    "photo_author": "King of Hearts",
+    "photo_license": "CC BY-SA 3.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Brooklyn_May_2015_panorama.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lower_Manhattan_from_Brooklyn_May_2015_panorama.jpg/1280px-Lower_Manhattan_from_Brooklyn_May_2015_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Five-segment panorama of Lower Manhattan, New York City, as viewed from Brooklyn Bridge Park, Brooklyn.",
+    "photo_date": "Taken on 2 May 2015",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q458",
+    "view_tags": [
+      "River views",
+      "Landmarks"
+    ],
+    "headline": "Explore the historic fortress setting and look out across the East River from the park paths.",
+    "view_description": "Explore the historic fortress setting and look out across the East River from the park paths.",
+    "viewpoint": "Public waterfront paths and historic fort grounds",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/fort-totten-park",
+    "sources": [
+      {
+        "title": "NYC Parks — 2004–2005 report",
+        "url": "https://www.nycgovparks.org/download/biennialReport/parks_biennial_report_2004-2005.pdf#page=9",
+        "evidence": "The NYC Parks report describes public park pathways with East River views. Used for landscape evidence, not current hours."
+      },
+      {
+        "title": "NYC Parks — Fort Totten",
+        "url": "https://nycgovparks.org/parks/fort-totten-park",
+        "evidence": "The park page confirms the preserved Civil War fortress, historic buildings and visitor center."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/Q458.jpg",
+    "photo_title": "Throgs Neck Bridge, Fort Totten Park September 2018.jpg",
+    "photo_author": "GaoKyle",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Throgs_Neck_Bridge,_Fort_Totten_Park_September_2018.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Throgs_Neck_Bridge%2C_Fort_Totten_Park_September_2018.jpg/1280px-Throgs_Neck_Bridge%2C_Fort_Totten_Park_September_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "A view of the Throgs Neck Bridge and Little Bay from Fort Totten Park in Queens.",
+    "photo_date": "2018-09-04 18:44:39",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X092",
+    "view_tags": [
+      "Lakes & ponds"
+    ],
+    "headline": "A freshwater lake sits beside the wooded heart of Van Cortlandt Park.",
+    "view_description": "A freshwater lake sits beside the wooded heart of Van Cortlandt Park.",
+    "viewpoint": "Van Cortlandt Lake",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/VanCortlandtPark",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/VanCortlandtPark",
+        "evidence": "The official park description identifies the freshwater lake and forested landscape."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X092.jpg",
+    "photo_title": "Leaves over the Lake (2)",
+    "photo_author": "Rich Mitchell",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/79785633@N03/11012496416/",
+    "photo_download_url": "https://live.staticflickr.com/3724/11012496416_a86a391370_b.jpg",
+    "photo_description": "Autumn leaves framing reflections on Van Cortlandt Lake.",
+    "photo_date": "2013-11-14 14:28:19",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X039",
+    "view_tags": [
+      "Bay & harbor views"
+    ],
+    "headline": "Orchard Beach opens onto Long Island Sound, with a broad shoreline and a promenade for taking in the water.",
+    "view_description": "Orchard Beach opens onto Long Island Sound, with a broad shoreline and a promenade for taking in the water.",
+    "viewpoint": "Orchard Beach promenade",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/pelham-bay-park",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/pelham-bay-park",
+        "evidence": "NYC Parks describes the Long Island Sound shoreline and Orchard Beach."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X039.jpg",
+    "photo_title": "Orchard Beach - Pelham Bay Park - The Bronx.jpg",
+    "photo_author": "Bebo2good1",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Orchard_Beach_-_Pelham_Bay_Park_-_The_Bronx.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Orchard_Beach_-_Pelham_Bay_Park_-_The_Bronx.jpg/1280px-Orchard_Beach_-_Pelham_Bay_Park_-_The_Bronx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Aerial view of Orchard Beach (Pelham Bay Park) in The Bronx. This is an aerial overview, not a ground-level view.",
+    "photo_date": "2020-08-06 16:38:49",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B082",
+    "view_tags": [
+      "Bay & harbor views",
+      "Bridges",
+      "Sunset"
+    ],
+    "headline": "Watch the light change over the water with the Verrazzano-Narrows Bridge as the backdrop.",
+    "view_description": "Watch the light change over the water with the Verrazzano-Narrows Bridge as the backdrop.",
+    "viewpoint": "The Shore Road waterfront paths",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/shore-park-and-parkway",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/shore-park-and-parkway",
+        "evidence": "NYC Parks explicitly describes sunset and Verrazano-Narrows Bridge views."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/B082.jpg",
+    "photo_title": "Verrazano-Bridge.jpg",
+    "photo_author": "Czhobbs49",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Verrazano-Bridge.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Verrazano-Bridge.jpg/1280px-Verrazano-Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Verrazano-Bridge from Shore Road",
+    "photo_date": "2018-01-09",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M042",
+    "view_tags": [
+      "River views",
+      "Elevated views"
+    ],
+    "headline": "Climb to Overlook Meadow for views across the Hudson River toward the New Jersey Palisades.",
+    "view_description": "Climb to Overlook Meadow for views across the Hudson River toward the New Jersey Palisades.",
+    "viewpoint": "Overlook Meadow on the blue trail",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/inwood-hill-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Inwood Hill trail guide",
+        "url": "https://www.nycgovparks.org/pagefiles/107/Inwood-Hill-Park-Trail-Guide__57d30fccacf4d.pdf",
+        "evidence": "The official trail guide identifies Hudson and Palisades views after the blue trail incline."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/M042.jpg",
+    "photo_title": "Harlem River and Henry Hudson Bridge from Inwood Hill Park.jpg",
+    "photo_author": "Beyond My Ken",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Harlem_River_and_Henry_Hudson_Bridge_from_Inwood_Hill_Park.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Harlem_River_and_Henry_Hudson_Bridge_from_Inwood_Hill_Park.jpg/960px-Harlem_River_and_Henry_Hudson_Bridge_from_Inwood_Hill_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "The Henry Hudson Bridge above the river and trees at Inwood Hill Park.",
+    "photo_date": "2019-08-11",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M005",
+    "view_tags": [
+      "Bay & harbor views",
+      "Landmarks"
+    ],
+    "headline": "Look across New York Harbor toward the Statue of Liberty and Ellis Island.",
+    "view_description": "Look across New York Harbor toward the Statue of Liberty and Ellis Island.",
+    "viewpoint": "The harbor-facing edge of The Battery",
+    "visit_note": "",
+    "official_url": "https://www.thebattery.org/",
+    "sources": [
+      {
+        "title": "NYC Parks — Manhattan Waterfront Greenway",
+        "url": "https://www.nycgovparks.org/sub_things_to_do/facilities/images/manhattan-waterfront-greenway.pdf#page=2",
+        "evidence": "The city guide explicitly documents harbor, Statue of Liberty and Ellis Island views. Used for scenery, not historical transport information."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/M005.jpg",
+    "photo_title": "Statue of Liberty from Battery Park",
+    "photo_author": "Randy Greve",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/91324153@N00/875099027/",
+    "photo_download_url": "https://live.staticflickr.com/1194/875099027_7137d359b6_b.jpg",
+    "photo_description": "The Statue of Liberty across blue harbor water, photographed from the Battery. Close-up photograph of the Statue of Liberty across the harbor.",
+    "photo_date": "2007-07-22 03:12:39",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X126",
+    "view_tags": [
+      "River views",
+      "Skyline",
+      "Bridges"
+    ],
+    "headline": "The East River opens toward the Manhattan skyline, with the Whitestone and Throgs Neck bridges in the wider scene.",
+    "view_description": "The East River opens toward the Manhattan skyline, with the Whitestone and Throgs Neck bridges in the wider scene.",
+    "viewpoint": "Public river-facing paths in Ferry Point Park",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/ferry-point-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Ferry Point assessment",
+        "url": "https://www.nycgovparks.org/pagefiles/55/nrg-ferry-point-park-2011-assessment.pdf#page=3",
+        "evidence": "The 2011 NYC Parks assessment explicitly documents East River, Manhattan skyline, Whitestone and Throgs Neck Bridge views."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X126.jpg",
+    "photo_title": "ferry_point_park_2",
+    "photo_author": "Dan DeLuca",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/19257752@N00/2529214372/",
+    "photo_download_url": "https://live.staticflickr.com/3095/2529214372_0e7b05bfae_b.jpg",
+    "photo_description": "The Whitestone Bridge framed by green lawns and trees at Ferry Point Park.",
+    "photo_date": "2008-05-27 16:40:17",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M071",
+    "view_tags": [
+      "River views"
+    ],
+    "headline": "The Hudson River promenade gives you open water beside Riverside Park’s tree-lined terraces.",
+    "view_description": "The Hudson River promenade gives you open water beside Riverside Park’s tree-lined terraces.",
+    "viewpoint": "The Hudson River promenade",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/riversidepark",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/riversidepark",
+        "evidence": "NYC Parks describes the Hudson waterfront, terraced landscape and shoreline promenade."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/M071.jpg",
+    "photo_title": "cherry walk, riverside park",
+    "photo_author": "Charley Lhasa",
+    "photo_license": "CC BY-SA 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/58745253@N00/14234243434/",
+    "photo_download_url": "https://live.staticflickr.com/2905/14234243434_84ac85fa23_b.jpg",
+    "photo_description": "Spring trees and the Hudson River along Cherry Walk in Riverside Park.",
+    "photo_date": "2014-05-11 15:28:57",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M353",
+    "view_tags": [
+      "River views"
+    ],
+    "headline": "Step out along Pier I for an open Hudson River setting beyond the park’s lawns.",
+    "view_description": "Step out along Pier I for an open Hudson River setting beyond the park’s lawns.",
+    "viewpoint": "Pier I at West 70th Street",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/riverside-park-south",
+    "sources": [
+      {
+        "title": "Riverside Park Conservancy — Park history",
+        "url": "https://riversideparknyc.org/riverside-park-history/",
+        "evidence": "The park conservancy documents the reconstructed public Pier I and riverside park setting."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/M353.jpg",
+    "photo_title": "Riverside Park Pier I.jpg",
+    "photo_author": "南冥大鹏",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Riverside_Park_Pier_I.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Riverside_Park_Pier_I.jpg/1280px-Riverside_Park_Pier_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "riverside park pier 1 in NY",
+    "photo_date": "2020-05-07",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B385",
+    "view_tags": [
+      "Skyline",
+      "River views"
+    ],
+    "headline": "Look across the East River toward Manhattan from this small Greenpoint park and its pier.",
+    "view_description": "Look across the East River toward Manhattan from this small Greenpoint park and its pier.",
+    "viewpoint": "The park’s river-facing edge and pier",
+    "visit_note": "",
+    "official_url": "https://transmitterpark.org/visit/",
+    "sources": [
+      {
+        "title": "Friends of WNYC Transmitter Park — Visit",
+        "url": "https://transmitterpark.org/visit/",
+        "evidence": "The park friends organization identifies the East River location and pier views of Manhattan."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/B385.jpg",
+    "photo_title": "Midtown Manhattan Skyline 167.jpg",
+    "photo_author": "Kidfly182",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_167.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Midtown_Manhattan_Skyline_167.jpg/1280px-Midtown_Manhattan_Skyline_167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Midtown Manhattan skyline from WNYC Transmitter Park",
+    "photo_date": "2022-11-07 14:38:00",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B529",
+    "view_tags": [
+      "Skyline",
+      "River views"
+    ],
+    "headline": "Look across the East River toward Manhattan from the park’s public waterfront.",
+    "view_description": "Look across the East River toward Manhattan from the park’s public waterfront.",
+    "viewpoint": "The open waterfront section near North 9th Street",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/bushwick-inlet-park",
+    "sources": [
+      {
+        "title": "NYC Parks",
+        "url": "https://nycgovparks.org/parks/bushwick-inlet-park",
+        "evidence": "NYC Parks describes public waterfront access, a viewing platform and views."
+      },
+      {
+        "title": "NYC Parks — East Side Coastal Resiliency visual assessment",
+        "url": "https://www.nycgovparks.org/download/escr/ESCR%20EIS_Chapter%205.5_Urban%20Design%20and%20Visual%20Resources.pdf#page=23",
+        "evidence": "The assessment describes views from Bushwick Inlet Park across to Manhattan’s shoreline and tall buildings. Historical sightline evidence."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/B529.jpg",
+    "photo_title": "Bushwick Inlet Park from Community Center Roof crop.JPG",
+    "photo_author": "Newkai; cropped by Beyond My Ken (talk) 21:28, 18 August 2018 (UTC)",
+    "photo_license": "CC BY-SA 3.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Bushwick_Inlet_Park_from_Community_Center_Roof_crop.JPG",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bushwick_Inlet_Park_from_Community_Center_Roof_crop.JPG/1280px-Bushwick_Inlet_Park_from_Community_Center_Roof_crop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Bushwick Inlet Park from its community center's green roof.",
+    "photo_date": "2013-09-21 17:21:06",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X305",
+    "view_tags": [
+      "River views"
+    ],
+    "headline": "A former industrial site now gives visitors a place to pause beside the Bronx River.",
+    "view_description": "Look along the Bronx River from a green riverbank, with bridges and the park’s preserved industrial structures nearby.",
+    "viewpoint": "The public river-facing path",
+    "visit_note": "",
+    "official_url": "https://bronxriver.org/place/concrete-plant-park",
+    "sources": [
+      {
+        "title": "Bronx River Alliance — Concrete Plant Park",
+        "url": "https://bronxriver.org/place/concrete-plant-park",
+        "evidence": "The Bronx River Alliance documents the restored waterfront park and access to the river estuary."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X305.jpg",
+    "photo_title": "Concrete Plant Park 008.jpg",
+    "photo_author": "Kidfly182",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Concrete_Plant_Park_008.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Concrete_Plant_Park_008.jpg/960px-Concrete_Plant_Park_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "The Bronx River and green riverbanks from Concrete Plant Park, with a bridge in the distance.",
+    "photo_date": "2021-08-02 13:03:05",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X336",
+    "view_tags": [
+      "River views"
+    ],
+    "headline": "This small park opens onto the Bronx River, with a pier for a closer look at the water.",
+    "view_description": "This small park opens onto the Bronx River, with a pier for a closer look at the water.",
+    "viewpoint": "The public pier and river-facing edge",
+    "visit_note": "",
+    "official_url": "https://bronxriver.org/place/hunts-point-riverside-park",
+    "sources": [
+      {
+        "title": "Bronx River Alliance — Hunts Point Riverside Park",
+        "url": "https://bronxriver.org/place/hunts-point-riverside-park",
+        "evidence": "The Bronx River Alliance documents the reclaimed waterfront and fishing pier."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X336.jpg",
+    "photo_title": "Hunts Point Riverside Park Pier.jpg",
+    "photo_author": "RoySmith",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Hunts_Point_Riverside_Park_Pier.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hunts_Point_Riverside_Park_Pier.jpg/1280px-Hunts_Point_Riverside_Park_Pier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Hunts Point Riverside Park, Bronx, New York",
+    "photo_date": "2021-08-02 14:06:36",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X147A",
+    "view_tags": [
+      "River views"
+    ],
+    "headline": "Follow the public paths beside the Bronx River for a waterside break in the South Bronx.",
+    "view_description": "Follow the public paths beside the Bronx River for a waterside break in the South Bronx.",
+    "viewpoint": "The river-facing paths near River House",
+    "visit_note": "",
+    "official_url": "https://bronxriver.org/place/starlight-park",
+    "sources": [
+      {
+        "title": "Bronx River Alliance — Starlight Park",
+        "url": "https://bronxriver.org/place/starlight-park",
+        "evidence": "The Bronx River Alliance documents the park’s trails and public river access."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X147A.jpg",
+    "photo_title": "Starlight Park boat dock jeh.jpg",
+    "photo_author": "Jim.henderson",
+    "photo_license": "CC0",
+    "photo_license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Starlight_Park_boat_dock_jeh.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Starlight_Park_boat_dock_jeh.jpg/960px-Starlight_Park_boat_dock_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "River reflections beside the boat dock at Starlight Park.",
+    "photo_date": "Taken on 10 May 2013, 11:37:27",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X209",
+    "view_tags": [
+      "River views",
+      "Elevated views",
+      "Gardens"
+    ],
+    "headline": "Gardens overlook the Hudson River and the wooded cliffs of the Palisades.",
+    "view_description": "Gardens overlook the Hudson River and the wooded cliffs of the Palisades.",
+    "viewpoint": "The Pergola and river-facing gardens",
+    "visit_note": "General admission is paid, with free admission on Thursdays. Special-event admission may differ.",
+    "official_url": "https://www.wavehill.org/visit",
+    "sources": [
+      {
+        "title": "Wave Hill — Official garden information",
+        "url": "https://www.wavehill.org/contact/press",
+        "evidence": "Wave Hill describes its public garden overlooking the Hudson and Palisades and identifies the Pergola overlook."
+      },
+      {
+        "title": "Wave Hill — Visit and admission",
+        "url": "https://www.wavehill.org/visit",
+        "evidence": "The operator lists paid admission, free Thursdays and time-limited garden access."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/X209.jpg",
+    "photo_title": "Wave Hill - 20220616 - 20 - Hudson River and Palisades as seen from pergola at Great Lawn overlook.jpg",
+    "photo_author": "Andre Carrotflower",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Wave_Hill_-_20220616_-_20_-_Hudson_River_and_Palisades_as_seen_from_pergola_at_Great_Lawn_overlook.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Wave_Hill_-_20220616_-_20_-_Hudson_River_and_Palisades_as_seen_from_pergola_at_Great_Lawn_overlook.jpg/1280px-Wave_Hill_-_20220616_-_20_-_Hudson_River_and_Palisades_as_seen_from_pergola_at_Great_Lawn_overlook.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "Of all the vantage points at the premises of Wave Hill Public Garden in the Bronx from which to view the Palisades and the Hudson River, the overlook at the west end of the Lower Lawn is the best - but the pergola on the Great Lawn, styled with a profusion of intricately arranged seasonal potted plants into an ambience redolent of a tropical oasis - is the most verdant. As seen during a June 2022 visit.",
+    "photo_date": "2022-06-16 14:38:43",
+    "visit_note_source": "https://www.wavehill.org/visit",
+    "visit_note_checked_on": "2026-12-04"
+  },
+  {
+    "park_id": "R031",
+    "view_tags": [
+      "Lakes & ponds",
+      "Bay & harbor views"
+    ],
+    "headline": "Choose between the wooded pond scenery and the open Raritan Bay shoreline.",
+    "view_description": "Choose between the wooded pond scenery and the open Raritan Bay shoreline.",
+    "viewpoint": "The pond-edge trails and public bay-facing shore",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/wolfes-pond-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Wolfe’s Pond natural-area guide",
+        "url": "https://www.nycgovparks.org/sub_about/parks_divisions/nrg/documents/NRG_Publication_Wolfes_Pond_Park_Staten_Island_A_Guide_to_the_Natural_Areas.pdf",
+        "evidence": "The official natural-area guide documents the pond-edge trail, woodland and bay landscape."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/R031.jpg",
+    "photo_title": "Wolf Pond Park, Staten Island",
+    "photo_author": "Andrea",
+    "photo_license": "CC BY-NC-SA 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/39082489@N00/2834688618/",
+    "photo_download_url": "https://live.staticflickr.com/3078/2834688618_c4075819a5_b.jpg",
+    "photo_description": "Clouds and trees reflected in Wolfe’s Pond in Staten Island.",
+    "photo_date": "2008-08-17 10:33:17",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B418",
+    "view_tags": [
+      "Bay & harbor views"
+    ],
+    "headline": "A small Red Hook park and pier open onto the working waters of New York Harbor.",
+    "view_description": "A small Red Hook park and pier open onto the working waters of New York Harbor.",
+    "viewpoint": "The public park and pier at Coffey Street",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/valentino-pier",
+    "sources": [
+      {
+        "title": "NYC Planning — Red Hook environmental assessment",
+        "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/15dcp193k_eas.pdf#page=51",
+        "evidence": "NYC Planning documents public access and New York Harbor views from Louis Valentino Jr. Park and Pier."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/B418.jpg",
+    "photo_title": "Valentino Pier, Red Hook",
+    "photo_author": "Katarina",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/39899543@N05/14189477090/",
+    "photo_download_url": "https://live.staticflickr.com/3875/14189477090_6963379d6c_b.jpg",
+    "photo_description": "The harbor under a blue sky, viewed from Valentino Pier in Red Hook.",
+    "photo_date": "2014-05-26 13:56:20",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q010A",
+    "view_tags": [
+      "Bay & harbor views"
+    ],
+    "headline": "Open water stretches out toward Long Island Sound from this Queens shoreline park.",
+    "view_description": "Open water stretches out toward Long Island Sound from this Queens shoreline park.",
+    "viewpoint": "The public waterfront path",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/little-bay-park",
+    "sources": [
+      {
+        "title": "NYC Planning and Parks — Greenway Master Plan",
+        "url": "https://www.nyc.gov/assets/planning/download/pdf/plans/transportation/td_fullconduit.pdf#page=35",
+        "evidence": "The city Greenway Master Plan explicitly describes Long Island Sound views at Little Bay Park. Used for landscape evidence, not proposed construction or old access rules."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_path": "assets/parks/Q010A.jpg",
+    "photo_title": "Little Bay Park",
+    "photo_author": "Bob B. Brown",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/14363418@N00/35126008584/",
+    "photo_download_url": "https://live.staticflickr.com/4301/35126008584_71443a23a0_b.jpg",
+    "photo_description": "Open bay water beneath a blue sky at Little Bay Park in Queens.",
+    "photo_date": "2017-07-15 13:29:53",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q099",
+    "view_tags": [
+      "Landmarks"
+    ],
+    "headline": "See the Unisphere framed by lawns and paths at the heart of the former World’s Fair grounds.",
+    "view_description": "See the Unisphere framed by lawns and paths at the heart of the former World’s Fair grounds.",
+    "viewpoint": "The paths and plaza around the Unisphere",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/flushing-meadows-corona-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Unisphere",
+        "url": "https://nycgovparks.org/parks/flushing-meadows-corona-park/highlights/12761",
+        "evidence": "NYC Parks identifies the Unisphere as the landmark centerpiece in the northern half of the park, surrounded by radial paths and a fountain."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Unisfera Flushing.jpg",
+    "photo_author": "Flapane",
+    "photo_license": "Public domain",
+    "photo_license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Unisfera_Flushing.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Unisfera_Flushing.jpg/960px-Unisfera_Flushing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "The Unisphere above fountains, flowers and lawns in Flushing Meadows Corona Park.",
+    "photo_date": "Taken on 7 August 2010\n\n(upload: 6 October 2010)",
+    "photo_path": "assets/parks/Q099.jpg",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M037",
+    "view_tags": [
+      "River views",
+      "Elevated views",
+      "Bridges",
+      "Landmarks"
+    ],
+    "headline": "Look along the Harlem River from the High Bridge, with tree-lined banks, neighboring bridges and the historic water tower nearby.",
+    "view_description": "Look along the Harlem River from the High Bridge, with tree-lined banks, neighboring bridges and the historic water tower nearby.",
+    "viewpoint": "The High Bridge walkway, reached from Highbridge Park in Manhattan",
+    "visit_note": "",
+    "official_url": "https://www.nyrp.org/en/gardens-and-parks/highbridge-park/",
+    "sources": [
+      {
+        "title": "New York Restoration Project — Highbridge Park",
+        "url": "https://www.nyrp.org/en/gardens-and-parks/highbridge-park/",
+        "evidence": "The park’s maintenance partner describes elevated Harlem River views, the public pedestrian High Bridge and the historic Highbridge Tower."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "20151012-1-Highbridge Park (28)",
+    "photo_author": "Jack and Dianne",
+    "photo_license": "CC BY-SA 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/27435671@N03/22837585156/",
+    "photo_download_url": "https://live.staticflickr.com/5795/22837585156_9bb196c13c_b.jpg",
+    "photo_description": "The Harlem River and neighboring bridges seen from the High Bridge.",
+    "photo_date": "2015-10-12 13:56:17",
+    "photo_path": "assets/parks/M037.jpg",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B066",
+    "view_tags": [
+      "Bay & harbor views"
+    ],
+    "headline": "Look over sloping lawns and trees toward New York Harbor from this hilltop park in Bay Ridge.",
+    "view_description": "Look over sloping lawns and trees toward New York Harbor from this hilltop park in Bay Ridge.",
+    "viewpoint": "The higher lawns facing the harbor",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/owls-head-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Urban Park Rangers park description",
+        "url": "https://www.nycgovparks.org/download/urban_park_rangers/CalendarONYC_AMJ_08FIN.pdf#page=1",
+        "evidence": "The 2008 ranger guide explicitly describes sweeping New York Harbor views from Owl’s Head Park. This historical source supports the landscape description only."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Landscapes of Owls' Head Park in Brooklyn, New York.jpg",
+    "photo_author": "GK tramrunner RU",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Landscapes_of_Owls%27_Head_Park_in_Brooklyn,_New_York.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Landscapes_of_Owls%27_Head_Park_in_Brooklyn%2C_New_York.jpg/960px-Landscapes_of_Owls%27_Head_Park_in_Brooklyn%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_description": "A grassy hillside and trees framing New York Harbor at Owl’s Head Park.",
+    "photo_date": "2021-11-09 13:07:58",
+    "photo_path": "assets/parks/B066.jpg",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "EXT_GANTRY",
+    "view_tags": [
+      "Skyline",
+      "River views"
+    ],
+    "headline": "See Midtown Manhattan across the East River, including the United Nations and Empire State Building.",
+    "view_description": "See Midtown Manhattan across the East River, including the United Nations and Empire State Building.",
+    "viewpoint": "The waterfront piers facing Manhattan",
+    "visit_note": "",
+    "official_url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+    "sources": [
+      {
+        "title": "NYS Parks — Gantry Plaza",
+        "url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+        "evidence": "NYS Parks describes Midtown skyline views including the Empire State Building and United Nations, from this riverside park."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Gantry Plaza State Park",
+    "photo_author": "Shinya Suzuki",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/66489750@N00/4571200265/",
+    "photo_download_url": "https://live.staticflickr.com/4009/4571200265_4d6abb0f7a_b.jpg",
+    "photo_date": "2010-05-02 00:07:46",
+    "photo_path": "assets/parks/EXT_GANTRY.jpg",
+    "photo_description": "Midtown Manhattan and the United Nations seen across the East River from Gantry Plaza State Park.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "EXT_MARSHA",
+    "view_tags": [
+      "Skyline",
+      "River views"
+    ],
+    "headline": "Look across the East River toward Manhattan’s skyline from the Williamsburg shoreline.",
+    "view_description": "Look across the East River toward Manhattan’s skyline from the Williamsburg shoreline.",
+    "viewpoint": "The river-facing edge of the park",
+    "visit_note": "",
+    "official_url": "https://parks.ny.gov/visit/state-parks/marsha-p-johnson-state-park-east-river-state-park",
+    "sources": [
+      {
+        "title": "NYS Parks — Marsha P. Johnson",
+        "url": "https://parks.ny.gov/visit/state-parks/marsha-p-johnson-state-park-east-river-state-park",
+        "evidence": "NYS Parks explicitly describes views of the East River and Manhattan. The park was formerly called East River State Park."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "_MG_0163",
+    "photo_author": "Mike  Sinko",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/36520720@N04/35098829443/",
+    "photo_download_url": "https://live.staticflickr.com/4279/35098829443_6de8408940_b.jpg",
+    "photo_date": "2017-07-07 23:09:27",
+    "photo_path": "assets/parks/EXT_MARSHA.jpg",
+    "photo_description": "Illuminated Manhattan buildings across the East River, photographed from the former East River State Park. Historical zoomed nighttime photograph from before the park’s redesign.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "EXT_FOUR_FREEDOMS",
+    "view_tags": [
+      "Skyline",
+      "River views",
+      "Landmarks"
+    ],
+    "headline": "Walk between rows of trees to the Roosevelt memorial, with East River and city skyline views on either side.",
+    "view_description": "Walk between rows of trees to the Roosevelt memorial, with East River and city skyline views on either side.",
+    "viewpoint": "The southern end of the memorial on Roosevelt Island",
+    "visit_note": "",
+    "official_url": "https://www.fdrfourfreedomspark.org/",
+    "sources": [
+      {
+        "title": "Four Freedoms Park Conservancy — Audio tours",
+        "url": "https://www.fdrfourfreedomspark.org/audio-tours/",
+        "evidence": "The park conservancy’s audio-tour guide describes panoramic East River views and skylines, alongside the granite Roosevelt memorial."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Franklin D. Roosevelt Four Freedoms Park",
+    "photo_author": "Phil Roeder",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/88876166@N00/14823347895/",
+    "photo_download_url": "https://live.staticflickr.com/3887/14823347895_eaec657eb8_b.jpg",
+    "photo_date": "2014-07-18 09:42:07",
+    "photo_path": "assets/parks/EXT_FOUR_FREEDOMS.jpg",
+    "photo_description": "The white stone memorial at Four Freedoms Park with the United Nations and Manhattan skyline behind it.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "EXT_LITTLE_ISLAND",
+    "view_tags": [
+      "River views",
+      "Skyline",
+      "Elevated views",
+      "Gardens"
+    ],
+    "headline": "Explore planted hills and overlooks above the Hudson River, with views toward the city and neighboring waterfront.",
+    "view_description": "Explore planted hills and overlooks above the Hudson River, with views toward the city and neighboring waterfront.",
+    "viewpoint": "The park’s overlooks and riverside paths",
+    "visit_note": "Park admission is free. Performances in The Amph require a paid ticket.",
+    "official_url": "https://littleisland.org/",
+    "sources": [
+      {
+        "title": "Little Island — Venues and riverside views",
+        "url": "https://littleisland.org/our-venues/",
+        "evidence": "Little Island’s operator describes cityscape and Hudson River views, and its landscape guide identifies the Southwest Overlook."
+      },
+      {
+        "title": "Little Island — Explore the landscape",
+        "url": "https://littleisland.org/explore-the-landscape/",
+        "evidence": "The operator describes planted overlooks including the Southwest Overlook."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "108.LittleIsland.NYC.25June2021",
+    "photo_author": "Elvert Barnes",
+    "photo_license": "CC BY-SA 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/95413346@N00/51758822544/",
+    "photo_download_url": "https://live.staticflickr.com/65535/51758822544_d1858e3a58_b.jpg",
+    "photo_date": "2021-06-25 07:23:41",
+    "photo_path": "assets/parks/EXT_LITTLE_ISLAND.jpg",
+    "photo_description": "The Hudson River waterfront and Lower Manhattan seen from a planted path on Little Island.",
+    "visit_note_source": "https://littleisland.org/rules-faq/",
+    "visit_note_checked_on": "2026-12-04"
+  },
+  {
+    "park_id": "EXT_DOMINO",
+    "view_tags": [
+      "Skyline",
+      "River views",
+      "Elevated views",
+      "Sunset"
+    ],
+    "headline": "Take in the East River and Manhattan skyline from the waterfront path or the raised walkway among the old refinery structures.",
+    "view_description": "Take in the East River and Manhattan skyline from the waterfront path or the raised walkway among the old refinery structures.",
+    "viewpoint": "The waterfront promenade and elevated walkway",
+    "visit_note": "",
+    "official_url": "https://www.dominopark.com/",
+    "sources": [
+      {
+        "title": "Domino Park — Waterfront and elevated walkways",
+        "url": "https://www.dominopark.com/",
+        "evidence": "The park operator describes Manhattan skyline and East River views from the waterfront promenade and elevated walkway, and specifically suggests sunset walks."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "IMG_1434",
+    "photo_author": "Mike  Sinko",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/36520720@N04/32044912438/",
+    "photo_download_url": "https://live.staticflickr.com/4849/32044912438_c958ef9618_b.jpg",
+    "photo_date": "2018-06-25 02:00:19",
+    "photo_path": "assets/parks/EXT_DOMINO.jpg",
+    "photo_description": "The Williamsburg Bridge and Lower Manhattan at dusk, photographed from Domino Park.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "EXT_GOVERNORS",
+    "view_tags": [
+      "Skyline",
+      "Bay & harbor views",
+      "Elevated views",
+      "Landmarks"
+    ],
+    "headline": "Climb Outlook Hill for wide harbor views, the Statue of Liberty and Lower Manhattan beyond the island’s green parkland.",
+    "view_description": "Climb Outlook Hill for wide harbor views, the Statue of Liberty and Lower Manhattan beyond the island’s green parkland.",
+    "viewpoint": "Outlook Hill in the Hills section of Governors Island",
+    "visit_note": "Governors Island is reached by ferry, with services from Manhattan and Brooklyn.",
+    "official_url": "https://www.govisland.com/plan-your-visit",
+    "sources": [
+      {
+        "title": "Trust for Governors Island — The Hills",
+        "url": "https://www.govisland.com/the-park",
+        "evidence": "The Trust for Governors Island describes the Hills and their views of the Statue of Liberty and New York Harbor."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "A634, Lower Manhattan from summit of Outlook Hill, Governors Island, New York City, July 2019.jpg",
+    "photo_author": "Brian W. Schaller",
+    "photo_license": "FAL",
+    "photo_license_url": "http://artlibre.org/licence/lal/en",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:A634,_Lower_Manhattan_from_summit_of_Outlook_Hill,_Governors_Island,_New_York_City,_July_2019.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/A634%2C_Lower_Manhattan_from_summit_of_Outlook_Hill%2C_Governors_Island%2C_New_York_City%2C_July_2019.jpg/1280px-A634%2C_Lower_Manhattan_from_summit_of_Outlook_Hill%2C_Governors_Island%2C_New_York_City%2C_July_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_date": "2019-07-14",
+    "photo_path": "assets/parks/EXT_GOVERNORS.jpg",
+    "photo_description": "Lower Manhattan and the park’s green slopes seen from the summit of Outlook Hill on Governors Island.",
+    "visit_note_source": "https://www.govisland.com/plan-your-visit/ferry",
+    "visit_note_checked_on": "2026-12-04"
+  },
+  {
+    "park_id": "EXT_SHIRLEY",
+    "view_tags": [
+      "Skyline",
+      "Bay & harbor views",
+      "Bridges",
+      "Elevated views"
+    ],
+    "headline": "Follow the hilltop trails for distant city views, Jamaica Bay and the harbor, with wide open sky around you.",
+    "view_description": "Follow the hilltop trails for distant city views, Jamaica Bay and the harbor, with wide open sky around you.",
+    "viewpoint": "The higher trails on the Pennsylvania and Fountain Avenue sections",
+    "visit_note": "",
+    "official_url": "https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park",
+    "sources": [
+      {
+        "title": "NYS Parks — Shirley Chisholm",
+        "url": "https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park",
+        "evidence": "NYS Parks documents hilltop panoramic views of the Empire State Building, Verrazzano-Narrows Bridge, New York Harbor and Jamaica Bay."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Shirley Chisholm State Park td (2019-07-14) 101 - Oyster Catcher Trail, Peregrine Trail.jpg",
+    "photo_author": "Tdorante10",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Shirley_Chisholm_State_Park_td_(2019-07-14)_101_-_Oyster_Catcher_Trail,_Peregrine_Trail.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shirley_Chisholm_State_Park_td_%282019-07-14%29_101_-_Oyster_Catcher_Trail%2C_Peregrine_Trail.jpg/1280px-Shirley_Chisholm_State_Park_td_%282019-07-14%29_101_-_Oyster_Catcher_Trail%2C_Peregrine_Trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_date": "2019-07-14 15:52:27",
+    "photo_path": "assets/parks/EXT_SHIRLEY.jpg",
+    "photo_description": "An open grassland trail under blue sky at Shirley Chisholm State Park.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "EXT_WADSWORTH",
+    "view_tags": [
+      "Bay & harbor views",
+      "Bridges",
+      "Elevated views",
+      "Landmarks"
+    ],
+    "headline": "Look over the historic fortifications toward New York Harbor and the Verrazzano-Narrows Bridge.",
+    "view_description": "Look over the historic fortifications toward New York Harbor and the Verrazzano-Narrows Bridge.",
+    "viewpoint": "The Fort Wadsworth overlook above Battery Weed",
+    "visit_note": "",
+    "official_url": "https://www.nps.gov/places/000/fort-wadsworth.htm",
+    "sources": [
+      {
+        "title": "National Park Service — Fort Wadsworth",
+        "url": "https://www.nps.gov/places/000/fort-wadsworth.htm",
+        "evidence": "NPS identifies the Fort Wadsworth overlook and scenic harbor views; its cultural landscape inventory documents the Narrows, batteries and bridge."
+      },
+      {
+        "title": "NPS — Fort Wadsworth cultural landscape inventory",
+        "url": "https://irma.nps.gov/DataStore/Reference/Profile/2306433",
+        "evidence": "The inventory documents harbor vistas, historic batteries and the Verrazzano-Narrows Bridge in the landscape."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Verrazano-Narrows Bridge",
+    "photo_author": "Shinya Suzuki",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/66489750@N00/4376350213/",
+    "photo_download_url": "https://live.staticflickr.com/4022/4376350213_a352754b95_b.jpg",
+    "photo_date": "2010-02-21 02:09:16",
+    "photo_path": "assets/parks/EXT_WADSWORTH.jpg",
+    "photo_description": "The Verrazzano-Narrows Bridge spanning New York Harbor from Fort Wadsworth.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M360",
+    "view_tags": [
+      "River views",
+      "Elevated views",
+      "Skyline",
+      "Sunset",
+      "Gardens"
+    ],
+    "headline": "Walk above the streets through planted railway tracks, with city views and Hudson River outlooks along the route.",
+    "view_description": "Walk above the streets through planted railway tracks, with city views and Hudson River outlooks along the route.",
+    "viewpoint": "The Rail Yards and the sundeck between West 14th and West 15th Streets",
+    "visit_note": "",
+    "official_url": "https://www.thehighline.org/",
+    "sources": [
+      {
+        "title": "Friends of the High Line — Park map",
+        "url": "https://s3.amazonaws.com/production.files.thehighline.org/map_pdfs/park_map-1527021071.pdf",
+        "evidence": "The High Line’s official park map identifies city and Hudson views at the Rail Yards, elevated overlooks and sunset viewing from the sundeck."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "New York (21586256482).jpg",
+    "photo_author": "U.S. Department of Agriculture\n\nLance Cheung",
+    "photo_license": "Public domain",
+    "photo_license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:New_York_(21586256482).jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/New_York_%2821586256482%29.jpg/1280px-New_York_%2821586256482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_date": "2015-09-15 16:58",
+    "photo_path": "assets/parks/M360.jpg",
+    "photo_description": "The High Line’s planted elevated walkway above the surrounding streets and buildings.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B223DB",
+    "view_tags": [
+      "Skyline",
+      "River views",
+      "Elevated views"
+    ],
+    "headline": "Look across the East River to Lower Manhattan from the raised, tree-lined promenade above Brooklyn Bridge Park.",
+    "view_description": "Look across the East River to Lower Manhattan from the raised, tree-lined promenade above Brooklyn Bridge Park.",
+    "viewpoint": "The river-facing railing along the promenade",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/brooklyn-heights-promenade",
+    "sources": [
+      {
+        "title": "NYC Planning — Brooklyn Heights view plane",
+        "url": "https://zr.planning.nyc.gov/sites/default/files/article/142/chapters/Chapter%202.pdf",
+        "evidence": "NYC Planning’s protected-view-plane documentation identifies the view from the elevated Brooklyn Heights Promenade toward the East River and Lower Manhattan."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Lower Manhattan Skyline from Brooklyn Heights.jpg",
+    "photo_author": "Kidfly182",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_Skyline_from_Brooklyn_Heights.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lower_Manhattan_Skyline_from_Brooklyn_Heights.jpg/1280px-Lower_Manhattan_Skyline_from_Brooklyn_Heights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_date": "2021-12-03 09:54:49",
+    "photo_path": "assets/parks/B223DB.jpg",
+    "photo_description": "Lower Manhattan across the East River, framed by trees and the Brooklyn Heights Promenade railing.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "M104",
+    "view_tags": [
+      "Skyline",
+      "River views"
+    ],
+    "headline": "Find a broad Manhattan skyline across the water from the island’s southern waterfront paths.",
+    "view_description": "Find a broad Manhattan skyline across the water from the island’s southern waterfront paths.",
+    "viewpoint": "The southern waterfront on the Wards Island side of the park",
+    "visit_note": "",
+    "official_url": "https://randallsisland.org/",
+    "sources": [
+      {
+        "title": "Randall’s Island Park Alliance — Location guide",
+        "url": "https://randallsisland.org/wp-content/uploads/2025/11/Filming-Fact-Sheet-2025-v1.pdf",
+        "evidence": "Randall’s Island Park Alliance describes East River waterfront paths and Manhattan skyline views in its official filming guide."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Midtown Manhattan from Wards Island.jpg",
+    "photo_author": "Fletcher",
+    "photo_license": "CC BY 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_from_Wards_Island.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Midtown_Manhattan_from_Wards_Island.jpg/1280px-Midtown_Manhattan_from_Wards_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_date": "Taken on 29 December 2018, 16:32:13",
+    "photo_path": "assets/parks/M104.jpg",
+    "photo_description": "Manhattan’s skyline beneath evening clouds, viewed from Wards Island.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q104",
+    "view_tags": [
+      "Skyline",
+      "River views",
+      "Bridges"
+    ],
+    "headline": "See the Queensboro Bridge close overhead, with the East River and Manhattan across the water.",
+    "view_description": "See the Queensboro Bridge close overhead, with the East River and Manhattan across the water.",
+    "viewpoint": "The riverside promenade beside the Queensboro Bridge",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/queensbridgepark",
+    "sources": [
+      {
+        "title": "NYC DEP — East River waterfront recreation",
+        "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/nyc-waterways/citywide-east-river-open-water/citywide-ltcp-supplemental-july-2023.pdf#page=136",
+        "evidence": "NYC DEP’s East River waterfront report documents the Queensbridge waterfront promenade, bridge and Manhattan skyline."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Queensboro Bridge at Dusk",
+    "photo_author": "Eden, Janine and Jim",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/10485077@N06/44627601104/",
+    "photo_download_url": "https://live.staticflickr.com/1970/44627601104_3a6fa554ab_b.jpg",
+    "photo_date": "2018-10-13 17:48:53",
+    "photo_path": "assets/parks/Q104.jpg",
+    "photo_description": "The Queensboro Bridge framed by trees and lawn at Queensbridge Park.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "B057",
+    "view_tags": [
+      "Wetland views"
+    ],
+    "headline": "Walk beside salt-marsh grasses and open tidal water for a quieter coastal landscape within Brooklyn.",
+    "view_description": "Walk beside salt-marsh grasses and open tidal water for a quieter coastal landscape within Brooklyn.",
+    "viewpoint": "The Salt Marsh Nature Trail, starting near the Salt Marsh Nature Center",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/marine-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Marine Park",
+        "url": "https://nycgovparks.org/parks/marine-park",
+        "evidence": "NYC Parks describes the Salt Marsh Nature Center and the public nature trail for observing the park’s coastal habitat."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Salt Marsh Nature Center",
+    "photo_author": "Allison Meier",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_source_url": "https://www.flickr.com/photos/7527891@N04/14789134758/",
+    "photo_download_url": "https://live.staticflickr.com/3925/14789134758_e73cef9772_b.jpg",
+    "photo_date": "2014-08-09 15:44:14",
+    "photo_path": "assets/parks/B057.jpg",
+    "photo_description": "Green salt-marsh grasses beside blue water at Marine Park.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "Q048",
+    "view_tags": [
+      "River views"
+    ],
+    "headline": "Follow the park’s riverside promenade for an open East River outlook beside sloping lawns and shade trees.",
+    "view_description": "Follow the park’s riverside promenade for an open East River outlook beside sloping lawns and shade trees.",
+    "viewpoint": "The promenade on the western edge of Rainey Park",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/rainey-park-q048",
+    "sources": [
+      {
+        "title": "NYC Mayor’s Office of Media and Entertainment — Rainey Park",
+        "url": "https://www.nyc.gov/site/mome/industries/location-library.page?id=71",
+        "evidence": "NYC’s official location library describes Rainey Park’s riverside promenade, lawns and mature shade trees."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Rainey Park Queens.jpg",
+    "photo_author": "Ararayl",
+    "photo_license": "CC BY-SA 4.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Rainey_Park_Queens.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rainey_Park_Queens.jpg/1280px-Rainey_Park_Queens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_date": "2025-11-11 15:51:57",
+    "photo_path": "assets/parks/Q048.jpg",
+    "photo_description": "Autumn trees and a curving path in Rainey Park, Queens.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "R059",
+    "view_tags": [
+      "Bay & harbor views",
+      "Elevated views"
+    ],
+    "headline": "Explore a wooded bluff overlooking the Narrows and New York Harbor, with a quieter garden-like setting.",
+    "view_description": "Explore a wooded bluff overlooking the Narrows and New York Harbor, with a quieter garden-like setting.",
+    "viewpoint": "The harbor-facing terrace and bluff",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/von-briesen-park",
+    "sources": [
+      {
+        "title": "NYC Parks — Von Briesen landscape description (1945)",
+        "url": "https://www.nyc.gov/html/records/pdf/govpub/42021945_press_releases.pdf#page=78",
+        "evidence": "A NYC Parks 1945 site description records the high bluff, harbor views and planned terrace overlooking the Narrows. Used as historical landscape evidence, not a current access notice."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Arthur Von Briesen Park (22300958928).jpg",
+    "photo_author": "Mika Stetsovski",
+    "photo_license": "CC BY 2.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by/2.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Von_Briesen_Park_(22300958928).jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Arthur_Von_Briesen_Park_%2822300958928%29.jpg/1280px-Arthur_Von_Briesen_Park_%2822300958928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_date": "2015-10-26 14:49",
+    "photo_path": "assets/parks/R059.jpg",
+    "photo_description": "A bench surrounded by autumn foliage at Arthur Von Briesen Park.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  },
+  {
+    "park_id": "X307",
+    "view_tags": [
+      "Skyline",
+      "River views"
+    ],
+    "headline": "Look across the East River toward nearby islands and the distant Manhattan skyline from this green waterfront park.",
+    "view_description": "Look across the East River toward nearby islands and the distant Manhattan skyline from this green waterfront park.",
+    "viewpoint": "The waterfront paths and picnic area",
+    "visit_note": "",
+    "official_url": "https://nycgovparks.org/parks/barretto-point-park",
+    "sources": [
+      {
+        "title": "NYC DEP — Barretto Point Park expansion",
+        "url": "https://www.nyc.gov/html/dep/html/press_releases/18-090pr.shtml",
+        "evidence": "NYC DEP’s 2018 park-expansion announcement explicitly describes East River and Manhattan skyline views from the grassy picnic area."
+      }
+    ],
+    "checked_on": "2026-12-04",
+    "photo_title": "Barretto Point Park central lawn.jpg",
+    "photo_author": "Peter Greenberg",
+    "photo_license": "CC BY-SA 3.0",
+    "photo_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photo_source_url": "https://commons.wikimedia.org/wiki/File:Barretto_Point_Park_central_lawn.jpg",
+    "photo_download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Barretto_Point_Park_central_lawn.jpg/1280px-Barretto_Point_Park_central_lawn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_date": "12 June 2019 (according to Exif data)",
+    "photo_path": "assets/parks/X307.jpg",
+    "photo_description": "The green central lawn and mature trees at Barretto Point Park.",
+    "visit_note_source": "",
+    "visit_note_checked_on": ""
+  }
+]

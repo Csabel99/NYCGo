@@ -1,0 +1,1064 @@
+{
+  "id": "y6ja-fw4f",
+  "name": "NYC Planimetric Database: Open Space (Parks)",
+  "assetType": "dataset",
+  "attribution": "Office of Technology and Innovation (OTI)",
+  "averageRating": 0,
+  "category": "City Government",
+  "createdAt": 1403037325,
+  "description": "Planimetric base map contains open space features, such as courts, tracks, etc. (including parks).\t\t\t\r\n\r\nPlease see the following link for additional documentation https://github.com/CityOfNewYork/nyc-planimetrics/blob/master/Capture_Rules.md.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 4714,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "indexUpdatedAt": 1536599098,
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 18874576,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1457992629,
+  "publicationGroup": 6259176,
+  "publicationStage": "published",
+  "rowClass": "",
+  "rowsUpdatedAt": 1714063822,
+  "tableId": 8968090,
+  "totalTimesRated": 0,
+  "viewCount": 3138,
+  "viewLastModified": 1765382449,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1714670924,
+      "reviewedAutomatically": false,
+      "state": "approved",
+      "submissionId": 6298191,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1714670184,
+      "targetAudience": "public",
+      "workflowId": 2285,
+      "reviewer": {
+        "id": "d5dp-fses",
+        "displayName": "afinkel"
+      },
+      "submissionDetails": {
+        "permissionType": "read"
+      },
+      "submissionOutcomeApplication": {
+        "endedAt": 1714670925,
+        "failureCount": 0,
+        "startedAt": 1714670924,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "w5bs-b2av",
+        "displayName": "Jordan (Tyler Support)"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 246832136,
+      "name": "the_geom",
+      "dataTypeName": "multipolygon",
+      "description": "Geometry field used for mapping. Geometry Type: Polygon",
+      "fieldName": "the_geom",
+      "position": 1,
+      "renderTypeName": "multipolygon",
+      "tableColumnId": 35010191,
+      "format": {}
+    },
+    {
+      "id": 246832135,
+      "name": "PARK_NAME",
+      "dataTypeName": "text",
+      "description": "Name of park",
+      "fieldName": "park_name",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 35010190,
+      "cachedContents": {
+        "largest": "Zion Triangle",
+        "non_null": "12027",
+        "null": "1178",
+        "top": [
+          {
+            "item": "Greenstreet",
+            "count": "1749"
+          },
+          {
+            "item": "GREENSTREET",
+            "count": "517"
+          },
+          {
+            "item": "Flushing Meadows Corona Park",
+            "count": "387"
+          },
+          {
+            "item": "Marine Park",
+            "count": "114"
+          },
+          {
+            "item": "Broadway Malls",
+            "count": "112"
+          },
+          {
+            "item": "Pelham Bay Park",
+            "count": "108"
+          },
+          {
+            "item": "Belt Parkway/Shore Parkway",
+            "count": "107"
+          },
+          {
+            "item": "Cross Island Parkway",
+            "count": "105"
+          },
+          {
+            "item": "Grand Central Parkway",
+            "count": "90"
+          },
+          {
+            "item": "Ocean Parkway Malls",
+            "count": "82"
+          },
+          {
+            "item": "Van Cortlandt Park",
+            "count": "81"
+          },
+          {
+            "item": "Grand Central Parkway Extension",
+            "count": "74"
+          },
+          {
+            "item": "Forest Park",
+            "count": "71"
+          },
+          {
+            "item": "Hutchinson River Parkway",
+            "count": "71"
+          },
+          {
+            "item": "Park",
+            "count": "70"
+          },
+          {
+            "item": "Riverside Park",
+            "count": "69"
+          },
+          {
+            "item": "Eastern Parkway",
+            "count": "66"
+          },
+          {
+            "item": "Bronx River Parkway",
+            "count": "60"
+          },
+          {
+            "item": "Park Avenue Malls",
+            "count": "57"
+          },
+          {
+            "item": "Central Park",
+            "count": "55"
+          }
+        ],
+        "smallest": "100% Playground",
+        "count": "13205",
+        "cardinality": "2077"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832137,
+      "name": "FEAT_CODE",
+      "dataTypeName": "number",
+      "description": "Feature Code Indicates the type of feature.",
+      "fieldName": "feat_code",
+      "position": 3,
+      "renderTypeName": "number",
+      "tableColumnId": 35010192,
+      "cachedContents": {
+        "largest": "4985",
+        "non_null": "13205",
+        "null": "0",
+        "top": [
+          {
+            "item": "4910",
+            "count": "4626"
+          },
+          {
+            "item": "4980",
+            "count": "4241"
+          },
+          {
+            "item": "4985",
+            "count": "3339"
+          },
+          {
+            "item": "4900",
+            "count": "623"
+          },
+          {
+            "item": "4950",
+            "count": "107"
+          },
+          {
+            "item": "4930",
+            "count": "97"
+          },
+          {
+            "item": "4960",
+            "count": "68"
+          },
+          {
+            "item": "4920",
+            "count": "66"
+          },
+          {
+            "item": "4940",
+            "count": "21"
+          },
+          {
+            "item": "4970",
+            "count": "17"
+          }
+        ],
+        "smallest": "4900",
+        "count": "13205",
+        "cardinality": "10"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832138,
+      "name": "SOURCE_ID",
+      "dataTypeName": "number",
+      "description": "Unique feature Identification Number.",
+      "fieldName": "source_id",
+      "position": 4,
+      "renderTypeName": "number",
+      "tableColumnId": 35010193,
+      "cachedContents": {
+        "largest": "21498500218.0",
+        "non_null": "13205",
+        "null": "0",
+        "top": [
+          {
+            "item": "0.0",
+            "count": "1076"
+          },
+          {
+            "item": "8498000050.0",
+            "count": "6"
+          },
+          {
+            "item": "15498000239.0",
+            "count": "4"
+          },
+          {
+            "item": "14360000751.0",
+            "count": "4"
+          },
+          {
+            "item": "18491000743.0",
+            "count": "4"
+          },
+          {
+            "item": "3498000203.0",
+            "count": "3"
+          },
+          {
+            "item": "6498000217.0",
+            "count": "3"
+          },
+          {
+            "item": "14498000764.0",
+            "count": "3"
+          },
+          {
+            "item": "13491001041.0",
+            "count": "2"
+          },
+          {
+            "item": "17360000062.0",
+            "count": "2"
+          },
+          {
+            "item": "11491000084.0",
+            "count": "2"
+          },
+          {
+            "item": "2498000256.0",
+            "count": "2"
+          },
+          {
+            "item": "9498000826.0",
+            "count": "2"
+          },
+          {
+            "item": "9491000085.0",
+            "count": "2"
+          },
+          {
+            "item": "12498000207.0",
+            "count": "2"
+          },
+          {
+            "item": "1498000134.0",
+            "count": "2"
+          },
+          {
+            "item": "3498500083.0",
+            "count": "2"
+          },
+          {
+            "item": "1498000152.0",
+            "count": "2"
+          },
+          {
+            "item": "17360000074.0",
+            "count": "2"
+          },
+          {
+            "item": "15498000559.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "13205",
+        "cardinality": "12080"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832139,
+      "name": "SUB_CODE",
+      "dataTypeName": "number",
+      "description": "Sub Feature Code (where applicable) indicates a subset of features within a given \u201cFeature_Code\u201d set.",
+      "fieldName": "sub_code",
+      "position": 5,
+      "renderTypeName": "number",
+      "tableColumnId": 35010194,
+      "cachedContents": {
+        "largest": "498500",
+        "non_null": "13205",
+        "null": "0",
+        "top": [
+          {
+            "item": "498000",
+            "count": "4241"
+          },
+          {
+            "item": "498500",
+            "count": "3339"
+          },
+          {
+            "item": "491030",
+            "count": "1887"
+          },
+          {
+            "item": "491010",
+            "count": "1158"
+          },
+          {
+            "item": "491060",
+            "count": "616"
+          },
+          {
+            "item": "490020",
+            "count": "470"
+          },
+          {
+            "item": "491050",
+            "count": "401"
+          },
+          {
+            "item": "491020",
+            "count": "348"
+          },
+          {
+            "item": "491000",
+            "count": "145"
+          },
+          {
+            "item": "495000",
+            "count": "107"
+          },
+          {
+            "item": "493000",
+            "count": "97"
+          },
+          {
+            "item": "490010",
+            "count": "78"
+          },
+          {
+            "item": "490000",
+            "count": "75"
+          },
+          {
+            "item": "496000",
+            "count": "68"
+          },
+          {
+            "item": "492000",
+            "count": "66"
+          },
+          {
+            "item": "491070",
+            "count": "53"
+          },
+          {
+            "item": "494000",
+            "count": "21"
+          },
+          {
+            "item": "491040",
+            "count": "18"
+          },
+          {
+            "item": "497000",
+            "count": "17"
+          }
+        ],
+        "smallest": "490000",
+        "count": "13205",
+        "cardinality": "19"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832140,
+      "name": "LANDUSE",
+      "dataTypeName": "text",
+      "description": "Zone name.",
+      "fieldName": "landuse",
+      "position": 6,
+      "renderTypeName": "text",
+      "tableColumnId": 35010195,
+      "cachedContents": {
+        "largest": "Waterfront Facility",
+        "non_null": "4808",
+        "null": "8397",
+        "top": [
+          {
+            "item": "Parkway",
+            "count": "838"
+          },
+          {
+            "item": "Flagship Park",
+            "count": "557"
+          },
+          {
+            "item": "Jointly Operated Playground",
+            "count": "478"
+          },
+          {
+            "item": "Community Park",
+            "count": "450"
+          },
+          {
+            "item": "Neighborhood Park",
+            "count": "434"
+          },
+          {
+            "item": "Mall",
+            "count": "390"
+          },
+          {
+            "item": "Playground",
+            "count": "339"
+          },
+          {
+            "item": "Garden",
+            "count": "277"
+          },
+          {
+            "item": "Triangle/Plaza",
+            "count": "260"
+          },
+          {
+            "item": "Nature Area",
+            "count": "191"
+          },
+          {
+            "item": "School Yard to Playground",
+            "count": "185"
+          },
+          {
+            "item": "Recreation Field/Courts",
+            "count": "133"
+          },
+          {
+            "item": "Undeveloped",
+            "count": "77"
+          },
+          {
+            "item": "Strip",
+            "count": "37"
+          },
+          {
+            "item": "Buildings/Institutions",
+            "count": "33"
+          },
+          {
+            "item": "Waterfront Facility",
+            "count": "31"
+          },
+          {
+            "item": "Tracking",
+            "count": "27"
+          },
+          {
+            "item": "Retired N/A",
+            "count": "17"
+          },
+          {
+            "item": "Historic House Park",
+            "count": "15"
+          },
+          {
+            "item": "Cemetery",
+            "count": "12"
+          }
+        ],
+        "smallest": "Buildings/Institutions",
+        "count": "13205",
+        "cardinality": "25"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832141,
+      "name": "PARKNUM",
+      "dataTypeName": "text",
+      "description": "Unique park identification number corresponding with PARK_NAME.",
+      "fieldName": "parknum",
+      "position": 7,
+      "renderTypeName": "text",
+      "tableColumnId": 35010196,
+      "cachedContents": {
+        "largest": "XZ99",
+        "non_null": "11948",
+        "null": "1257",
+        "top": [
+          {
+            "item": "Q099",
+            "count": "406"
+          },
+          {
+            "item": "X039",
+            "count": "124"
+          },
+          {
+            "item": "B166",
+            "count": "117"
+          },
+          {
+            "item": "B057",
+            "count": "116"
+          },
+          {
+            "item": "Q135",
+            "count": "109"
+          },
+          {
+            "item": "X092",
+            "count": "91"
+          },
+          {
+            "item": "Q084",
+            "count": "90"
+          },
+          {
+            "item": "Q015",
+            "count": "87"
+          },
+          {
+            "item": "M096",
+            "count": "84"
+          },
+          {
+            "item": "B065",
+            "count": "82"
+          },
+          {
+            "item": "M071",
+            "count": "72"
+          },
+          {
+            "item": "X101",
+            "count": "71"
+          },
+          {
+            "item": "X004",
+            "count": "70"
+          },
+          {
+            "item": "Q084A",
+            "count": "69"
+          },
+          {
+            "item": "B029",
+            "count": "66"
+          },
+          {
+            "item": "M010",
+            "count": "63"
+          },
+          {
+            "item": "X010",
+            "count": "59"
+          },
+          {
+            "item": "Q005",
+            "count": "58"
+          },
+          {
+            "item": "M094",
+            "count": "57"
+          },
+          {
+            "item": "M104",
+            "count": "55"
+          }
+        ],
+        "smallest": "-",
+        "count": "13205",
+        "cardinality": "4069"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832142,
+      "name": "STATUS",
+      "dataTypeName": "text",
+      "description": "Field indicating the feature status as it fits into one of the following categories:    a) Newly collected in 2022 - feature captured for the first time during the 2022 planimetrics update project.    b) Feature has changed in 2022 collection - feature existed previously but has been updated during the 2022 planimetrics update project.    c) No change in 2022 collection - feature is unchanged from the source planimetrics database.",
+      "fieldName": "status",
+      "position": 8,
+      "renderTypeName": "text",
+      "tableColumnId": 35010197,
+      "cachedContents": {
+        "largest": "Updated",
+        "non_null": "13205",
+        "null": "0",
+        "top": [
+          {
+            "item": "Unchanged",
+            "count": "10630"
+          },
+          {
+            "item": "Updated",
+            "count": "1499"
+          },
+          {
+            "item": "New",
+            "count": "1076"
+          }
+        ],
+        "smallest": "New",
+        "count": "13205",
+        "cardinality": "3"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832143,
+      "name": "SYSTEM",
+      "dataTypeName": "text",
+      "description": "Unique ID of the zone.",
+      "fieldName": "system",
+      "position": 9,
+      "renderTypeName": "text",
+      "tableColumnId": 35010198,
+      "cachedContents": {
+        "largest": "XZ99",
+        "non_null": "6741",
+        "null": "6464",
+        "top": [
+          {
+            "item": "M094A-MZ76",
+            "count": "20"
+          },
+          {
+            "item": "M096",
+            "count": "15"
+          },
+          {
+            "item": "0",
+            "count": "13"
+          },
+          {
+            "item": "Q387C-QZ836",
+            "count": "8"
+          },
+          {
+            "item": "R046-ZN01",
+            "count": "8"
+          },
+          {
+            "item": "R046-06",
+            "count": "6"
+          },
+          {
+            "item": "B179",
+            "count": "6"
+          },
+          {
+            "item": "Q005-ZN05",
+            "count": "6"
+          },
+          {
+            "item": "M010-ZN10+11",
+            "count": "5"
+          },
+          {
+            "item": "B057-ZN03",
+            "count": "5"
+          },
+          {
+            "item": "M071-ZN22",
+            "count": "5"
+          },
+          {
+            "item": "NULL",
+            "count": "5"
+          },
+          {
+            "item": "R046-07",
+            "count": "5"
+          },
+          {
+            "item": "B054-ZN01",
+            "count": "5"
+          },
+          {
+            "item": "R106-ZN03",
+            "count": "5"
+          },
+          {
+            "item": "QZ17",
+            "count": "4"
+          },
+          {
+            "item": "Q005-05",
+            "count": "4"
+          },
+          {
+            "item": "B210W-03-TENNIS-259",
+            "count": "4"
+          },
+          {
+            "item": "B103-BSKTBALL-375",
+            "count": "4"
+          },
+          {
+            "item": "M072-ZN29",
+            "count": "4"
+          }
+        ],
+        "smallest": "0",
+        "count": "13205",
+        "cardinality": "6390"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832144,
+      "name": "SHAPE_Leng",
+      "dataTypeName": "number",
+      "description": "The shape length values for polyline feature classes.",
+      "fieldName": "shape_leng",
+      "position": 10,
+      "renderTypeName": "number",
+      "tableColumnId": 35010199,
+      "cachedContents": {
+        "largest": "80097.3235868",
+        "non_null": "13205",
+        "null": "0",
+        "top": [
+          {
+            "item": "108.375863716",
+            "count": "4"
+          },
+          {
+            "item": "528.475561935",
+            "count": "2"
+          },
+          {
+            "item": "110.874224555",
+            "count": "2"
+          },
+          {
+            "item": "329.375688639",
+            "count": "2"
+          },
+          {
+            "item": "428.381003377",
+            "count": "2"
+          },
+          {
+            "item": "697.437257292",
+            "count": "2"
+          },
+          {
+            "item": "475.421754222",
+            "count": "2"
+          },
+          {
+            "item": "442.56439553",
+            "count": "2"
+          },
+          {
+            "item": "454.606751162",
+            "count": "2"
+          },
+          {
+            "item": "477.998268711",
+            "count": "2"
+          },
+          {
+            "item": "479.856071365",
+            "count": "2"
+          },
+          {
+            "item": "830.116883352",
+            "count": "2"
+          },
+          {
+            "item": "407.868086985",
+            "count": "2"
+          },
+          {
+            "item": "498.351862896",
+            "count": "2"
+          },
+          {
+            "item": "391.498708196",
+            "count": "2"
+          },
+          {
+            "item": "415.38888752",
+            "count": "2"
+          },
+          {
+            "item": "649.41566534",
+            "count": "2"
+          },
+          {
+            "item": "462.595429139",
+            "count": "2"
+          },
+          {
+            "item": "399.20146133",
+            "count": "2"
+          },
+          {
+            "item": "173.55227025",
+            "count": "2"
+          }
+        ],
+        "smallest": "27.6362106729",
+        "count": "13205",
+        "cardinality": "13040"
+      },
+      "format": {}
+    },
+    {
+      "id": 246832145,
+      "name": "SHAPE_Area",
+      "dataTypeName": "number",
+      "description": "The shape length and area values for polygon feature classes.",
+      "fieldName": "shape_area",
+      "position": 11,
+      "renderTypeName": "number",
+      "tableColumnId": 35010200,
+      "cachedContents": {
+        "largest": "63148540.7507",
+        "non_null": "13205",
+        "null": "0",
+        "top": [
+          {
+            "item": "653.182563088",
+            "count": "3"
+          },
+          {
+            "item": "1731.61933637",
+            "count": "2"
+          },
+          {
+            "item": "1019.50358512",
+            "count": "2"
+          },
+          {
+            "item": "1625.39927053",
+            "count": "2"
+          },
+          {
+            "item": "1901.75367851",
+            "count": "2"
+          },
+          {
+            "item": "5284.9009247",
+            "count": "2"
+          },
+          {
+            "item": "9200030.06952",
+            "count": "2"
+          },
+          {
+            "item": "9670.57469929",
+            "count": "2"
+          },
+          {
+            "item": "3367.19426984",
+            "count": "2"
+          },
+          {
+            "item": "2004.11325742",
+            "count": "2"
+          },
+          {
+            "item": "2999.54772818",
+            "count": "2"
+          },
+          {
+            "item": "3684.3115988",
+            "count": "2"
+          },
+          {
+            "item": "1120.5819473",
+            "count": "2"
+          },
+          {
+            "item": "1921.45426601",
+            "count": "2"
+          },
+          {
+            "item": "3540.06970047",
+            "count": "2"
+          },
+          {
+            "item": "2271.45616106",
+            "count": "2"
+          },
+          {
+            "item": "3169.21804053",
+            "count": "2"
+          },
+          {
+            "item": "260.228784092",
+            "count": "2"
+          },
+          {
+            "item": "3132.94587174",
+            "count": "2"
+          },
+          {
+            "item": "41051.7767564",
+            "count": "2"
+          }
+        ],
+        "smallest": "22.2992768304",
+        "count": "13205",
+        "cardinality": "13044"
+      },
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "metadata": {
+    "rdfSubject": "0",
+    "rdfClass": "",
+    "attachments": [
+      {
+        "filename": "Open Space (Parks)_Data Dictionary.xlsx",
+        "assetId": "a26b2eeb-0f3b-4e06-acd7-39bea1482b20",
+        "name": "Open Space (Parks)_Data Dictionary.xlsx"
+      },
+      {
+        "filename": "NYC_Planimetrics_2022.gdb.zip",
+        "assetId": "d462f1ed-36f7-4a42-9b4e-1c96c47c0de3",
+        "name": "NYC_Planimetrics_2022.gdb.zip"
+      },
+      {
+        "filename": "NYC_Planimetrics_Historical_Data 2000-2016.zip",
+        "assetId": "22dada8c-fec3-44a2-89d1-cb4aeff48964",
+        "name": "NYC_Planimetrics_Historical_Data 2000-2016.zip"
+      }
+    ],
+    "custom_fields": {
+      "Update": {
+        "Automation": "No",
+        "Date Made Public": "8/4/2014",
+        "Update Frequency": "Historical data"
+      },
+      "Dataset Information": {
+        "Agency": "Office of Technology and Innovation (OTI)"
+      }
+    },
+    "rowLabel": "Location of the open space",
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "open spaces",
+    "parks",
+    "planimetrics"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

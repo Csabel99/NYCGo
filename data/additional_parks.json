@@ -1,0 +1,82 @@
+[
+  {
+    "park_id": "EXT_GANTRY",
+    "park_name": "Gantry Plaza State Park",
+    "borough": "Queens",
+    "location": "4-44 47th Road, Long Island City",
+    "latitude": 40.74545807,
+    "longitude": -73.95868387,
+    "location_source": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+    "location_note": "Official main-entrance coordinates"
+  },
+  {
+    "park_id": "EXT_MARSHA",
+    "park_name": "Marsha P. Johnson State Park",
+    "borough": "Brooklyn",
+    "location": "90 Kent Avenue, Williamsburg",
+    "latitude": 40.72095343,
+    "longitude": -73.96119993,
+    "location_source": "https://parks.ny.gov/visit/state-parks/marsha-p-johnson-state-park-east-river-state-park",
+    "location_note": "Official main-entrance coordinates"
+  },
+  {
+    "park_id": "EXT_FOUR_FREEDOMS",
+    "park_name": "Franklin D. Roosevelt Four Freedoms State Park",
+    "borough": "Manhattan",
+    "location": "Southern tip of Roosevelt Island",
+    "latitude": 40.75268967,
+    "longitude": -73.95753323,
+    "location_source": "https://parks.ny.gov/visit/state-parks/franklin-d-roosevelt-four-freedoms-state-park",
+    "location_note": "Official main-entrance coordinates"
+  },
+  {
+    "park_id": "EXT_LITTLE_ISLAND",
+    "park_name": "Little Island",
+    "borough": "Manhattan",
+    "location": "Pier 55, Hudson River Park, near West 13th Street",
+    "latitude": 40.7411,
+    "longitude": -74.0103,
+    "location_source": "https://littleisland.org/",
+    "location_note": "Approximate locator placed at Pier 55; not an entrance or navigation point"
+  },
+  {
+    "park_id": "EXT_DOMINO",
+    "park_name": "Domino Park",
+    "borough": "Brooklyn",
+    "location": "15 River Street, Williamsburg",
+    "latitude": 40.7149,
+    "longitude": -73.9677,
+    "location_source": "https://www.dominopark.com/plan-your-visit",
+    "location_note": "Approximate park locator using the operator’s location map; not a specific entrance"
+  },
+  {
+    "park_id": "EXT_GOVERNORS",
+    "park_name": "Governors Island — The Hills",
+    "borough": "Manhattan",
+    "location": "The Hills, Governors Island; ferry access from Manhattan or Brooklyn",
+    "latitude": 40.689,
+    "longitude": -74.019,
+    "location_source": "https://www.govisland.com/map",
+    "location_note": "Island map center from the official operator; walk south to the Hills"
+  },
+  {
+    "park_id": "EXT_SHIRLEY",
+    "park_name": "Shirley Chisholm State Park",
+    "borough": "Brooklyn",
+    "location": "1750 Pennsylvania Avenue; also accessible from 950 Fountain Avenue",
+    "latitude": 40.64314,
+    "longitude": -73.875621,
+    "location_source": "https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park",
+    "location_note": "Official Penn Avenue entrance coordinates"
+  },
+  {
+    "park_id": "EXT_WADSWORTH",
+    "park_name": "Fort Wadsworth",
+    "borough": "Staten Island",
+    "location": "Fort Wadsworth, near New York Avenue and Battery Road",
+    "latitude": 40.6065,
+    "longitude": -74.0558,
+    "location_source": "https://www.nps.gov/places/000/fort-wadsworth.htm",
+    "location_note": "Approximate Fort Wadsworth overlook locator; not a surveyed entrance"
+  }
+]

@@ -1,0 +1,345 @@
+{
+  "total_grouped_properties": 1890,
+  "eligible_parks": 1020,
+  "missing_terrain_eligible": 639,
+  "benchmarks": [
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "url": "https://www.timeout.com/newyork/attractions/best-nyc-parks",
+      "listed": 15,
+      "eligible_matches": 12,
+      "model_hits_at_20": 7,
+      "area_baseline_hits_at_20": 4,
+      "random_expected_hits_at_20": 0.24,
+      "model_hits_at_50": 8,
+      "area_baseline_hits_at_50": 6,
+      "random_expected_hits_at_50": 0.59,
+      "model_hits_at_100": 9,
+      "area_baseline_hits_at_100": 7,
+      "random_expected_hits_at_100": 1.18
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "url": "https://www.lonelyplanet.com/articles/best-parks-new-york-city",
+      "listed": 16,
+      "eligible_matches": 13,
+      "model_hits_at_20": 7,
+      "area_baseline_hits_at_20": 5,
+      "random_expected_hits_at_20": 0.25,
+      "model_hits_at_50": 8,
+      "area_baseline_hits_at_50": 7,
+      "random_expected_hits_at_50": 0.64,
+      "model_hits_at_100": 10,
+      "area_baseline_hits_at_100": 7,
+      "random_expected_hits_at_100": 1.27
+    }
+  ],
+  "sensitivity": [
+    {
+      "feature": "vegetation",
+      "multiplier": 0.8,
+      "top20_retained": 20
+    },
+    {
+      "feature": "vegetation",
+      "multiplier": 1.2,
+      "top20_retained": 19
+    },
+    {
+      "feature": "landscape_mix",
+      "multiplier": 0.8,
+      "top20_retained": 19
+    },
+    {
+      "feature": "landscape_mix",
+      "multiplier": 1.2,
+      "top20_retained": 20
+    },
+    {
+      "feature": "terrain",
+      "multiplier": 0.8,
+      "top20_retained": 20
+    },
+    {
+      "feature": "terrain",
+      "multiplier": 1.2,
+      "top20_retained": 19
+    },
+    {
+      "feature": "designed_features",
+      "multiplier": 0.8,
+      "top20_retained": 19
+    },
+    {
+      "feature": "designed_features",
+      "multiplier": 1.2,
+      "top20_retained": 20
+    },
+    {
+      "feature": "nature_trails",
+      "multiplier": 0.8,
+      "top20_retained": 20
+    },
+    {
+      "feature": "nature_trails",
+      "multiplier": 1.2,
+      "top20_retained": 19
+    }
+  ],
+  "park_checks": [
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Prospect Park",
+      "matched_park": "Prospect Park",
+      "rank": 1,
+      "score": 94.79,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Central Park",
+      "matched_park": "Central Park",
+      "rank": 2,
+      "score": 94.06,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Brooklyn Bridge Park",
+      "matched_park": "Brooklyn Bridge Park",
+      "rank": 153,
+      "score": 47.03,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Bryant Park",
+      "matched_park": "Bryant Park",
+      "rank": 278,
+      "score": 42.13,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Flushing Meadows Corona Park",
+      "matched_park": "Flushing Meadows Corona Park",
+      "rank": 23,
+      "score": 73.21,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Little Island",
+      "matched_park": null,
+      "rank": null,
+      "score": null,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Governors Island \u2014 The Hills",
+      "matched_park": null,
+      "rank": null,
+      "score": null,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Washington Square Park",
+      "matched_park": "Washington Square Park",
+      "rank": 55,
+      "score": 60.47,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "The High Line",
+      "matched_park": "The High Line",
+      "rank": 593,
+      "score": 34.65,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Riverside Park",
+      "matched_park": "Riverside Park",
+      "rank": 5,
+      "score": 91.13,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Hudson River Park",
+      "matched_park": null,
+      "rank": null,
+      "score": null,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Fort Greene Park",
+      "matched_park": "Fort Greene Park",
+      "rank": 20,
+      "score": 76.88,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Pelham Bay Park",
+      "matched_park": "Pelham Bay Park",
+      "rank": 7,
+      "score": 87.4,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Inwood Hill Park",
+      "matched_park": "Inwood Hill Park",
+      "rank": 17,
+      "score": 78.79,
+      "note": ""
+    },
+    {
+      "list": "Time Out \u2014 15 best NYC parks",
+      "listed_park": "Snug Harbor",
+      "matched_park": "Snug Harbor Cultural Center",
+      "rank": 15,
+      "score": 79.91,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Central Park",
+      "matched_park": "Central Park",
+      "rank": 2,
+      "score": 94.06,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Brooklyn Bridge Park",
+      "matched_park": "Brooklyn Bridge Park",
+      "rank": 153,
+      "score": 47.03,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Prospect Park",
+      "matched_park": "Prospect Park",
+      "rank": 1,
+      "score": 94.79,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Hudson River Park",
+      "matched_park": null,
+      "rank": null,
+      "score": null,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Flushing Meadows Corona Park",
+      "matched_park": "Flushing Meadows Corona Park",
+      "rank": 23,
+      "score": 73.21,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Staten Island Greenbelt",
+      "matched_park": null,
+      "rank": null,
+      "score": null,
+      "note": "Greenbelt is a park system, not matched to one park boundary"
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Battery Park",
+      "matched_park": "The Battery",
+      "rank": 71,
+      "score": 57.52,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Bryant Park",
+      "matched_park": "Bryant Park",
+      "rank": 278,
+      "score": 42.13,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Washington Square Park",
+      "matched_park": "Washington Square Park",
+      "rank": 55,
+      "score": 60.47,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Van Cortlandt Park",
+      "matched_park": "Van Cortlandt Park",
+      "rank": 4,
+      "score": 91.47,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Fort Greene Park",
+      "matched_park": "Fort Greene Park",
+      "rank": 20,
+      "score": 76.88,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Riverside Park",
+      "matched_park": "Riverside Park",
+      "rank": 5,
+      "score": 91.13,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Inwood Hill Park",
+      "matched_park": "Inwood Hill Park",
+      "rank": 17,
+      "score": 78.79,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Columbus Park",
+      "matched_park": null,
+      "rank": null,
+      "score": null,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "The High Line",
+      "matched_park": "The High Line",
+      "rank": 593,
+      "score": 34.65,
+      "note": ""
+    },
+    {
+      "list": "Lonely Planet \u2014 16 best NYC parks",
+      "listed_park": "Pelham Bay Park",
+      "matched_park": "Pelham Bay Park",
+      "rank": 7,
+      "score": 87.4,
+      "note": ""
+    }
+  ],
+  "limitations": [
+    "Lists are editorial and include recreation/popularity, not just scenery.",
+    "No training or tuning on these lists; this is a diagnostic, not a held-out statistical accuracy estimate.",
+    "Missing city boundaries and parks outside NYC Parks jurisdiction reduce coverage.",
+    "Land cover, terrain and monuments do not establish unobstructed skyline visibility."
+  ]
+}
