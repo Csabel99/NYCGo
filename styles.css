@@ -181,3 +181,23 @@ footer .photo-credit, .background-credit { color: #d9e0d3; font-size: 10px; }
 .st-key-site_nav button[kind="primary"] { opacity: 1; border-bottom: 2px solid #e6ebcc !important; }
 .st-key-site_nav button:hover { opacity: 1; }
 .st-key-site_nav button:focus-visible { outline: 2px solid #e6ebcc !important; }
+
+/* Nearby activities & budget planner cards */
+.activity-row {
+  background: rgba(255, 255, 255, .07);
+  border: 1px solid #ffffff35;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+}
+.activity-row p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #e2e7dd;
+}
+[data-testid="stMetricValue"] {
+  color: var(--paper) !important;
+}
+[data-testid="stMetricLabel"] p {
+  color: #d4dfc9 !important;
+}
