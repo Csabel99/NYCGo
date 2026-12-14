@@ -48,6 +48,27 @@ def photo_credit(park):
             f"<a href='{escape(park['photo_source_url'], quote=True)}' target='_blank' rel='noopener noreferrer'>Original</a>")
 
 
+def activity_card_html(act, index=None):
+    prefix = f"{index}. " if index is not None else ""
+    src_url = act.get('source_url', '')
+    src_title = act.get('source_title', 'Reference')
+    source_link = (
+        f"<div class='photo-credit'>Source: "
+        f"<a href='{escape(src_url, quote=True)}' target='_blank' rel='noopener noreferrer'>"
+        f"{escape(src_title)} ↗</a></div>"
+        if src_url else ""
+    )
+    return (
+        f"<div class='activity-row'>"
+        f"<strong>{prefix}{escape(act['title'])}</strong> "
+        f"<span class='tag'>{escape(act['category'])}</span> "
+        f"<span class='tag'>{escape(act['cost_label'])} · {act['duration_mins']} min + {act['walk_mins']} min walk</span>"
+        f"<p>{escape(act['description'])}</p>"
+        f"{source_link}"
+        f"</div>"
+    )
+
+
 def park_photo(park, detail=False):
     path = park.get('photo_path')
     if not path:
@@ -79,7 +100,7 @@ def show_park(park):
         )
     with b_col2:
         round_trip = st.checkbox(
-            'Include subway ($5.80)', value=True,
+            'Include transit ($5.80)', value=True,
             key='dialog_transit_' + park['park_id'],
         )
 
@@ -87,24 +108,20 @@ def show_park(park):
         activities, park, max_budget=quick_budget, include_subway=round_trip
     )
 
+    if round_trip and not plan['transit_affordable']:
+        st.warning(f"Budget (${quick_budget:.2f}) is below the ${plan['requested_transit']:.2f} round-trip transit fare—showing walk-up options within budget.")
+
     m1, m2, m3 = st.columns(3)
     m1.metric('Estimated Spend', f"${plan['total_cost']:.2f}")
     m2.metric('Remaining', f"${plan['remaining_budget']:.2f}")
-    m3.metric('Est. Time', f"{plan['total_duration_mins']} min")
+    m3.metric('Total Time (incl. walk)', f"{plan['total_duration_mins']} min")
 
     if plan['recommended_plan']:
-        st.caption('Recommended nearby plan within your budget:')
+        st.caption('Recommended combined itinerary within your budget:')
         for act in plan['recommended_plan']:
-            st.html(
-                f"<div class='activity-row'>"
-                f"<strong>{escape(act['title'])}</strong> "
-                f"<span class='tag'>{escape(act['category'])}</span> "
-                f"<span class='tag'>{escape(act['cost_label'])} · {act['walk_mins']} min walk</span>"
-                f"<p>{escape(act['description'])}</p>"
-                f"</div>"
-            )
+            st.html(activity_card_html(act))
     else:
-        st.info('Increase your budget slightly (or uncheck subway fare) to unlock paid activities nearby.')
+        st.info('No activities match this budget. Try increasing your budget.')
 
     query = f"{park['park_name']}, {park['borough']}, New York City"
     map_url = 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': query})
@@ -159,7 +176,7 @@ with st.container(key='site_nav'):
 if page == 'planner':
     st.html("<section class='hero'><h1>Plan your day</h1><p>Set a budget to build a scenic park + neighborhood itinerary.</p></section>")
     with st.container(key='filters'):
-        c1, c2, c3, c4 = st.columns([1.4, 1.2, 1.4, 1])
+        c1, c2, c3, c4 = st.columns([1.2, 1.2, 1.5, 1.1])
         with c1:
             user_budget = st.number_input('Total budget ($)', min_value=0.0, max_value=500.0, value=25.0, step=5.0)
         with c2:
@@ -168,46 +185,51 @@ if page == 'planner':
             act_cats = sorted(activities['category'].unique()) if not activities.empty else []
             chosen_cats = st.multiselect('Activity types', act_cats, placeholder='All activities', key='planner_cats')
         with c4:
-            include_transit = st.checkbox('Subway fare ($5.80)', value=True, key='planner_transit')
+            transit_fare = st.number_input(
+                'Transit fare ($)', min_value=0.0, max_value=50.0, value=5.80, step=2.90,
+                help='Default $5.80 = 2 MTA subway rides. Set to $0.00 if walking or using an unlimited pass.',
+                key='planner_transit_fare',
+            )
 
+    include_transit = transit_fare > 0
     ranked_plans = recommend_parks_for_budget(
-        parks, activities, max_budget=user_budget, borough=plan_borough, include_subway=include_transit
+        parks, activities, max_budget=user_budget, borough=plan_borough,
+        categories=chosen_cats or None, include_subway=include_transit, subway_fare=transit_fare,
     )
-    st.html(f"<div class='results-heading'><h2>{len(ranked_plans)} budget-friendly park plans</h2></div>")
+    matching_parks = ranked_plans[ranked_plans['plan_stops'] > 0]
+    st.html(f"<div class='results-heading'><h2>{len(matching_parks)} matching park plans</h2></div>")
 
-    selected_name = st.selectbox('Choose a park to customize your itinerary', ranked_plans['park_name'].tolist())
+    park_options = matching_parks['park_name'].tolist() if not matching_parks.empty else ranked_plans['park_name'].tolist()
+    selected_name = st.selectbox('Choose a park to customize your itinerary', park_options)
     chosen_park = parks.loc[parks['park_name'] == selected_name].iloc[0].to_dict()
     itinerary = get_park_activities(
         activities, chosen_park, max_budget=user_budget,
-        categories=chosen_cats or None, include_subway=include_transit
+        categories=chosen_cats or None, include_subway=include_transit, subway_fare=transit_fare,
     )
+
+    if include_transit and not itinerary['transit_affordable']:
+        st.warning(f"Your ${user_budget:.2f} budget doesn't cover the ${transit_fare:.2f} transit fare, so transit was excluded.")
 
     col_left, col_right = st.columns([1.3, 1], gap='large')
     with col_left:
         st.subheader(f"Recommended itinerary near {chosen_park['park_name']}")
-        if include_transit:
-            st.write(f"🚇 **Round-trip MTA Subway:** ${itinerary['transit_cost']:.2f}")
+        if itinerary['transit_cost'] > 0:
+            st.write(f"🚇 **Transit allowance:** ${itinerary['transit_cost']:.2f}")
         if itinerary['recommended_plan']:
             for idx, act in enumerate(itinerary['recommended_plan'], start=1):
-                st.html(
-                    f"<div class='activity-row'>"
-                    f"<strong>{idx}. {escape(act['title'])}</strong> "
-                    f"<span class='tag'>{escape(act['cost_label'])}</span> "
-                    f"<span class='tag'>{act['duration_mins']} min · {act['walk_mins']} min walk</span>"
-                    f"<p>{escape(act['description'])}</p>"
-                    f"</div>"
-                )
+                st.html(activity_card_html(act, index=idx))
         else:
-            st.info('No paid activities fit this budget with subway fare included. Try raising your budget or unchecking subway fare.')
+            st.info('No activities match those filters within your budget. Try clearing activity filters or increasing your budget.')
 
     with col_right:
         with st.container(border=True, key='card_budget_summary'):
-            st.subheader('Budget Breakdown')
+            st.subheader('Budget & Time Breakdown')
             st.write(f"**Target Budget:** ${user_budget:.2f}")
             st.write(f"**Transit:** ${itinerary['transit_cost']:.2f}")
             st.write(f"**Activities:** ${max(0.0, itinerary['total_cost'] - itinerary['transit_cost']):.2f}")
             st.write(f"**Total Planned Spend:** ${itinerary['total_cost']:.2f}")
-            st.write(f"**Leftover Buffer:** ${itinerary['remaining_budget']:.2f}")
+            st.write(f"**Remaining Budget:** ${itinerary['remaining_budget']:.2f}")
+            st.write(f"**Total Time:** {itinerary['total_duration_mins']} min ({itinerary['activity_duration_mins']} min activities + {itinerary['walking_duration_mins']} min walking)")
             if st.button('Open park details & photos', key='planner_open_' + chosen_park['park_id'], width='stretch'):
                 st.session_state.active_dialog = ('detail', chosen_park['park_id'])
             if st.button('Scenic walking routes', key='planner_route_' + chosen_park['park_id'], width='stretch'):

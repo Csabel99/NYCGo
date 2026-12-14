@@ -8,7 +8,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk the 69th Street Pier overlooking New York Harbor and the Verrazzano-Narrows Bridge."
+    "description": "Walk the 69th Street Pier overlooking New York Harbor and the Verrazzano-Narrows Bridge.",
+    "source_title": "NYC Ferry — South Brooklyn Landing",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/south-brooklyn/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B432_2",
@@ -19,7 +22,10 @@
     "cost_label": "$5.00",
     "duration_mins": 40,
     "walk_mins": 1,
-    "description": "Board right at the Bay Ridge ferry landing for scenic harbor views up to DUMBO and Wall St."
+    "description": "Board right at the Bay Ridge ferry landing for scenic harbor views up to DUMBO and Wall St.",
+    "source_title": "NYC Ferry — Ticketing & Fares",
+    "source_url": "https://www.ferry.nyc/ticketing-info/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B432_3",
@@ -27,10 +33,13 @@
     "title": "3rd Avenue Middle Eastern Bakery & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Pick up fresh baklava, manousheh, or spiced coffee along Bay Ridge's 3rd Avenue."
+    "description": "Pick up fresh baklava, manousheh, or spiced coffee along Bay Ridge's 3rd Avenue corridor.",
+    "source_title": "NYC DOT — Bay Ridge 3rd Ave Open Streets",
+    "source_url": "https://www.nyc.gov/html/dot/html/pedestrians/openstreets.shtml",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B010_1",
@@ -38,10 +47,13 @@
     "title": "Japanese Hill-and-Pond Garden & Cherry Esplanade",
     "category": "Gardens & Outdoors",
     "estimated_cost": 22,
-    "cost_label": "$22 (Free winter weekdays)",
+    "cost_label": "$22 (Pay-what-you-wish winter weekdays)",
     "duration_mins": 90,
     "walk_mins": 0,
-    "description": "Stroll around the pond, wooden bridges, and seasonal collections; pay-what-you-wish Tue–Fri in winter."
+    "description": "Stroll around the pond, wooden bridges, and seasonal collections.",
+    "source_title": "Brooklyn Botanic Garden — Visit & Admission",
+    "source_url": "https://www.bbg.org/visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B010_2",
@@ -52,7 +64,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 6,
-    "description": "See the Soldiers' and Sailors' Arch and historic Brooklyn Public Library Central Branch exterior."
+    "description": "See the Soldiers' and Sailors' Arch and historic Brooklyn Public Library Central Branch exterior.",
+    "source_title": "NYC Parks — Grand Army Plaza",
+    "source_url": "https://www.nycgovparks.org/parks/grand-army-plaza-b043",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B010_3",
@@ -60,10 +75,13 @@
     "title": "Washington Avenue Cafe & Pastry Stop",
     "category": "Food & Coffee",
     "estimated_cost": 15,
-    "cost_label": "$12–$18",
+    "cost_label": "Estimated ~$12–$18",
     "duration_mins": 40,
     "walk_mins": 4,
-    "description": "Grab coffee and a snack along Washington Avenue in Prospect Heights."
+    "description": "Grab coffee and a snack along Washington Avenue in Prospect Heights.",
+    "source_title": "NYC DOT — Open Streets Corridor Info",
+    "source_url": "https://www.nyc.gov/html/dot/html/pedestrians/openstreets.shtml",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B431_1",
@@ -74,7 +92,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Take in Lower Manhattan, the Brooklyn Bridge, and Statue of Liberty views across the East River."
+    "description": "Take in Lower Manhattan, the Brooklyn Bridge, and Statue of Liberty views across the East River.",
+    "source_title": "Brooklyn Bridge Park — Pier 1",
+    "source_url": "https://brooklynbridgepark.org/places-to-see/pier-1/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B431_2",
@@ -85,18 +106,24 @@
     "cost_label": "$2.00",
     "duration_mins": 30,
     "walk_mins": 5,
-    "description": "Ride the historic 1922 pavilion carousel between the Brooklyn and Manhattan bridges."
+    "description": "Ride the historic 1922 pavilion carousel between the Brooklyn and Manhattan bridges.",
+    "source_title": "Brooklyn Bridge Park — Jane's Carousel",
+    "source_url": "https://brooklynbridgepark.org/places-to-see/janes-carousel/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B431_3",
     "park_id": "B431",
-    "title": "Time Out Market or DUMBO Pizza Slice",
+    "title": "DUMBO Food Hall or Pizzeria Lunch",
     "category": "Dining",
     "estimated_cost": 22,
-    "cost_label": "$15–$28",
+    "cost_label": "Estimated ~$15–$28",
     "duration_mins": 50,
     "walk_mins": 6,
-    "description": "Grab coal-oven pizza or local food hall favorites near Old Fulton and Water Streets."
+    "description": "Grab pizza or local food hall favorites near Old Fulton and Water Streets.",
+    "source_title": "DUMBO Improvement District — Neighborhood Guide",
+    "source_url": "https://dumbo.nyc/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B223DB_1",
@@ -107,7 +134,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Walk the tree-lined esplanade above the East River for protected Lower Manhattan views."
+    "description": "Walk the tree-lined esplanade above the East River for protected Lower Manhattan views.",
+    "source_title": "NYC Parks — Brooklyn Heights Promenade",
+    "source_url": "https://nycgovparks.org/parks/brooklyn-heights-promenade",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B223DB_2",
@@ -115,10 +145,13 @@
     "title": "Montague Street Bakery & Espresso",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 4,
-    "description": "Pick up coffee and pastries two blocks east on tree-lined Montague Street."
+    "description": "Pick up coffee and pastries two blocks east on tree-lined Montague Street.",
+    "source_title": "Montague Street BID — District Info",
+    "source_url": "https://montaguebid.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B223DB_3",
@@ -129,7 +162,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 5,
-    "description": "Explore 19th-century rowhouses along Willow, Hicks, and Pierrepont Streets."
+    "description": "Explore 19th-century rowhouses along Willow, Hicks, and Pierrepont Streets.",
+    "source_title": "NYC Landmarks Preservation Commission — Brooklyn Heights",
+    "source_url": "https://www.nyc.gov/site/lpc/designations/historic-districts.page",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B529_1",
@@ -140,7 +176,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Walk the shoreline platform looking across the East River toward Midtown Manhattan."
+    "description": "Walk the shoreline platform looking across the East River toward Midtown Manhattan.",
+    "source_title": "NYC Parks — Bushwick Inlet Park",
+    "source_url": "https://nycgovparks.org/parks/bushwick-inlet-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B529_2",
@@ -148,10 +187,13 @@
     "title": "Bedford Avenue Coffee & Matcha",
     "category": "Food & Coffee",
     "estimated_cost": 11,
-    "cost_label": "$8–$14",
+    "cost_label": "Estimated ~$8–$14",
     "duration_mins": 30,
     "walk_mins": 6,
-    "description": "Stop at an independent Williamsburg cafe along Bedford Avenue or North 7th Street."
+    "description": "Stop at an independent Williamsburg cafe along Bedford Avenue or North 7th Street.",
+    "source_title": "NYC DOT — Open Streets Corridor Info",
+    "source_url": "https://www.nyc.gov/html/dot/html/pedestrians/openstreets.shtml",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B529_3",
@@ -159,10 +201,13 @@
     "title": "Williamsburg Vintage & Record Shop Browse",
     "category": "Shopping & Strolls",
     "estimated_cost": 20,
-    "cost_label": "$0–$25",
+    "cost_label": "Estimated ~$0–$25",
     "duration_mins": 45,
     "walk_mins": 7,
-    "description": "Browse vinyl records, books, and vintage boutiques between Kent and Wythe Avenues."
+    "description": "Browse vinyl records, books, and vintage boutiques between Kent and Wythe Avenues.",
+    "source_title": "NYC Tourism — Williamsburg Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/williamsburg/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B169_1",
@@ -173,7 +218,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Walk the historic wooden boardwalk beside the Atlantic Ocean past the Parachute Jump."
+    "description": "Walk the historic wooden boardwalk beside the Atlantic Ocean past the Parachute Jump.",
+    "source_title": "NYC Parks — Coney Island Beach & Boardwalk",
+    "source_url": "https://nycgovparks.org/parks/coney-island-beach-and-boardwalk",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B169_2",
@@ -181,10 +229,13 @@
     "title": "Classic Coney Island Hot Dog & Crinkle Fries",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$16",
+    "cost_label": "Estimated ~$10–$16",
     "duration_mins": 30,
     "walk_mins": 2,
-    "description": "Grab a classic Surf Avenue snack right off the boardwalk."
+    "description": "Grab a classic Surf Avenue snack right off the boardwalk.",
+    "source_title": "Alliance for Coney Island — Visitor Guide",
+    "source_url": "https://www.coneyislandfunguide.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B169_3",
@@ -192,10 +243,13 @@
     "title": "Deno's Wonder Wheel or Cyclone Ride",
     "category": "Attractions",
     "estimated_cost": 12,
-    "cost_label": "$10–$15",
+    "cost_label": "Estimated ~$10–$15",
     "duration_mins": 30,
     "walk_mins": 3,
-    "description": "Take a seasonal ride above the beach and amusement district."
+    "description": "Take a seasonal ride above the beach and amusement district.",
+    "source_title": "Alliance for Coney Island — Rides & Attractions",
+    "source_url": "https://www.coneyislandfunguide.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B029_1",
@@ -206,7 +260,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk the historic shaded pedestrian malls linking Grand Army Plaza toward Crown Heights."
+    "description": "Walk the historic shaded pedestrian malls linking Grand Army Plaza toward Crown Heights.",
+    "source_title": "NYC Parks — Eastern Parkway",
+    "source_url": "https://www.nycgovparks.org/parks/eastern-parkway",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B029_2",
@@ -217,7 +274,10 @@
     "cost_label": "$20 suggested",
     "duration_mins": 90,
     "walk_mins": 4,
-    "description": "Explore world art collections right off Eastern Parkway at Washington Avenue."
+    "description": "Explore world art collections right off Eastern Parkway at Washington Avenue.",
+    "source_title": "Brooklyn Museum — Visit & Tickets",
+    "source_url": "https://www.brooklynmuseum.org/visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B029_3",
@@ -225,10 +285,13 @@
     "title": "Franklin Avenue Caribbean Patty & Juice",
     "category": "Food & Coffee",
     "estimated_cost": 10,
-    "cost_label": "$7–$13",
+    "cost_label": "Estimated ~$7–$13",
     "duration_mins": 25,
     "walk_mins": 5,
-    "description": "Pick up baked patties, coco bread, or fresh juice on nearby Franklin Avenue."
+    "description": "Pick up baked patties, coco bread, or fresh juice on nearby Franklin Avenue.",
+    "source_title": "NYC Tourism — Crown Heights Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/crown-heights/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B032_1",
@@ -239,7 +302,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Climb the central plaza steps and walk the rolling wooded paths designed by Olmsted and Vaux."
+    "description": "Climb the central plaza steps and walk the rolling wooded paths designed by Olmsted and Vaux.",
+    "source_title": "Fort Greene Park Conservancy — Park Map",
+    "source_url": "https://www.fortgreenepark.org/park-map",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B032_2",
@@ -247,10 +313,13 @@
     "title": "DeKalb Avenue Coffee & Croissant",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$9–$15",
+    "cost_label": "Estimated ~$9–$15",
     "duration_mins": 30,
     "walk_mins": 3,
-    "description": "Relax at a neighborhood cafe along DeKalb Avenue or Lafayette Avenue."
+    "description": "Relax at a neighborhood cafe along DeKalb Avenue or Lafayette Avenue.",
+    "source_title": "NYC Tourism — Fort Greene Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/fort-greene/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B032_3",
@@ -258,10 +327,13 @@
     "title": "Fort Greene Park Saturday Greenmarket Browse",
     "category": "Shopping & Strolls",
     "estimated_cost": 15,
-    "cost_label": "$0–$20",
+    "cost_label": "Estimated ~$0–$20",
     "duration_mins": 35,
     "walk_mins": 1,
-    "description": "Browse local orchard fruit, cider, and baked goods along Washington Park."
+    "description": "Browse local orchard fruit, cider, and baked goods along Washington Park.",
+    "source_title": "GrowNYC — Fort Greene Park Greenmarket",
+    "source_url": "https://www.grownyc.org/greenmarket/brooklyn/fort-greene",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B057_1",
@@ -272,7 +344,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Follow the coastal trail past tidal marshes and shorebird habitats near Avenue U."
+    "description": "Follow the coastal trail past tidal marshes and shorebird habitats near Avenue U.",
+    "source_title": "NYC Parks — Marine Park",
+    "source_url": "https://nycgovparks.org/parks/marine-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B057_2",
@@ -283,7 +358,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 1,
-    "description": "Check out local Jamaica Bay ecology displays inside the park's nature center."
+    "description": "Check out local Jamaica Bay ecology displays inside the park's nature center.",
+    "source_title": "NYC Parks — Salt Marsh Nature Center",
+    "source_url": "https://www.nycgovparks.org/parks/marine-park/facilities/naturecenters",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B057_3",
@@ -291,10 +369,13 @@
     "title": "Avenue U Classic Italian Ice & Pizzeria",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$8–$16",
+    "cost_label": "Estimated ~$8–$16",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Grab a slice and lemon ice along Avenue U after walking the marsh trails."
+    "description": "Grab a slice and lemon ice along Avenue U after walking the marsh trails.",
+    "source_title": "NYC SBS — Neighborhood Commercial Corridors",
+    "source_url": "https://www.nyc.gov/site/sbs/neighborhoods/neighborhoods.page",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B065_1",
@@ -305,7 +386,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Stroll the shaded greenway malls along America's first designated parkway."
+    "description": "Stroll the shaded greenway malls along America's first designated parkway.",
+    "source_title": "NYC Parks — Ocean Parkway Malls",
+    "source_url": "https://nycgovparks.org/parks/ocean-parkway-malls/history",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B065_2",
@@ -313,10 +397,13 @@
     "title": "Cortelyou Road Coffee & Bakery Stop",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 35,
     "walk_mins": 7,
-    "description": "Walk east to Kensington/Ditmas Park's Cortelyou Road for coffee and pastries."
+    "description": "Walk east to Kensington/Ditmas Park's Cortelyou Road for coffee and pastries.",
+    "source_title": "Flatbush Development Corp — Cortelyou Road",
+    "source_url": "https://www.fdconline.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B065_3",
@@ -327,7 +414,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 8,
-    "description": "Admire historic wraparound-porch Victorian homes just east of Ocean Parkway."
+    "description": "Admire historic wraparound-porch Victorian homes just east of Ocean Parkway.",
+    "source_title": "NYC Landmarks Preservation Commission — Ditmas Park",
+    "source_url": "https://www.nyc.gov/site/lpc/designations/historic-districts.page",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B066_1",
@@ -338,7 +428,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Climb the sloping lawns for sweeping views of New York Harbor and the Narrows."
+    "description": "Climb the sloping lawns for sweeping views of New York Harbor and the Narrows.",
+    "source_title": "NYC Parks — Owl's Head Park",
+    "source_url": "https://nycgovparks.org/parks/owls-head-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B066_2",
@@ -349,7 +442,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 3,
-    "description": "Cross the footbridge to the waterfront bike and pedestrian path along the Narrows."
+    "description": "Cross the footbridge to the waterfront bike and pedestrian path along the Narrows.",
+    "source_title": "NYC Parks — Shore Park and Parkway",
+    "source_url": "https://nycgovparks.org/parks/shore-park-and-parkway",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B066_3",
@@ -357,10 +453,13 @@
     "title": "Bay Ridge Avenue Cafe & Dessert",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 7,
-    "description": "Stop at a neighborhood pastry shop or cafe on Bay Ridge Avenue."
+    "description": "Stop at a neighborhood pastry shop or cafe on Bay Ridge Avenue.",
+    "source_title": "NYC Tourism — Bay Ridge Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/bay-ridge/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B073_1",
@@ -371,7 +470,10 @@
     "cost_label": "Free",
     "duration_mins": 75,
     "walk_mins": 0,
-    "description": "Follow wooded ravine trails past waterfalls and around Prospect Lake."
+    "description": "Follow wooded ravine trails past waterfalls and around Prospect Lake.",
+    "source_title": "Prospect Park Alliance — Places to Go",
+    "source_url": "https://www.prospectpark.org/visit-the-park/places-to-go/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B073_2",
@@ -382,7 +484,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 2,
-    "description": "Visit the Beaux-Arts Boathouse along the Lullwater for birdwatching exhibits."
+    "description": "Visit the Beaux-Arts Boathouse along the Lullwater for birdwatching exhibits.",
+    "source_title": "Prospect Park Alliance — Audubon Center",
+    "source_url": "https://www.prospectpark.org/visit-the-park/places-to-go/audubon-center/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B073_3",
@@ -390,10 +495,13 @@
     "title": "Park Slope 7th Avenue Bagel & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 35,
     "walk_mins": 6,
-    "description": "Pick up NYC bagels and coffee two blocks west of Prospect Park West."
+    "description": "Pick up NYC bagels and coffee two blocks west of Prospect Park West.",
+    "source_title": "Park Slope Fifth Avenue BID — Neighborhood Info",
+    "source_url": "https://parkslopefifthavenuebid.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B082_1",
@@ -404,7 +512,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Walk the Shore Road waterfront path right beneath the Verrazzano-Narrows Bridge."
+    "description": "Walk the Shore Road waterfront path right beneath the Verrazzano-Narrows Bridge.",
+    "source_title": "NYC Parks — Shore Park and Parkway",
+    "source_url": "https://nycgovparks.org/parks/shore-park-and-parkway",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B082_2",
@@ -415,7 +526,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 2,
-    "description": "Explore volunteer-tended native plant and rose gardens along Shore Road."
+    "description": "Explore volunteer-tended native plant and rose gardens along Shore Road.",
+    "source_title": "Narrows Botanical Gardens — Visit",
+    "source_url": "https://www.narrowsbg.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B082_3",
@@ -423,10 +537,13 @@
     "title": "4th Avenue Diner or Pizzeria Meal",
     "category": "Dining",
     "estimated_cost": 20,
-    "cost_label": "$15–$25",
+    "cost_label": "Estimated ~$15–$25",
     "duration_mins": 45,
     "walk_mins": 8,
-    "description": "Grab a casual meal along 4th Avenue near 86th or 95th Street."
+    "description": "Grab a casual meal along 4th Avenue near 86th or 95th Street.",
+    "source_title": "NYC Tourism — Bay Ridge Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/bay-ridge/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B087_1",
@@ -437,7 +554,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Watch sunset behind Lower Manhattan and the Statue of Liberty from the 164-foot crest."
+    "description": "Watch sunset behind Lower Manhattan and the Statue of Liberty from the hilltop crest.",
+    "source_title": "NYC Parks — Sunset Park",
+    "source_url": "https://nycgovparks.org/parks/sunset-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B087_2",
@@ -445,10 +565,13 @@
     "title": "5th Avenue Tacos & Panaderia Pastries",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 35,
     "walk_mins": 3,
-    "description": "Sample authentic street tacos and sweet conchas along 5th Avenue right beside the park."
+    "description": "Sample street tacos and sweet conchas along 5th Avenue right beside the park.",
+    "source_title": "Sunset Park BID — 5th Avenue Corridor",
+    "source_url": "https://sunsetparkbid.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B087_3",
@@ -456,10 +579,13 @@
     "title": "Industry City Courtyards & Food Hall",
     "category": "Dining",
     "estimated_cost": 24,
-    "cost_label": "$16–$30",
+    "cost_label": "Estimated ~$16–$30",
     "duration_mins": 60,
     "walk_mins": 12,
-    "description": "Explore open-air industrial courtyards, Japanese market stalls, and cafes on 2nd Avenue."
+    "description": "Explore open-air industrial courtyards, Japanese market stalls, and cafes on 2nd Avenue.",
+    "source_title": "Industry City — Visit & Food Hall",
+    "source_url": "https://industrycity.com/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B418_1",
@@ -470,7 +596,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Look straight across Upper New York Bay at the Statue of Liberty from Red Hook's pier."
+    "description": "Look straight across Upper New York Bay at the Statue of Liberty from Red Hook's pier.",
+    "source_title": "NYC Parks — Louis Valentino, Jr. Park and Pier",
+    "source_url": "https://nycgovparks.org/parks/valentino-pier",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B418_2",
@@ -478,10 +607,13 @@
     "title": "Red Hook Key Lime Pie & Espresso",
     "category": "Food & Coffee",
     "estimated_cost": 11,
-    "cost_label": "$8–$14",
+    "cost_label": "Estimated ~$8–$14",
     "duration_mins": 25,
     "walk_mins": 2,
-    "description": "Pick up a famous chocolate-dipped key lime pie on a stick right on Dikeman/Ferris Street."
+    "description": "Pick up a key lime pie treat or espresso right on Dikeman/Ferris Street.",
+    "source_title": "NYC Tourism — Red Hook Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/red-hook/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B418_3",
@@ -489,10 +621,13 @@
     "title": "Van Brunt Street Galleries & Waterfront Lunch",
     "category": "Dining",
     "estimated_cost": 28,
-    "cost_label": "$20–$35",
+    "cost_label": "Estimated ~$20–$35",
     "duration_mins": 60,
     "walk_mins": 6,
-    "description": "Walk cobblestone Van Brunt Street for local art spaces and seafood or barbecue."
+    "description": "Walk cobblestone Van Brunt Street for local art spaces and seafood or barbecue.",
+    "source_title": "NYC Tourism — Red Hook Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/red-hook/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M008_1",
@@ -503,7 +638,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Explore the Reading Room, gravel allee, and Stephen A. Schwarzman Building facade."
+    "description": "Explore the Reading Room, gravel allee, and Stephen A. Schwarzman Building facade.",
+    "source_title": "Bryant Park Corporation — The Grounds",
+    "source_url": "https://bryantpark.org/the-park/the-grounds",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M008_2",
@@ -511,10 +649,13 @@
     "title": "Park Kiosk Coffee & Belgian Waffles",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 30,
     "walk_mins": 1,
-    "description": "Enjoy espresso and fresh waffles at the park kiosks overlooking the central lawn."
+    "description": "Enjoy espresso and fresh waffles at the park kiosks overlooking the central lawn.",
+    "source_title": "Bryant Park Corporation — Food & Drink",
+    "source_url": "https://bryantpark.org/amenities/food-and-drink",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M008_3",
@@ -525,7 +666,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 5,
-    "description": "Walk two blocks east to see the Main Concourse ceiling and Whispering Gallery."
+    "description": "Walk two blocks east to see the Main Concourse ceiling and Whispering Gallery.",
+    "source_title": "Grand Central Terminal — Visitor Info",
+    "source_url": "https://grandcentralterminal.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M081_1",
@@ -536,7 +680,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk the East River esplanade overlooking Hell Gate, Roosevelt Island, and the RFK Bridge."
+    "description": "Walk the East River esplanade overlooking Hell Gate, Roosevelt Island, and the RFK Bridge.",
+    "source_title": "NYC Parks — Carl Schurz Park",
+    "source_url": "https://nycgovparks.org/parks/carl-schurz-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M081_2",
@@ -544,10 +691,13 @@
     "title": "Yorkville Bakery & Coffee on East End Ave",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 30,
     "walk_mins": 4,
-    "description": "Pick up European-style pastries and coffee along East End or York Avenue."
+    "description": "Pick up European-style pastries and coffee along East End or York Avenue.",
+    "source_title": "NYC Tourism — Upper East Side Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/upper-east-side/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M081_3",
@@ -558,7 +708,10 @@
     "cost_label": "$5.00",
     "duration_mins": 30,
     "walk_mins": 5,
-    "description": "Catch the ferry at East 90th Street for scenic river views down to Midtown."
+    "description": "Catch the ferry at East 90th Street for scenic river views down to Midtown.",
+    "source_title": "NYC Ferry — East 90th St Landing",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/astoria/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M010_1",
@@ -569,7 +722,10 @@
     "cost_label": "Free",
     "duration_mins": 75,
     "walk_mins": 0,
-    "description": "Cross cast-iron Bow Bridge, explore woodland trails in The Ramble, and see Bethesda Fountain."
+    "description": "Cross cast-iron Bow Bridge, explore woodland trails in The Ramble, and see Bethesda Fountain.",
+    "source_title": "Central Park Conservancy — Bow Bridge",
+    "source_url": "https://www.centralparknyc.org/locations/bow-bridge",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M010_2",
@@ -580,7 +736,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 6,
-    "description": "Climb Vista Rock to Belvedere Castle for panoramic views over the Great Lawn."
+    "description": "Climb Vista Rock to Belvedere Castle for panoramic views over the Great Lawn.",
+    "source_title": "Central Park Conservancy — Belvedere Castle",
+    "source_url": "https://www.centralparknyc.org/locations/belvedere-castle",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M010_3",
@@ -588,10 +747,13 @@
     "title": "Upper West Side Bagel & Coffee Picnic",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Grab classic New York bagels near West 72nd Street to eat by The Lake."
+    "description": "Grab classic New York bagels near West 72nd Street to eat by The Lake.",
+    "source_title": "Columbus Avenue BID — Upper West Side Guide",
+    "source_url": "https://columbusavenuebid.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M029_1",
@@ -602,7 +764,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Walk through blooming perennial beds to high stone terraces overlooking the Hudson River."
+    "description": "Walk through blooming perennial beds to high stone terraces overlooking the Hudson River.",
+    "source_title": "Fort Tryon Park Trust — Heather Garden",
+    "source_url": "https://forttryonpark.org/sites/heather-garden/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M029_2",
@@ -613,7 +778,10 @@
     "cost_label": "$30 (Pay-what-you-wish NY residents)",
     "duration_mins": 90,
     "walk_mins": 6,
-    "description": "Explore medieval cloisters and herb gardens at the north end of Fort Tryon Park."
+    "description": "Explore medieval cloisters and herb gardens at the north end of Fort Tryon Park.",
+    "source_title": "The Met Cloisters — Plan Your Visit",
+    "source_url": "https://www.metmuseum.org/visit/plan-your-visit/met-cloisters",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M029_3",
@@ -621,10 +789,13 @@
     "title": "West 187th Street Cafe & Pastry Stop",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 30,
     "walk_mins": 7,
-    "description": "Stop at a cozy Hudson Heights cafe along West 187th Street."
+    "description": "Stop at a cozy Hudson Heights cafe along West 187th Street.",
+    "source_title": "NYC Tourism — Washington Heights & Inwood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/washington-heights-inwood/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M028_1",
@@ -635,7 +806,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Walk down to Jeffrey's Hook right beneath the towers of the George Washington Bridge."
+    "description": "Walk down to Jeffrey's Hook right beneath the towers of the George Washington Bridge.",
+    "source_title": "NYC Parks — Fort Washington Park",
+    "source_url": "https://nycgovparks.org/parks/fort-washington-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M028_2",
@@ -646,7 +820,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 4,
-    "description": "Follow the paved riverfront path lined with spring-blooming trees and Palisades views."
+    "description": "Follow the paved riverfront path lined with spring-blooming trees and Palisades views.",
+    "source_title": "NYC Parks — Manhattan Waterfront Greenway",
+    "source_url": "https://www.nycgovparks.org/sub_things_to_do/facilities/images/manhattan-waterfront-greenway.pdf",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M028_3",
@@ -654,10 +831,13 @@
     "title": "Washington Heights Dominican Lunch & Batido",
     "category": "Food & Coffee",
     "estimated_cost": 15,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 40,
     "walk_mins": 10,
-    "description": "Enjoy a fresh fruit batido and traditional lunch near Broadway and West 181st Street."
+    "description": "Enjoy a fresh fruit batido and traditional lunch near Broadway and West 181st Street.",
+    "source_title": "NYC Tourism — Washington Heights & Inwood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/washington-heights-inwood/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M062_1",
@@ -668,7 +848,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 0,
-    "description": "Admire the Beaux-Arts fountain, gilded statue, and gateway to Central Park."
+    "description": "Admire the Beaux-Arts fountain, gilded statue, and gateway to Central Park.",
+    "source_title": "Central Park Conservancy — Grand Army Plaza",
+    "source_url": "https://www.centralparknyc.org/locations/grand-army-plaza",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M062_2",
@@ -679,7 +862,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 2,
-    "description": "Step into Central Park's southeast corner for classic stone bridge and skyline reflections."
+    "description": "Step into Central Park's southeast corner for classic stone bridge and skyline reflections.",
+    "source_title": "Central Park Conservancy — Gapstow Bridge",
+    "source_url": "https://www.centralparknyc.org/locations/gapstow-bridge",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M062_3",
@@ -687,10 +873,13 @@
     "title": "59th Street Food Hall or Espresso Bar",
     "category": "Food & Coffee",
     "estimated_cost": 18,
-    "cost_label": "$12–$24",
+    "cost_label": "Estimated ~$12–$24",
     "duration_mins": 40,
     "walk_mins": 2,
-    "description": "Grab artisan coffee, pastries, or lunch near Fifth Avenue and 59th Street."
+    "description": "Grab artisan coffee, pastries, or lunch near Fifth Avenue and 59th Street.",
+    "source_title": "Fifth Avenue Association — District Guide",
+    "source_url": "https://www.fifthavenue.nyc/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M037_1",
@@ -701,7 +890,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk across NYC's oldest standing bridge high above the Harlem River."
+    "description": "Walk across NYC's oldest standing bridge high above the Harlem River.",
+    "source_title": "NYC Parks — The High Bridge",
+    "source_url": "https://www.nycgovparks.org/park-features/highbridge-park/the-high-bridge",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M037_2",
@@ -712,7 +904,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 3,
-    "description": "Explore the 1872 stone water tower grounds and shaded Manhattan schist trails."
+    "description": "Explore the 1872 stone water tower grounds and shaded Manhattan schist trails.",
+    "source_title": "New York Restoration Project — Highbridge Park",
+    "source_url": "https://www.nyrp.org/en/gardens-and-parks/highbridge-park/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M037_3",
@@ -720,10 +915,13 @@
     "title": "Amsterdam Avenue Empanadas & Cafe",
     "category": "Food & Coffee",
     "estimated_cost": 11,
-    "cost_label": "$8–$14",
+    "cost_label": "Estimated ~$8–$14",
     "duration_mins": 30,
     "walk_mins": 6,
-    "description": "Pick up warm empanadas and coffee along Amsterdam Avenue."
+    "description": "Pick up warm empanadas and coffee along Amsterdam Avenue.",
+    "source_title": "NYC Tourism — Washington Heights & Inwood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/washington-heights-inwood/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M042_1",
@@ -734,7 +932,10 @@
     "cost_label": "Free",
     "duration_mins": 75,
     "walk_mins": 0,
-    "description": "Hike Manhattan's last natural salt marsh and old-growth forest up to Hudson River overlooks."
+    "description": "Hike Manhattan's last natural salt marsh and old-growth forest up to Hudson River overlooks.",
+    "source_title": "NYC Parks — Inwood Hill Park",
+    "source_url": "https://nycgovparks.org/parks/inwood-hill-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M042_2",
@@ -745,7 +946,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 4,
-    "description": "Spot herons and egrets along the restored Spuyten Duyvil creek boardwalk."
+    "description": "Spot herons and egrets along the restored Spuyten Duyvil creek boardwalk.",
+    "source_title": "NYC Parks — Muscota Marsh",
+    "source_url": "https://www.nycgovparks.org/parks/muscota-marsh",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M042_3",
@@ -753,10 +957,13 @@
     "title": "Dyckman Street Cafe & Bakery",
     "category": "Food & Coffee",
     "estimated_cost": 15,
-    "cost_label": "$10–$20",
+    "cost_label": "Estimated ~$10–$20",
     "duration_mins": 40,
     "walk_mins": 6,
-    "description": "Enjoy coffee, pastelitos, or lunch on lively Dyckman Street."
+    "description": "Enjoy coffee, pastelitos, or lunch on lively Dyckman Street.",
+    "source_title": "NYC DOT — Dyckman Street Open Streets",
+    "source_url": "https://www.nyc.gov/html/dot/html/pedestrians/openstreets.shtml",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M043_1",
@@ -767,7 +974,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 0,
-    "description": "Climb the hillside paths past rare Inwood marble formations and mature shade trees."
+    "description": "Climb the hillside paths past rare Inwood marble formations and mature shade trees.",
+    "source_title": "Fort Tryon Park Trust — Isham Park",
+    "source_url": "https://forttryonpark.org/sites/isham-park/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M043_2",
@@ -778,7 +988,10 @@
     "cost_label": "$3.00",
     "duration_mins": 40,
     "walk_mins": 5,
-    "description": "Visit Manhattan's oldest remaining farmhouse at Broadway and 204th Street."
+    "description": "Visit Manhattan's oldest remaining farmhouse at Broadway and 204th Street.",
+    "source_title": "Dyckman Farmhouse Museum — Plan Your Visit",
+    "source_url": "https://dyckmanfarmhouse.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M043_3",
@@ -786,10 +999,13 @@
     "title": "Broadway & 207th Street Bakery Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 11,
-    "cost_label": "$8–$14",
+    "cost_label": "Estimated ~$8–$14",
     "duration_mins": 30,
     "walk_mins": 5,
-    "description": "Grab coffee and fresh baked goods along Broadway in Inwood."
+    "description": "Grab coffee and fresh baked goods along Broadway in Inwood.",
+    "source_title": "NYC Tourism — Washington Heights & Inwood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/washington-heights-inwood/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M052_1",
@@ -800,29 +1016,38 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 0,
-    "description": "See rotating outdoor art installations framed by the Flatiron and Empire State buildings."
+    "description": "See rotating outdoor art installations framed by the Flatiron and Empire State buildings.",
+    "source_title": "Madison Square Park Conservancy",
+    "source_url": "https://madisonsquarepark.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M052_2",
     "park_id": "M052",
-    "title": "Outdoor Shack Burger & Fries in the Park",
+    "title": "Outdoor Park Kiosk Burger & Fries",
     "category": "Food & Coffee",
     "estimated_cost": 16,
-    "cost_label": "$12–$20",
+    "cost_label": "Estimated ~$12–$20",
     "duration_mins": 35,
     "walk_mins": 1,
-    "description": "Eat at the original outdoor park kiosk under string lights."
+    "description": "Eat at the outdoor park kiosk under string lights in Madison Square Park.",
+    "source_title": "Madison Square Park Conservancy — Park Amenities",
+    "source_url": "https://madisonsquarepark.org/park/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M052_3",
     "park_id": "M052",
-    "title": "Flatiron Plaza & Bookshop Browse",
+    "title": "Flatiron Public Plaza Walk",
     "category": "Landmarks & Culture",
     "estimated_cost": 0,
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 2,
-    "description": "View the iconic triangular Flatiron Building from the pedestrian plaza at 23rd Street."
+    "description": "View the iconic triangular Flatiron Building from the pedestrian plaza at 23rd Street.",
+    "source_title": "Flatiron NoMad Partnership — Public Plazas",
+    "source_url": "https://flatironnomad.nyc/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M056_1",
@@ -833,7 +1058,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk beside the park's pond and dramatic Manhattan schist cliffs."
+    "description": "Walk beside the park's pond and dramatic Manhattan schist cliffs.",
+    "source_title": "Friends of Morningside Park",
+    "source_url": "https://www.morningsidepark.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M056_2",
@@ -841,10 +1069,13 @@
     "title": "Cathedral of St. John the Divine Grounds",
     "category": "Landmarks & Culture",
     "estimated_cost": 0,
-    "cost_label": "Free",
+    "cost_label": "Free (Grounds & Peace Fountain)",
     "duration_mins": 35,
     "walk_mins": 3,
-    "description": "Explore the Peace Fountain and Gothic architecture just up the hill on Amsterdam Avenue."
+    "description": "Explore the Peace Fountain and Gothic architecture just up the hill on Amsterdam Avenue.",
+    "source_title": "Cathedral of St. John the Divine — Visit",
+    "source_url": "https://www.stjohndivine.org/visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M056_3",
@@ -852,10 +1083,13 @@
     "title": "Frederick Douglass Blvd Cafe & Pastry",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 4,
-    "description": "Grab coffee and pastries at a South Harlem cafe along Frederick Douglass Boulevard."
+    "description": "Grab coffee and pastries at a South Harlem cafe along Frederick Douglass Boulevard.",
+    "source_title": "NYC Tourism — Harlem Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/harlem/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M104_1",
@@ -866,7 +1100,10 @@
     "cost_label": "Free",
     "duration_mins": 55,
     "walk_mins": 0,
-    "description": "Follow the southern waterfront path for wide East River and Midtown skyline views."
+    "description": "Follow the southern waterfront path for wide East River and Midtown skyline views.",
+    "source_title": "Randall's Island Park Alliance — Visit",
+    "source_url": "https://randallsisland.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M104_2",
@@ -877,7 +1114,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 6,
-    "description": "Walk the restored tidal wetland pathways on the island's western shoreline."
+    "description": "Walk the restored tidal wetland pathways on the island's western shoreline.",
+    "source_title": "Randall's Island Park Alliance — Wetlands & Natural Areas",
+    "source_url": "https://randallsisland.org/explore/natural-areas/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M104_3",
@@ -885,10 +1125,13 @@
     "title": "Wards Island Bridge Walk to East Harlem Tacos",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 45,
     "walk_mins": 12,
-    "description": "Cross the pedestrian bridge at East 103rd Street for authentic East Harlem street food."
+    "description": "Cross the pedestrian bridge at East 103rd Street for authentic East Harlem street food.",
+    "source_title": "NYC Tourism — East Harlem Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/east-harlem/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M071_1",
@@ -899,7 +1142,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Stroll the tree-lined terraces and riverside paths along the Upper West Side."
+    "description": "Stroll the tree-lined terraces and riverside paths along the Upper West Side.",
+    "source_title": "Riverside Park Conservancy — Visit",
+    "source_url": "https://riversideparknyc.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M071_2",
@@ -910,7 +1156,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Visit the largest mausoleum in North America at West 122nd Street and Riverside Drive."
+    "description": "Visit the largest mausoleum in North America at West 122nd Street and Riverside Drive.",
+    "source_title": "National Park Service — General Grant National Memorial",
+    "source_url": "https://www.nps.gov/gegr/index.htm",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M071_3",
@@ -918,10 +1167,13 @@
     "title": "Broadway Upper West Side Coffee & Cookie",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 30,
     "walk_mins": 7,
-    "description": "Pick up fresh cookies or coffee along Broadway."
+    "description": "Pick up fresh cookies or coffee along Broadway.",
+    "source_title": "NYC Tourism — Upper West Side Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/upper-west-side/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M353_1",
@@ -932,7 +1184,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk out to the end of Pier I at West 70th Street for open Hudson River views."
+    "description": "Walk out to the end of Pier I at West 70th Street for open Hudson River views.",
+    "source_title": "NYC Parks — Riverside Park South",
+    "source_url": "https://nycgovparks.org/parks/riverside-park-south",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M353_2",
@@ -940,10 +1195,13 @@
     "title": "Pier I Waterfront Cafe Drink & Snack",
     "category": "Food & Coffee",
     "estimated_cost": 16,
-    "cost_label": "$12–$20",
+    "cost_label": "Estimated ~$12–$20",
     "duration_mins": 40,
     "walk_mins": 1,
-    "description": "Enjoy seasonal outdoor seating right on the pier overlooking the Hudson."
+    "description": "Enjoy seasonal outdoor seating right on the pier overlooking the Hudson.",
+    "source_title": "Riverside Park Conservancy — Concessions",
+    "source_url": "https://riversideparknyc.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M353_3",
@@ -954,7 +1212,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 8,
-    "description": "Walk east to Josie Robertson Plaza to see the fountain and performing arts halls."
+    "description": "Walk east to Josie Robertson Plaza to see the fountain and performing arts halls.",
+    "source_title": "Lincoln Center — Visit the Campus",
+    "source_url": "https://www.lincolncenter.org/visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M005_1",
@@ -965,7 +1226,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk the waterfront edge looking directly across at the Statue of Liberty and Ellis Island."
+    "description": "Walk the waterfront edge looking directly across at the Statue of Liberty and Ellis Island.",
+    "source_title": "The Battery Conservancy — Visit",
+    "source_url": "https://www.thebattery.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M005_2",
@@ -976,7 +1240,10 @@
     "cost_label": "Free",
     "duration_mins": 55,
     "walk_mins": 3,
-    "description": "Ride the free ferry past the Statue of Liberty and Lower Manhattan skyline."
+    "description": "Ride the free ferry past the Statue of Liberty and Lower Manhattan skyline.",
+    "source_title": "NYC DOT — Staten Island Ferry Schedule & Fares",
+    "source_url": "https://www.nyc.gov/html/dot/html/ferry/ferry.shtml",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M005_3",
@@ -984,10 +1251,13 @@
     "title": "Stone Street Historic Alley Lunch or Coffee",
     "category": "Dining",
     "estimated_cost": 22,
-    "cost_label": "$15–$28",
+    "cost_label": "Estimated ~$15–$28",
     "duration_mins": 45,
     "walk_mins": 6,
-    "description": "Dine outdoors along pedestrian-only cobblestone Stone Street in the Financial District."
+    "description": "Dine outdoors along pedestrian-only cobblestone Stone Street in the Financial District.",
+    "source_title": "Alliance for Downtown New York — Lower Manhattan Guide",
+    "source_url": "https://downtownny.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M360_1",
@@ -998,7 +1268,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Walk the elevated parkway above Chelsea with Hudson River and city avenue views."
+    "description": "Walk the elevated parkway above Chelsea with Hudson River and city avenue views.",
+    "source_title": "Friends of the High Line — Visit",
+    "source_url": "https://www.thehighline.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M360_2",
@@ -1006,10 +1279,13 @@
     "title": "Chelsea Market Snack & Espresso Stop",
     "category": "Food & Coffee",
     "estimated_cost": 16,
-    "cost_label": "$12–$22",
+    "cost_label": "Estimated ~$12–$22",
     "duration_mins": 40,
     "walk_mins": 2,
-    "description": "Step off at 15th Street into Chelsea Market for tacos, bakery treats, or coffee."
+    "description": "Step off at 15th Street into Chelsea Market for tacos, bakery treats, or coffee.",
+    "source_title": "Chelsea Market — Directory & Hours",
+    "source_url": "https://www.chelseamarket.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M360_3",
@@ -1020,7 +1296,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 3,
-    "description": "Browse free street-level contemporary art galleries between 20th and 26th Streets."
+    "description": "Browse free street-level contemporary art galleries between 20th and 26th Streets.",
+    "source_title": "NYC Tourism — Chelsea Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/chelsea/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M097_1",
@@ -1031,18 +1310,24 @@
     "cost_label": "Free",
     "duration_mins": 20,
     "walk_mins": 0,
-    "description": "Pause by the marble Giuseppe Verdi monument and historic 72nd Street subway kiosk."
+    "description": "Pause by the marble Giuseppe Verdi monument and historic 72nd Street subway kiosk.",
+    "source_title": "NYC Parks — Verdi Square",
+    "source_url": "https://nycgovparks.org/parks/verdi-square",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M097_2",
     "park_id": "M097",
-    "title": "Famous 72nd Street Hot Dog or Bagel Snack",
+    "title": "72nd Street Hot Dog or Bagel Snack",
     "category": "Food & Coffee",
     "estimated_cost": 10,
-    "cost_label": "$7–$13",
+    "cost_label": "Estimated ~$7–$13",
     "duration_mins": 25,
     "walk_mins": 1,
-    "description": "Grab a classic Upper West Side snack right on Broadway and 72nd Street."
+    "description": "Grab a classic Upper West Side snack right on Broadway and 72nd Street.",
+    "source_title": "NYC Tourism — Upper West Side Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/upper-west-side/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M097_3",
@@ -1053,7 +1338,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 5,
-    "description": "Walk two blocks east into Central Park to visit the Imagine mosaic."
+    "description": "Walk two blocks east into Central Park to visit the Imagine mosaic.",
+    "source_title": "Central Park Conservancy — Strawberry Fields",
+    "source_url": "https://www.centralparknyc.org/locations/strawberry-fields",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M098_1",
@@ -1064,7 +1352,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Take in the Fifth Avenue view through Stanford White's arch and live street music."
+    "description": "Take in the Fifth Avenue view through Stanford White's arch and live street music.",
+    "source_title": "Washington Square Park Conservancy",
+    "source_url": "https://www.washingtonsqpark.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M098_2",
@@ -1072,10 +1363,13 @@
     "title": "MacDougal Street Falafel, Dosa, or Espresso",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 2,
-    "description": "Grab a legendary Greenwich Village street meal or cappuccino on MacDougal Street."
+    "description": "Grab a Greenwich Village street meal or cappuccino on MacDougal Street.",
+    "source_title": "Village Alliance BID — Greenwich Village Guide",
+    "source_url": "https://greenwichvillage.nyc/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M098_3",
@@ -1086,7 +1380,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 5,
-    "description": "Wander tree-lined Greenwich Village streets, indie bookshops, and jazz club facades."
+    "description": "Wander tree-lined Greenwich Village streets, indie bookshops, and jazz club facades.",
+    "source_title": "NYC Landmarks Preservation Commission — Greenwich Village",
+    "source_url": "https://www.nyc.gov/site/lpc/designations/historic-districts.page",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M376_1",
@@ -1097,7 +1394,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Walk the waterfront piers and lawns beneath the Riverside Drive viaduct at 125th Street."
+    "description": "Walk the waterfront piers and lawns beneath the Riverside Drive viaduct at 125th Street.",
+    "source_title": "NYC Parks — West Harlem Piers",
+    "source_url": "https://www.nycgovparks.org/parks/west-harlem-piers",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M376_2",
@@ -1105,10 +1405,13 @@
     "title": "West 125th Street Cafe & Bakery",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 30,
     "walk_mins": 4,
-    "description": "Grab coffee and pastries near 12th Avenue and West 125th Street."
+    "description": "Grab coffee and pastries near 12th Avenue and West 125th Street.",
+    "source_title": "125th Street BID — Harlem District Info",
+    "source_url": "https://www.125thstreetbid.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_M376_3",
@@ -1116,10 +1419,13 @@
     "title": "Waterfront Seafood or Harlem Soul Food Meal",
     "category": "Dining",
     "estimated_cost": 26,
-    "cost_label": "$18–$35",
+    "cost_label": "Estimated ~$18–$35",
     "duration_mins": 60,
     "walk_mins": 4,
-    "description": "Enjoy a sit-down meal right across from the piers on 12th Avenue."
+    "description": "Enjoy a sit-down meal right across from the piers on 12th Avenue.",
+    "source_title": "NYC Tourism — Harlem Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/harlem/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q001_1",
@@ -1130,7 +1436,10 @@
     "cost_label": "Free",
     "duration_mins": 70,
     "walk_mins": 0,
-    "description": "Hike glacial kettle ponds, salt marshes, and NYC's tallest tulip poplar along the woodland trails."
+    "description": "Hike glacial kettle ponds, salt marshes, and tall tulip poplars along the woodland trails.",
+    "source_title": "NYC Parks — Alley Pond Park",
+    "source_url": "https://www.nycgovparks.org/parks/alley-pond-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q001_2",
@@ -1141,7 +1450,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 3,
-    "description": "See rescued turtles, birds, and wetland exhibits on Northern Boulevard."
+    "description": "See rescued turtles, birds, and wetland exhibits on Northern Boulevard.",
+    "source_title": "Alley Pond Environmental Center — Visit",
+    "source_url": "https://www.alleypond.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q001_3",
@@ -1149,10 +1461,13 @@
     "title": "Bell Boulevard Bayside Cafe & Lunch",
     "category": "Dining",
     "estimated_cost": 20,
-    "cost_label": "$14–$25",
+    "cost_label": "Estimated ~$14–$25",
     "duration_mins": 45,
     "walk_mins": 14,
-    "description": "Head up to Bell Boulevard in Bayside for cafes, bakeries, and casual dining."
+    "description": "Head up to Bell Boulevard in Bayside for cafes, bakeries, and casual dining.",
+    "source_title": "Bayside Village BID — Dining & Cafes",
+    "source_url": "https://www.baysidevillagebid.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q004_1",
@@ -1163,7 +1478,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Walk the East River esplanade framed by two monumental bridges and Manhattan skyline views."
+    "description": "Walk the East River esplanade framed by two monumental bridges and Manhattan skyline views.",
+    "source_title": "NYC Parks — Astoria Park",
+    "source_url": "https://nycgovparks.org/parks/astoria-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q004_2",
@@ -1171,10 +1489,13 @@
     "title": "Ditmars Boulevard Greek Pastry & Frappe",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Enjoy spanakopita, galaktoboureko, and iced coffee on Ditmars Boulevard."
+    "description": "Enjoy spanakopita, galaktoboureko, and iced coffee on Ditmars Boulevard.",
+    "source_title": "NYC Tourism — Astoria Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/queens/astoria/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q004_3",
@@ -1185,7 +1506,10 @@
     "cost_label": "$5.00",
     "duration_mins": 35,
     "walk_mins": 6,
-    "description": "Board at the Astoria landing for views of Roosevelt Island and Midtown Manhattan."
+    "description": "Board at the Astoria landing for views of Roosevelt Island and Midtown Manhattan.",
+    "source_title": "NYC Ferry — Astoria Route",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/astoria/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q052_1",
@@ -1196,7 +1520,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 0,
-    "description": "Walk the shaded glacial kettle pond paths in Jamaica Hills."
+    "description": "Walk the shaded glacial kettle pond paths in Jamaica Hills.",
+    "source_title": "NYC Parks — Captain Tilly Park",
+    "source_url": "https://nycgovparks.org/parks/captain-tilly-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q052_2",
@@ -1204,10 +1531,13 @@
     "title": "Hillside Avenue South Asian Chai & Samosa",
     "category": "Food & Coffee",
     "estimated_cost": 10,
-    "cost_label": "$6–$14",
+    "cost_label": "Estimated ~$6–$14",
     "duration_mins": 30,
     "walk_mins": 5,
-    "description": "Pick up masala chai, samosas, or sweets a few blocks south on Hillside Avenue."
+    "description": "Pick up masala chai, samosas, or sweets a few blocks south on Hillside Avenue.",
+    "source_title": "NYC SBS — Neighborhood Commercial Corridors",
+    "source_url": "https://www.nyc.gov/site/sbs/neighborhoods/neighborhoods.page",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q052_3",
@@ -1215,10 +1545,13 @@
     "title": "King Manor Museum Grounds Walk",
     "category": "Landmarks & Culture",
     "estimated_cost": 0,
-    "cost_label": "Free",
+    "cost_label": "Free (Grounds)",
     "duration_mins": 30,
     "walk_mins": 14,
-    "description": "Stroll south to Rufus King Park to view the historic 18th-century estate."
+    "description": "Stroll south to Rufus King Park to view the historic 18th-century estate.",
+    "source_title": "King Manor Museum — Visit",
+    "source_url": "https://www.kingmanor.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q012_1",
@@ -1229,7 +1562,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Walk the wooded slopes down to the pond and Cross Island waterfront path."
+    "description": "Walk the wooded slopes down to the pond and Cross Island waterfront path.",
+    "source_title": "NYC Parks — Crocheron Park",
+    "source_url": "https://nycgovparks.org/parks/crocheron-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q012_2",
@@ -1240,7 +1576,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 5,
-    "description": "Cross the pedestrian overpass to watch sailboats along Little Neck Bay."
+    "description": "Cross the pedestrian overpass to watch sailboats along Little Neck Bay.",
+    "source_title": "NYC Parks — Bayside Marina",
+    "source_url": "https://www.nycgovparks.org/facilities/marinas",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q012_3",
@@ -1248,10 +1587,13 @@
     "title": "35th Avenue & Bell Blvd Cafe Stop",
     "category": "Food & Coffee",
     "estimated_cost": 15,
-    "cost_label": "$10–$20",
+    "cost_label": "Estimated ~$10–$20",
     "duration_mins": 40,
     "walk_mins": 9,
-    "description": "Grab coffee, bubble tea, or lunch near the Bayside LIRR station."
+    "description": "Grab coffee, bubble tea, or lunch near the Bayside LIRR station.",
+    "source_title": "Bayside Village BID — Dining & Cafes",
+    "source_url": "https://www.baysidevillagebid.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q099_1",
@@ -1262,7 +1604,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Walk the 1964 World's Fair promenades around the Unisphere and New York State Pavilion."
+    "description": "Walk the 1964 World's Fair promenades around the Unisphere and New York State Pavilion.",
+    "source_title": "NYC Parks — Flushing Meadows Corona Park",
+    "source_url": "https://nycgovparks.org/parks/flushing-meadows-corona-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q099_2",
@@ -1273,7 +1618,10 @@
     "cost_label": "$15 suggested",
     "duration_mins": 60,
     "walk_mins": 4,
-    "description": "See the room-sized scale model of all five boroughs right beside the Unisphere."
+    "description": "See the room-sized scale model of all five boroughs right beside the Unisphere.",
+    "source_title": "Queens Museum — Visit & Admission",
+    "source_url": "https://queensmuseum.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q099_3",
@@ -1281,10 +1629,13 @@
     "title": "Corona Plaza Street Tacos & Churros",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 9,
-    "description": "Sample authentic tacos, tamales, and fresh churros near 103rd Street–Corona Plaza."
+    "description": "Sample authentic tacos, tamales, and fresh churros near 103rd Street–Corona Plaza.",
+    "source_title": "NYC DOT — Corona Plaza Pedestrian Plaza",
+    "source_url": "https://www.nyc.gov/html/dot/html/pedestrians/public-plazas.shtml",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q015_1",
@@ -1295,7 +1646,10 @@
     "cost_label": "Free",
     "duration_mins": 75,
     "walk_mins": 0,
-    "description": "Hike glacial moraine ridges and circle wildlife-rich Strack Pond in Queens' largest oak forest."
+    "description": "Hike glacial moraine ridges and circle wildlife-rich Strack Pond in Queens' largest oak forest.",
+    "source_title": "NYC Parks — Forest Park",
+    "source_url": "https://www.nycgovparks.org/parks/forest-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q015_2",
@@ -1306,7 +1660,10 @@
     "cost_label": "$4.00",
     "duration_mins": 30,
     "walk_mins": 8,
-    "description": "Visit the historic 1903 hand-carved wooden carousel near Woodhaven Boulevard."
+    "description": "Visit the historic 1903 hand-carved wooden carousel near Woodhaven Boulevard.",
+    "source_title": "NYC Parks — Forest Park Carousel",
+    "source_url": "https://www.nycgovparks.org/parks/forest-park/facilities/carousels",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q015_3",
@@ -1314,10 +1671,13 @@
     "title": "Metropolitan Avenue Bakery & Cafe",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Grab coffee and pastries along Metropolitan Avenue in Forest Hills/Middle Village."
+    "description": "Grab coffee and pastries along Metropolitan Avenue in Forest Hills/Middle Village.",
+    "source_title": "NYC Tourism — Forest Hills Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/queens/forest-hills/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q458_1",
@@ -1328,7 +1688,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Explore the 19th-century stone fortress and waterfront bluffs overlooking Little Bay."
+    "description": "Explore the 19th-century stone fortress and waterfront bluffs overlooking Little Bay.",
+    "source_title": "NYC Parks — Fort Totten Park",
+    "source_url": "https://nycgovparks.org/parks/fort-totten-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q458_2",
@@ -1339,7 +1702,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 4,
-    "description": "Admire the Gothic Revival Army Corps of Engineers castle inside the park grounds."
+    "description": "Admire the Gothic Revival Army Corps of Engineers castle inside the park grounds.",
+    "source_title": "Bayside Historical Society — The Castle",
+    "source_url": "https://www.baysidehistorical.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q458_3",
@@ -1347,10 +1713,13 @@
     "title": "Willets Point Blvd Coffee & Deli Lunch",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 10,
-    "description": "Pick up sandwiches and iced coffee just outside the Fort Totten entrance."
+    "description": "Pick up sandwiches and iced coffee just outside the Fort Totten entrance.",
+    "source_title": "NYC Tourism — Bayside Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/queens/bayside/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q471_1",
@@ -1361,7 +1730,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk the 30-foot-tall viewing platform and tidal marsh paths facing Midtown Manhattan."
+    "description": "Walk the 30-foot-tall viewing platform and tidal marsh paths facing Midtown Manhattan.",
+    "source_title": "NYC Parks — Hunter's Point South Park",
+    "source_url": "https://nycgovparks.org/parks/hunters-point-south-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q471_2",
@@ -1372,7 +1744,10 @@
     "cost_label": "$5.00",
     "duration_mins": 35,
     "walk_mins": 2,
-    "description": "Board at Hunters Point South landing for skyline views along the East River."
+    "description": "Board at Hunters Point South landing for skyline views along the East River.",
+    "source_title": "NYC Ferry — East River Route",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/east-river/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q471_3",
@@ -1380,10 +1755,13 @@
     "title": "Vernon Boulevard Coffee & Bakery",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 30,
     "walk_mins": 5,
-    "description": "Grab espresso and pastries two blocks east on Vernon Boulevard."
+    "description": "Grab espresso and pastries two blocks east on Vernon Boulevard.",
+    "source_title": "Long Island City Partnership — Neighborhood Guide",
+    "source_url": "https://www.longislandcityqueens.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q024_1",
@@ -1394,7 +1772,10 @@
     "cost_label": "Free",
     "duration_mins": 55,
     "walk_mins": 0,
-    "description": "Stroll the shaded trails around Kissena Lake and watch cyclists at NYC's only velodrome."
+    "description": "Stroll the shaded trails around Kissena Lake and watch cyclists at NYC's only velodrome.",
+    "source_title": "NYC Parks — Kissena Park",
+    "source_url": "https://nycgovparks.org/parks/kissena-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q024_2",
@@ -1405,7 +1786,10 @@
     "cost_label": "$6 (Free Nov–Mar)",
     "duration_mins": 50,
     "walk_mins": 14,
-    "description": "Walk west along the Kissena Corridor to explore rose, herb, and bee gardens."
+    "description": "Walk west along the Kissena Corridor to explore rose, herb, and bee gardens.",
+    "source_title": "Queens Botanical Garden — Hours & Admission",
+    "source_url": "https://queensbotanical.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q024_3",
@@ -1413,10 +1797,13 @@
     "title": "Kissena Blvd Dim Sum & Bubble Tea",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Pick up steamed buns, dumplings, and milk tea along Kissena Boulevard."
+    "description": "Pick up steamed buns, dumplings, and milk tea along Kissena Boulevard.",
+    "source_title": "Downtown Flushing Transit Hub BID",
+    "source_url": "https://www.flushingbid.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q010A_1",
@@ -1427,7 +1814,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Follow the waterfront greenway overlooking Little Bay and the Throgs Neck Bridge."
+    "description": "Follow the waterfront greenway overlooking Little Bay and the Throgs Neck Bridge.",
+    "source_title": "NYC Parks — Little Bay Park",
+    "source_url": "https://nycgovparks.org/parks/little-bay-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q010A_2",
@@ -1438,7 +1828,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 7,
-    "description": "Continue east along the waterfront path directly into Fort Totten Park."
+    "description": "Continue east along the waterfront path directly into Fort Totten Park.",
+    "source_title": "NYC Parks — Fort Totten Park",
+    "source_url": "https://nycgovparks.org/parks/fort-totten-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q010A_3",
@@ -1446,10 +1839,13 @@
     "title": "Bell Boulevard & 26th Ave Cafe Stop",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 10,
-    "description": "Stop at a local Bayside bakery or coffee shop nearby."
+    "description": "Stop at a local Bayside bakery or coffee shop nearby.",
+    "source_title": "Bayside Village BID — Dining & Cafes",
+    "source_url": "https://www.baysidevillagebid.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q104_1",
@@ -1460,7 +1856,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Look straight up at the cantilevered Queensboro Bridge and across at Roosevelt Island."
+    "description": "Look straight up at the cantilevered Queensboro Bridge and across at Roosevelt Island.",
+    "source_title": "NYC Parks — Queensbridge Park",
+    "source_url": "https://nycgovparks.org/parks/queensbridgepark",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q104_2",
@@ -1471,7 +1870,10 @@
     "cost_label": "$5.80 round-trip (OMNY)",
     "duration_mins": 35,
     "walk_mins": 15,
-    "description": "Walk across the Queensboro Bridge pedestrian path and ride the aerial tram over the East River."
+    "description": "Walk across the Queensboro Bridge pedestrian path and ride the aerial tram over the East River.",
+    "source_title": "RIOC — Roosevelt Island Tramway Fares",
+    "source_url": "https://rioc.ny.gov/302/Tram",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q104_3",
@@ -1479,10 +1881,13 @@
     "title": "Queens Plaza Specialty Coffee & Pastry",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 8,
-    "description": "Grab coffee and a bite near Queens Plaza and 21st Street."
+    "description": "Grab coffee and a bite near Queens Plaza and 21st Street.",
+    "source_title": "Long Island City Partnership — Neighborhood Guide",
+    "source_url": "https://www.longislandcityqueens.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q048_1",
@@ -1493,18 +1898,24 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Relax under mature shade trees along the quiet Astoria East River promenade."
+    "description": "Relax under mature shade trees along the quiet Astoria East River promenade.",
+    "source_title": "NYC Parks — Rainey Park",
+    "source_url": "https://nycgovparks.org/parks/rainey-park-q048",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q048_2",
     "park_id": "Q048",
-    "title": "Socrates Sculpture Park & Noguchi Walk",
+    "title": "Socrates Sculpture Park Outdoor Art Walk",
     "category": "Museums & Culture",
     "estimated_cost": 0,
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 5,
-    "description": "Walk two blocks north along Vernon Boulevard to see outdoor sculptures by the water."
+    "description": "Walk two blocks north along Vernon Boulevard to see outdoor sculptures by the water.",
+    "source_title": "Socrates Sculpture Park — Plan Your Visit",
+    "source_url": "https://socratessculpturepark.org/plan-your-visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q048_3",
@@ -1512,10 +1923,13 @@
     "title": "Broadway Astoria Cafe & Bakery",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 35,
     "walk_mins": 7,
-    "description": "Walk east to Broadway for coffee, spanakopita, or casual bites."
+    "description": "Walk east to Broadway for coffee, spanakopita, or casual bites.",
+    "source_title": "NYC Tourism — Astoria Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/queens/astoria/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q162_1",
@@ -1526,7 +1940,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Walk the oceanfront boardwalk and sandy shoreline watching surfers and Atlantic waves."
+    "description": "Walk the oceanfront boardwalk and sandy shoreline watching surfers and Atlantic waves.",
+    "source_title": "NYC Parks — Rockaway Beach and Boardwalk",
+    "source_url": "https://nycgovparks.org/parks/rockaway-beach-and-boardwalk/facilities/beaches/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q162_2",
@@ -1534,10 +1951,13 @@
     "title": "Boardwalk Concession Tacos or Arepa",
     "category": "Food & Coffee",
     "estimated_cost": 15,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 2,
-    "description": "Grab tacos, arepas, or iced coffee right on the Rockaway boardwalk."
+    "description": "Grab tacos, arepas, or iced coffee right on the Rockaway boardwalk.",
+    "source_title": "NYC Parks — Rockaway Beach Concessions",
+    "source_url": "https://www.nycgovparks.org/parks/rockaway-beach-and-boardwalk",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q162_3",
@@ -1548,7 +1968,10 @@
     "cost_label": "$5.00",
     "duration_mins": 55,
     "walk_mins": 12,
-    "description": "Ride the ferry from Beach 108th Street across Jamaica Bay and New York Harbor."
+    "description": "Ride the ferry from Beach 108th Street across Jamaica Bay and New York Harbor.",
+    "source_title": "NYC Ferry — Rockaway Route",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/rockaway/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q465_1",
@@ -1559,7 +1982,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Explore large-scale contemporary sculptures on an open lawn facing the Upper East Side."
+    "description": "Explore large-scale contemporary sculptures on an open lawn facing the Upper East Side.",
+    "source_title": "Socrates Sculpture Park — Plan Your Visit",
+    "source_url": "https://socratessculpturepark.org/plan-your-visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q465_2",
@@ -1567,10 +1993,13 @@
     "title": "Vernon Boulevard Coffee & Pastry",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 3,
-    "description": "Pick up coffee and baked goods right across from the park on Vernon Boulevard."
+    "description": "Pick up coffee and baked goods right across from the park on Vernon Boulevard.",
+    "source_title": "NYC Tourism — Astoria Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/queens/astoria/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_Q465_3",
@@ -1581,7 +2010,10 @@
     "cost_label": "$16 (Free first Fridays)",
     "duration_mins": 60,
     "walk_mins": 3,
-    "description": "Visit Isamu Noguchi's serene indoor-outdoor stone sculpture galleries one block away."
+    "description": "Visit Isamu Noguchi's serene indoor-outdoor stone sculpture galleries one block away.",
+    "source_title": "The Noguchi Museum — Hours & Admission",
+    "source_url": "https://www.noguchi.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R117_1",
@@ -1592,7 +2024,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Enjoy panoramic views of the Verrazzano-Narrows Bridge and passing ships from the waterfront lawn."
+    "description": "Enjoy panoramic views of the Verrazzano-Narrows Bridge and passing ships from the waterfront lawn.",
+    "source_title": "NYC Parks — Alice Austen Park",
+    "source_url": "https://www.nycgovparks.org/parks/alice-austen-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R117_2",
@@ -1603,7 +2038,10 @@
     "cost_label": "$8 suggested",
     "duration_mins": 45,
     "walk_mins": 1,
-    "description": "Tour the Victorian cottage and photography exhibitions of pioneering photographer Alice Austen."
+    "description": "Tour the Victorian cottage and photography exhibitions of pioneering photographer Alice Austen.",
+    "source_title": "Alice Austen House — Visit",
+    "source_url": "https://aliceausten.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R117_3",
@@ -1611,10 +2049,13 @@
     "title": "Bay Street Cafe & Bakery Stop",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 35,
     "walk_mins": 7,
-    "description": "Walk west to Bay Street in Rosebank for coffee and Italian pastries."
+    "description": "Walk west to Bay Street in Rosebank for coffee and Italian pastries.",
+    "source_title": "Visit Staten Island — North Shore Guide",
+    "source_url": "https://www.visitstatenisland.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R005_1",
@@ -1625,7 +2066,10 @@
     "cost_label": "Free",
     "duration_mins": 65,
     "walk_mins": 0,
-    "description": "Walk wooded trails past glacial lakes, serpentine rock outcrops, and Staten Island's largest tulip tree."
+    "description": "Walk wooded trails past glacial lakes, serpentine rock outcrops, and Staten Island's largest tulip tree.",
+    "source_title": "NYC Parks — Clove Lakes Park",
+    "source_url": "https://nycgovparks.org/parks/CloveLakesPark",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R005_2",
@@ -1633,10 +2077,13 @@
     "title": "Lakeside Coffee & Snack",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 2,
-    "description": "Grab coffee or a light bite at the park's historic stone boathouse or on Forest Avenue."
+    "description": "Grab coffee or a light bite near the park's historic stone boathouse or Forest Avenue.",
+    "source_title": "NYC Parks — Clove Lakes Park Concessions",
+    "source_url": "https://nycgovparks.org/parks/CloveLakesPark",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R005_3",
@@ -1644,10 +2091,13 @@
     "title": "Forest Avenue Pizzeria or Bakery",
     "category": "Dining",
     "estimated_cost": 18,
-    "cost_label": "$12–$22",
+    "cost_label": "Estimated ~$12–$22",
     "duration_mins": 45,
     "walk_mins": 6,
-    "description": "Enjoy classic Staten Island pizza or pastries along Forest Avenue."
+    "description": "Enjoy classic Staten Island pizza or pastries along Forest Avenue.",
+    "source_title": "Forest Avenue BID — Dining & Shops",
+    "source_url": "https://www.forestavebid.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R006_1",
@@ -1658,7 +2108,10 @@
     "cost_label": "Free",
     "duration_mins": 55,
     "walk_mins": 0,
-    "description": "Walk the bayfront bluffs and wooded trails at the southernmost point of New York State."
+    "description": "Walk the bayfront bluffs and wooded trails at the southernmost point of New York State.",
+    "source_title": "NYC Parks — Conference House Park",
+    "source_url": "https://nycgovparks.org/parks/conferencehousepark",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R006_2",
@@ -1669,7 +2122,10 @@
     "cost_label": "$5 (Grounds free)",
     "duration_mins": 40,
     "walk_mins": 2,
-    "description": "Explore the site of the 1776 Revolutionary War peace conference overlooking Raritan Bay."
+    "description": "Explore the site of the 1776 Revolutionary War peace conference overlooking Raritan Bay.",
+    "source_title": "Conference House Association — Visit",
+    "source_url": "https://conferencehouse.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R006_3",
@@ -1677,10 +2133,13 @@
     "title": "Main Street Tottenville Deli & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 35,
     "walk_mins": 10,
-    "description": "Pick up sandwiches and coffee along Main Street in Tottenville."
+    "description": "Pick up sandwiches and coffee along Main Street in Tottenville.",
+    "source_title": "Visit Staten Island — South Shore Guide",
+    "source_url": "https://www.visitstatenisland.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R116_1",
@@ -1691,7 +2150,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Explore the free public botanical grounds, Herb Garden, and historic Sailors' Snug Harbor buildings."
+    "description": "Explore the free public botanical grounds, Herb Garden, and historic Sailors' Snug Harbor buildings.",
+    "source_title": "Snug Harbor — Public Gardens",
+    "source_url": "https://snug-harbor.org/things-to-do/outdoor-exploration/public-gardens/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R116_2",
@@ -1702,7 +2164,10 @@
     "cost_label": "$5.00",
     "duration_mins": 45,
     "walk_mins": 2,
-    "description": "Walk through authentic Ming-style pavilions, koi ponds, and Taihu rock formations."
+    "description": "Walk through authentic Ming-style pavilions, koi ponds, and Taihu rock formations.",
+    "source_title": "Snug Harbor — New York Chinese Scholar's Garden",
+    "source_url": "https://snug-harbor.org/things-to-do/outdoor-exploration/chinese-scholars-garden/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R116_3",
@@ -1710,10 +2175,13 @@
     "title": "Richmond Terrace Cafe & Waterfront View",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 5,
-    "description": "Grab coffee or snacks near the Snug Harbor entrance along Richmond Terrace."
+    "description": "Grab coffee or snacks near the Snug Harbor entrance along Richmond Terrace.",
+    "source_title": "Snug Harbor — Plan Your Visit",
+    "source_url": "https://snug-harbor.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R059_1",
@@ -1724,7 +2192,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Take in quiet wooded views of the Narrows, Brooklyn skyline, and passing container ships."
+    "description": "Take in quiet wooded views of the Narrows, Brooklyn skyline, and passing container ships.",
+    "source_title": "NYC Parks — Von Briesen Park",
+    "source_url": "https://nycgovparks.org/parks/von-briesen-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R059_2",
@@ -1735,7 +2206,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 6,
-    "description": "Walk south to historic Battery Weed right under the Verrazzano-Narrows Bridge."
+    "description": "Walk south to historic Battery Weed right under the Verrazzano-Narrows Bridge.",
+    "source_title": "National Park Service — Fort Wadsworth",
+    "source_url": "https://www.nps.gov/places/000/fort-wadsworth.htm",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R059_3",
@@ -1743,10 +2217,13 @@
     "title": "Bay Street Bakery & Espresso",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 8,
-    "description": "Stop at a neighborhood cafe along Bay Street."
+    "description": "Stop at a neighborhood cafe along Bay Street.",
+    "source_title": "Visit Staten Island — North Shore Guide",
+    "source_url": "https://www.visitstatenisland.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R030_1",
@@ -1757,18 +2234,24 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Walk the shaded lakeside path and connect into the Staten Island Greenbelt trail network."
+    "description": "Walk the shaded lakeside path and connect into the Staten Island Greenbelt trail network.",
+    "source_title": "NYC Parks — Willowbrook Park",
+    "source_url": "https://nycgovparks.org/parks/willowbrookpark",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R030_2",
     "park_id": "R030",
-    "title": "Willowbrook Carousel & Archery Field Stroll",
+    "title": "Carousel for All Children Ride",
     "category": "Attractions",
     "estimated_cost": 3,
     "cost_label": "$3.00",
     "duration_mins": 25,
     "walk_mins": 3,
-    "description": "Take a seasonal ride on the Carousel for All Children near the lake."
+    "description": "Take a seasonal ride on the Carousel for All Children near Willowbrook Lake.",
+    "source_title": "Staten Island Greenbelt — Carousel for All Children",
+    "source_url": "https://sigreenbelt.org/carousel-for-all-children/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R030_3",
@@ -1776,10 +2259,13 @@
     "title": "Victory Boulevard Bagel & Coffee Shop",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 7,
-    "description": "Grab bagels and coffee along Victory Boulevard."
+    "description": "Grab bagels and coffee along Victory Boulevard.",
+    "source_title": "Visit Staten Island — Mid-Island Guide",
+    "source_url": "https://www.visitstatenisland.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R031_1",
@@ -1790,18 +2276,24 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Walk wooded trails around freshwater Wolfe's Pond out to the sandy Raritan Bay shoreline."
+    "description": "Walk wooded trails around freshwater Wolfe's Pond out to the sandy Raritan Bay shoreline.",
+    "source_title": "NYC Parks — Wolfe's Pond Park",
+    "source_url": "https://nycgovparks.org/parks/wolfes-pond-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R031_2",
     "park_id": "R031",
-    "title": "Prince's Bay Lighthouse & Lemon Creek Walk",
+    "title": "Prince's Bay & Lemon Creek Marina Walk",
     "category": "Landmarks & Culture",
     "estimated_cost": 0,
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 14,
-    "description": "Follow the shoreline west toward historic Lemon Creek Marina and Prince's Bay."
+    "description": "Follow the shoreline west toward historic Lemon Creek Marina and Prince's Bay.",
+    "source_title": "NYC Parks — Lemon Creek Park",
+    "source_url": "https://www.nycgovparks.org/parks/lemon-creek-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_R031_3",
@@ -1809,10 +2301,13 @@
     "title": "Hylan Boulevard Pizzeria & Italian Ice",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Grab a slice and cold drink along Hylan Boulevard."
+    "description": "Grab a slice and cold drink along Hylan Boulevard.",
+    "source_title": "Visit Staten Island — South Shore Guide",
+    "source_url": "https://www.visitstatenisland.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X001_1",
@@ -1823,7 +2318,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Follow the historic 1842 water-supply route through University Heights and Kingsbridge."
+    "description": "Follow the historic 1842 water-supply route through University Heights and Kingsbridge.",
+    "source_title": "NYC Parks — Aqueduct Walk",
+    "source_url": "https://www.nycgovparks.org/parks/aqueduct-walk",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X001_2",
@@ -1834,7 +2332,10 @@
     "cost_label": "$5 (Grounds free)",
     "duration_mins": 35,
     "walk_mins": 10,
-    "description": "Walk east to Poe Park on the Grand Concourse to see the poet's final home."
+    "description": "Walk east to Poe Park on the Grand Concourse to see the poet's final home.",
+    "source_title": "Bronx County Historical Society — Poe Cottage",
+    "source_url": "https://bronxhistoricalsociety.org/poe-cottage/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X001_3",
@@ -1842,10 +2343,13 @@
     "title": "Fordham Road Bakery & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 11,
-    "cost_label": "$7–$14",
+    "cost_label": "Estimated ~$7–$14",
     "duration_mins": 30,
     "walk_mins": 4,
-    "description": "Grab empanadas, pastries, and coffee along Fordham Road."
+    "description": "Grab empanadas, pastries, and coffee along Fordham Road.",
+    "source_title": "Fordham Road BID — District Guide",
+    "source_url": "https://www.fordhamroadbid.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X307_1",
@@ -1856,7 +2360,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Look across the East River toward Rikers Island, North Brother Island, and Manhattan."
+    "description": "Look across the East River toward Rikers Island, North Brother Island, and Manhattan.",
+    "source_title": "NYC Parks — Barretto Point Park",
+    "source_url": "https://nycgovparks.org/parks/barretto-point-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X307_2",
@@ -1867,7 +2374,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Follow the greenway north toward Hunts Point Riverside Park."
+    "description": "Follow the greenway north toward Hunts Point Riverside Park.",
+    "source_title": "Bronx River Alliance — Greenway Map",
+    "source_url": "https://bronxriver.org/greenway",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X307_3",
@@ -1875,10 +2385,13 @@
     "title": "Hunts Point Avenue Cafe & Deli Lunch",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 35,
     "walk_mins": 12,
-    "description": "Grab a hearty sandwich, rice bowl, or coffee along Hunts Point Avenue."
+    "description": "Grab a sandwich, rice bowl, or coffee along Hunts Point Avenue.",
+    "source_title": "NYC SBS — Neighborhood Commercial Corridors",
+    "source_url": "https://www.nyc.gov/site/sbs/neighborhoods/neighborhoods.page",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X305_1",
@@ -1889,7 +2402,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Walk the restored riverbank trail past preserved concrete-plant silos and native plantings."
+    "description": "Walk the restored riverbank trail past preserved concrete-plant silos and native plantings.",
+    "source_title": "Bronx River Alliance — Concrete Plant Park",
+    "source_url": "https://bronxriver.org/place/concrete-plant-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X305_2",
@@ -1900,7 +2416,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 7,
-    "description": "Follow the Bronx River pedestrian bridge north into Starlight Park."
+    "description": "Follow the Bronx River pedestrian bridge north into Starlight Park.",
+    "source_title": "Bronx River Alliance — Starlight Park",
+    "source_url": "https://bronxriver.org/place/starlight-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X305_3",
@@ -1908,10 +2427,13 @@
     "title": "Westchester Avenue Bakery & Cafe",
     "category": "Food & Coffee",
     "estimated_cost": 11,
-    "cost_label": "$8–$14",
+    "cost_label": "Estimated ~$8–$14",
     "duration_mins": 30,
     "walk_mins": 5,
-    "description": "Stop for coffee and pastries near Elder Avenue and Westchester Avenue."
+    "description": "Stop for coffee and pastries near Elder Avenue and Westchester Avenue.",
+    "source_title": "NYC Tourism — The Bronx Neighborhood Guides",
+    "source_url": "https://www.nyctourism.com/bronx/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X010_1",
@@ -1922,7 +2444,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Walk around 3.3-acre Indian Lake to spot turtles, ducks, and mature oaks."
+    "description": "Walk around 3.3-acre Indian Lake to spot turtles, ducks, and mature oaks.",
+    "source_title": "NYC Parks — Crotona Park",
+    "source_url": "https://nycgovparks.org/parks/crotona-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X010_2",
@@ -1933,7 +2458,10 @@
     "cost_label": "Free",
     "duration_mins": 30,
     "walk_mins": 3,
-    "description": "Explore Urban Park Ranger nature exhibits and the surrounding woodland paths."
+    "description": "Explore Urban Park Ranger nature exhibits and the surrounding woodland paths.",
+    "source_title": "NYC Parks — Crotona Nature Center",
+    "source_url": "https://www.nycgovparks.org/parks/crotona-park/facilities/naturecenters",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X010_3",
@@ -1941,10 +2469,13 @@
     "title": "Southern Boulevard Cafe & Lunch",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 35,
     "walk_mins": 6,
-    "description": "Pick up Caribbean or Latin lunch plates and coffee along Southern Boulevard."
+    "description": "Pick up Caribbean or Latin lunch plates and coffee along Southern Boulevard.",
+    "source_title": "Southern Boulevard BID — District Info",
+    "source_url": "https://www.southernboulevardbid.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X126_1",
@@ -1955,7 +2486,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Walk the East River meadows with views of both the Whitestone and Throgs Neck bridges."
+    "description": "Walk the East River meadows with views of both the Whitestone and Throgs Neck bridges.",
+    "source_title": "NYC Parks — Ferry Point Park",
+    "source_url": "https://nycgovparks.org/parks/ferry-point-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X126_2",
@@ -1966,7 +2500,10 @@
     "cost_label": "$5.00",
     "duration_mins": 40,
     "walk_mins": 4,
-    "description": "Catch the ferry at Ferry Point Park for a scenic East River ride to Manhattan."
+    "description": "Catch the ferry at Ferry Point Park for a scenic East River ride to Manhattan.",
+    "source_title": "NYC Ferry — Soundview Route",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/soundview/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X126_3",
@@ -1974,10 +2511,13 @@
     "title": "East Tremont Avenue Cafe & Snack",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 14,
-    "description": "Grab coffee, pizza, or sandwiches along East Tremont Avenue in Throggs Neck."
+    "description": "Grab coffee, pizza, or sandwiches along East Tremont Avenue in Throggs Neck.",
+    "source_title": "Throggs Neck BID — Neighborhood Guide",
+    "source_url": "https://www.throggsneckbid.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X336_1",
@@ -1988,7 +2528,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 0,
-    "description": "Walk out onto the river pier and shaded lawns along the Bronx River estuary."
+    "description": "Walk out onto the river pier and shaded lawns along the Bronx River estuary.",
+    "source_title": "Bronx River Alliance — Hunts Point Riverside Park",
+    "source_url": "https://bronxriver.org/place/hunts-point-riverside-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X336_2",
@@ -1999,7 +2542,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 12,
-    "description": "Follow the Bronx River Greenway upstream to Concrete Plant Park."
+    "description": "Follow the Bronx River Greenway upstream to Concrete Plant Park.",
+    "source_title": "Bronx River Alliance — Greenway Map",
+    "source_url": "https://bronxriver.org/greenway",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X336_3",
@@ -2007,10 +2553,13 @@
     "title": "Garrison Avenue Bakery & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 11,
-    "cost_label": "$8–$14",
+    "cost_label": "Estimated ~$8–$14",
     "duration_mins": 30,
     "walk_mins": 8,
-    "description": "Grab coffee and pastries near Hunts Point Avenue."
+    "description": "Grab coffee and pastries near Hunts Point Avenue.",
+    "source_title": "NYC Tourism — The Bronx Neighborhood Guides",
+    "source_url": "https://www.nyctourism.com/bronx/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X039_1",
@@ -2021,7 +2570,10 @@
     "cost_label": "Free",
     "duration_mins": 75,
     "walk_mins": 0,
-    "description": "Walk the crescent Long Island Sound promenade and shaded Hunter Island forest trails."
+    "description": "Walk the crescent Long Island Sound promenade and shaded Hunter Island forest trails.",
+    "source_title": "NYC Parks — Pelham Bay Park",
+    "source_url": "https://nycgovparks.org/parks/pelham-bay-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X039_2",
@@ -2029,10 +2581,13 @@
     "title": "Bartow-Pell Mansion Gardens Walk",
     "category": "Landmarks & Culture",
     "estimated_cost": 0,
-    "cost_label": "Free (Mansion tour $15)",
+    "cost_label": "Free (Grounds)",
     "duration_mins": 40,
     "walk_mins": 15,
-    "description": "Stroll the formal terraced gardens overlooking Pelham Bay."
+    "description": "Stroll the formal terraced gardens overlooking Pelham Bay.",
+    "source_title": "Bartow-Pell Mansion Museum — Visit",
+    "source_url": "https://www.bpmm.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X039_3",
@@ -2040,10 +2595,13 @@
     "title": "City Island Avenue Seafood or Snack Stop",
     "category": "Dining",
     "estimated_cost": 25,
-    "cost_label": "$18–$32",
+    "cost_label": "Estimated ~$18–$32",
     "duration_mins": 50,
     "walk_mins": 15,
-    "description": "Head across the City Island Bridge for classic fried shrimp, clam chowder, or ice cream."
+    "description": "Head across the City Island Bridge for classic seafood or ice cream.",
+    "source_title": "NYC Tourism — City Island Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/bronx/city-island/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X118_1",
@@ -2054,7 +2612,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Walk the meadow and riverside trails where the Bronx River opens into the East River."
+    "description": "Walk the meadow and riverside trails where the Bronx River opens into the East River.",
+    "source_title": "NYC Parks — Soundview Park",
+    "source_url": "https://nycgovparks.org/parks/soundview-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X118_2",
@@ -2065,7 +2626,10 @@
     "cost_label": "$5.00",
     "duration_mins": 45,
     "walk_mins": 5,
-    "description": "Board at the Clason Point/Soundview ferry landing for views of the Whitestone Bridge."
+    "description": "Board at the Clason Point/Soundview ferry landing for views of the Whitestone Bridge.",
+    "source_title": "NYC Ferry — Soundview Landing",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/soundview/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X118_3",
@@ -2073,10 +2637,13 @@
     "title": "Soundview Avenue Deli & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 9,
-    "description": "Pick up sandwiches, empanadas, and coffee along Soundview Avenue."
+    "description": "Pick up sandwiches, empanadas, and coffee along Soundview Avenue.",
+    "source_title": "NYC SBS — Neighborhood Commercial Corridors",
+    "source_url": "https://www.nyc.gov/site/sbs/neighborhoods/neighborhoods.page",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X092_1",
@@ -2087,18 +2654,24 @@
     "cost_label": "Free",
     "duration_mins": 70,
     "walk_mins": 0,
-    "description": "Follow lakeside boardwalks and wooded Putnam Trail paths through NYC's third-largest park."
+    "description": "Follow lakeside boardwalks and wooded Putnam Trail paths through Van Cortlandt Park.",
+    "source_title": "Van Cortlandt Park Alliance — Trails",
+    "source_url": "https://vancortlandt.org/explore/trails/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X092_2",
     "park_id": "X092",
-    "title": "Van Cortlandt House Museum Exterior & Herb Garden",
+    "title": "Van Cortlandt House Museum & Herb Garden",
     "category": "Landmarks & Culture",
     "estimated_cost": 5,
     "cost_label": "$5 (Grounds free)",
     "duration_mins": 35,
     "walk_mins": 4,
-    "description": "Visit the Bronx's oldest surviving building, constructed in 1748."
+    "description": "Visit the Bronx's oldest surviving building, constructed in 1748.",
+    "source_title": "Van Cortlandt House Museum — Visit",
+    "source_url": "https://www.vchm.org/visit.html",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X092_3",
@@ -2106,10 +2679,13 @@
     "title": "Broadway & West 242nd St Diner or Cafe",
     "category": "Food & Coffee",
     "estimated_cost": 15,
-    "cost_label": "$10–$20",
+    "cost_label": "Estimated ~$10–$20",
     "duration_mins": 40,
     "walk_mins": 5,
-    "description": "Grab coffee, bagels, or lunch right by the 242nd Street terminus."
+    "description": "Grab coffee, bagels, or lunch right by the 242nd Street terminus.",
+    "source_title": "Kingsbridge BID — Neighborhood Info",
+    "source_url": "https://www.kingsbridgebid.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X209_1",
@@ -2120,7 +2696,10 @@
     "cost_label": "$10 (Free Thursdays)",
     "duration_mins": 80,
     "walk_mins": 0,
-    "description": "Explore terraced gardens and the iconic Pergola overlooking the Hudson River cliffs."
+    "description": "Explore terraced gardens and the iconic Pergola overlooking the Hudson River cliffs.",
+    "source_title": "Wave Hill — Hours & Admission",
+    "source_url": "https://www.wavehill.org/visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X209_2",
@@ -2128,10 +2707,13 @@
     "title": "The Cafe at Wave Hill House Terrace",
     "category": "Food & Coffee",
     "estimated_cost": 16,
-    "cost_label": "$12–$20",
+    "cost_label": "Estimated ~$12–$20",
     "duration_mins": 35,
     "walk_mins": 1,
-    "description": "Enjoy tea, pastries, or seasonal sandwiches inside Wave Hill House."
+    "description": "Enjoy tea, pastries, or seasonal sandwiches inside Wave Hill House.",
+    "source_title": "Wave Hill — Dining & Cafe",
+    "source_url": "https://www.wavehill.org/visit/dining",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X209_3",
@@ -2142,7 +2724,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 4,
-    "description": "Walk tree-canopied Palisade and Independence Avenues in the Riverdale Historic District."
+    "description": "Walk tree-canopied Palisade and Independence Avenues in the Riverdale Historic District.",
+    "source_title": "NYC Landmarks Preservation Commission — Riverdale",
+    "source_url": "https://www.nyc.gov/site/lpc/designations/historic-districts.page",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B385_1",
@@ -2153,7 +2738,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Walk the wooden pier and restored tidal wetland bridge facing Midtown Manhattan."
+    "description": "Walk the wooden pier and restored tidal wetland bridge facing Midtown Manhattan.",
+    "source_title": "Friends of WNYC Transmitter Park — Visit",
+    "source_url": "https://transmitterpark.org/visit/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B385_2",
@@ -2161,10 +2749,13 @@
     "title": "Greenpoint Ave Bakery & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 3,
-    "description": "Pick up Polish paczki, croissants, and espresso along Greenpoint or Franklin Avenue."
+    "description": "Pick up Polish paczki, croissants, and espresso along Greenpoint or Franklin Avenue.",
+    "source_title": "NYC Tourism — Greenpoint Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/greenpoint/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B385_3",
@@ -2175,7 +2766,10 @@
     "cost_label": "$5.00",
     "duration_mins": 30,
     "walk_mins": 4,
-    "description": "Hop on the East River ferry right next door at India Street."
+    "description": "Hop on the East River ferry right next door at India Street.",
+    "source_title": "NYC Ferry — Greenpoint Landing",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/east-river/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X147A_1",
@@ -2186,7 +2780,10 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Stroll the riverside paths and arched pedestrian bridges along the Bronx River."
+    "description": "Stroll the riverside paths and arched pedestrian bridges along the Bronx River.",
+    "source_title": "Bronx River Alliance — Starlight Park",
+    "source_url": "https://bronxriver.org/place/starlight-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X147A_2",
@@ -2197,7 +2794,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 8,
-    "description": "Follow the greenway north to see the waterfall rapids near East 180th Street."
+    "description": "Follow the greenway north to see the waterfall rapids near East 180th Street.",
+    "source_title": "Bronx River Alliance — West Farms Rapids",
+    "source_url": "https://bronxriver.org/place/west-farms-rapids",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_X147A_3",
@@ -2205,10 +2805,13 @@
     "title": "East 174th Street Cafe & Empanadas",
     "category": "Food & Coffee",
     "estimated_cost": 11,
-    "cost_label": "$7–$14",
+    "cost_label": "Estimated ~$7–$14",
     "duration_mins": 30,
     "walk_mins": 5,
-    "description": "Grab coffee and warm empanadas near the 174th Street subway station."
+    "description": "Grab coffee and warm empanadas near the 174th Street subway station.",
+    "source_title": "NYC Tourism — The Bronx Neighborhood Guides",
+    "source_url": "https://www.nyctourism.com/bronx/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_GANTRY_1",
@@ -2219,7 +2822,10 @@
     "cost_label": "Free",
     "duration_mins": 50,
     "walk_mins": 0,
-    "description": "Walk the four riverside piers for iconic Midtown Manhattan and United Nations views."
+    "description": "Walk the four riverside piers for iconic Midtown Manhattan and United Nations views.",
+    "source_title": "NYS Parks — Gantry Plaza State Park",
+    "source_url": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_GANTRY_2",
@@ -2227,10 +2833,13 @@
     "title": "Center Boulevard Espresso & Croissant",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 30,
     "walk_mins": 2,
-    "description": "Grab coffee and baked goods right across from the park on Center Boulevard."
+    "description": "Grab coffee and baked goods right across from the park on Center Boulevard.",
+    "source_title": "Long Island City Partnership — Neighborhood Guide",
+    "source_url": "https://www.longislandcityqueens.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_GANTRY_3",
@@ -2241,7 +2850,10 @@
     "cost_label": "$10 (Free for NYC residents)",
     "duration_mins": 75,
     "walk_mins": 14,
-    "description": "Walk east to Jackson Avenue to explore contemporary art exhibitions."
+    "description": "Walk east to Jackson Avenue to explore contemporary art exhibitions.",
+    "source_title": "MoMA PS1 — Plan Your Visit",
+    "source_url": "https://www.momaps1.org/visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_MARSHA_1",
@@ -2252,18 +2864,24 @@
     "cost_label": "Free",
     "duration_mins": 40,
     "walk_mins": 0,
-    "description": "Enjoy unobstructed East River and Midtown skyline views from the Kent Avenue shoreline."
+    "description": "Enjoy unobstructed East River and Midtown skyline views from the Kent Avenue shoreline.",
+    "source_title": "NYS Parks — Marsha P. Johnson State Park",
+    "source_url": "https://parks.ny.gov/visit/state-parks/marsha-p-johnson-state-park-east-river-state-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_MARSHA_2",
     "park_id": "EXT_MARSHA",
-    "title": "Smorgasburg / Wythe Avenue Food & Coffee",
+    "title": "Wythe Avenue Cafe & Street Food Bite",
     "category": "Food & Coffee",
     "estimated_cost": 16,
-    "cost_label": "$12–$22",
+    "cost_label": "Estimated ~$12–$22",
     "duration_mins": 40,
     "walk_mins": 2,
-    "description": "Sample local street food vendors on Saturdays or nearby Wythe Avenue cafes daily."
+    "description": "Sample local cafes along Wythe Avenue or weekend food markets right next door.",
+    "source_title": "NYC Tourism — Williamsburg Neighborhood Guide",
+    "source_url": "https://www.nyctourism.com/brooklyn/williamsburg/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_MARSHA_3",
@@ -2274,7 +2892,10 @@
     "cost_label": "$5.00",
     "duration_mins": 30,
     "walk_mins": 2,
-    "description": "Board at the North Williamsburg landing right next to the park."
+    "description": "Board at the North Williamsburg landing right next to the park.",
+    "source_title": "NYC Ferry — North Williamsburg Landing",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/east-river/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_FOUR_FREEDOMS_1",
@@ -2285,7 +2906,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk between rows of linden trees to Louis Kahn's granite monument with 360-degree river views."
+    "description": "Walk between rows of linden trees to Louis Kahn's granite monument with 360-degree river views.",
+    "source_title": "Four Freedoms Park Conservancy — Visit",
+    "source_url": "https://www.fdrfourfreedomspark.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_FOUR_FREEDOMS_2",
@@ -2296,18 +2920,24 @@
     "cost_label": "Free",
     "duration_mins": 25,
     "walk_mins": 2,
-    "description": "View the landmarked Gothic Revival Renwick Ruin just north of the memorial."
+    "description": "View the landmarked Gothic Revival Renwick Ruin just north of the memorial.",
+    "source_title": "RIOC — Southpoint Park",
+    "source_url": "https://rioc.ny.gov/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_FOUR_FREEDOMS_3",
     "park_id": "EXT_FOUR_FREEDOMS",
-    "title": "Main Street Roosevelt Island Cafe & Tram Ride",
+    "title": "Main Street Roosevelt Island Cafe Stop",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 45,
     "walk_mins": 10,
-    "description": "Grab coffee on Main Street before taking the aerial tram or ferry back."
+    "description": "Grab coffee and pastries on Main Street before taking the aerial tram or ferry back.",
+    "source_title": "NYC Tourism — Roosevelt Island Guide",
+    "source_url": "https://www.nyctourism.com/manhattan/roosevelt-island/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_LITTLE_ISLAND_1",
@@ -2318,7 +2948,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Climb the tulip-shaped concrete hills above the Hudson River for Lower Manhattan views."
+    "description": "Climb the tulip-shaped concrete hills above the Hudson River for Lower Manhattan views.",
+    "source_title": "Little Island — Explore the Landscape",
+    "source_url": "https://littleisland.org/explore-the-landscape/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_LITTLE_ISLAND_2",
@@ -2326,10 +2959,13 @@
     "title": "Pier 57 Rooftop Park & Market 57 Food Hall",
     "category": "Food & Coffee",
     "estimated_cost": 16,
-    "cost_label": "$12–$20",
+    "cost_label": "Estimated ~$12–$20",
     "duration_mins": 45,
     "walk_mins": 2,
-    "description": "Visit the free 2-acre rooftop park and grab local bites right next door at Pier 57."
+    "description": "Visit the free 2-acre rooftop park and grab local bites right next door at Pier 57.",
+    "source_title": "Hudson River Park — Pier 57",
+    "source_url": "https://hudsonriverpark.org/locations/pier-57/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_LITTLE_ISLAND_3",
@@ -2340,7 +2976,10 @@
     "cost_label": "$30 (Free Friday evenings)",
     "duration_mins": 75,
     "walk_mins": 4,
-    "description": "Explore American art and outdoor sculpture terraces across from Gansevoort Street."
+    "description": "Explore American art and outdoor sculpture terraces across from Gansevoort Street.",
+    "source_title": "Whitney Museum — Plan Your Visit",
+    "source_url": "https://whitney.org/visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_DOMINO_1",
@@ -2351,7 +2990,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 0,
-    "description": "Walk the elevated industrial walkway and riverfront esplanade beside the Domino Sugar Refinery."
+    "description": "Walk the elevated industrial walkway and riverfront esplanade beside the Domino Sugar Refinery.",
+    "source_title": "Domino Park — Plan Your Visit",
+    "source_url": "https://www.dominopark.com/plan-your-visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_DOMINO_2",
@@ -2359,10 +3001,13 @@
     "title": "Park Taco Stand & Cold Drink",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 30,
     "walk_mins": 1,
-    "description": "Grab tacos and agua fresca right inside the park overlooking the East River."
+    "description": "Grab tacos and agua fresca right inside the park overlooking the East River.",
+    "source_title": "Domino Park — Food & Drink",
+    "source_url": "https://www.dominopark.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_DOMINO_3",
@@ -2373,7 +3018,10 @@
     "cost_label": "$5.00",
     "duration_mins": 30,
     "walk_mins": 3,
-    "description": "Board at the South Williamsburg ferry landing just south of the bridge."
+    "description": "Board at the South Williamsburg ferry landing just south of the bridge.",
+    "source_title": "NYC Ferry — South Williamsburg Landing",
+    "source_url": "https://www.ferry.nyc/routes-and-schedules/east-river/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_GOVERNORS_1",
@@ -2384,7 +3032,10 @@
     "cost_label": "Free",
     "duration_mins": 75,
     "walk_mins": 0,
-    "description": "Climb 70-foot Outlook Hill for harbor views of the Statue of Liberty and Lower Manhattan."
+    "description": "Climb 70-foot Outlook Hill for harbor views of the Statue of Liberty and Lower Manhattan.",
+    "source_title": "Trust for Governors Island — The Park",
+    "source_url": "https://www.govisland.com/the-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_GOVERNORS_2",
@@ -2395,7 +3046,10 @@
     "cost_label": "$5.00 (Free Sat/Sun mornings)",
     "duration_mins": 30,
     "walk_mins": 10,
-    "description": "Cross New York Harbor from Battery Maritime Building or Brooklyn Bridge Park Pier 6."
+    "description": "Cross New York Harbor from Battery Maritime Building or Brooklyn Bridge Park Pier 6.",
+    "source_title": "Trust for Governors Island — Ferry Schedule & Fares",
+    "source_url": "https://www.govisland.com/plan-your-visit/ferry",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_GOVERNORS_3",
@@ -2403,10 +3057,13 @@
     "title": "Liggett Terrace Food Trucks & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 16,
-    "cost_label": "$12–$20",
+    "cost_label": "Estimated ~$12–$20",
     "duration_mins": 40,
     "walk_mins": 5,
-    "description": "Pick up food truck tacos, crepes, or iced coffee in the central courtyard."
+    "description": "Pick up food truck tacos, crepes, or iced coffee in the central courtyard.",
+    "source_title": "Trust for Governors Island — Food & Drink",
+    "source_url": "https://www.govisland.com/things-to-do/food",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_SHIRLEY_1",
@@ -2417,7 +3074,10 @@
     "cost_label": "Free",
     "duration_mins": 70,
     "walk_mins": 0,
-    "description": "Hike the 130-foot coastal hills for 360-degree views of Jamaica Bay and the Manhattan skyline."
+    "description": "Hike the 130-foot coastal hills for 360-degree views of Jamaica Bay and the Manhattan skyline.",
+    "source_title": "NYS Parks — Shirley Chisholm State Park",
+    "source_url": "https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_SHIRLEY_2",
@@ -2428,7 +3088,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 2,
-    "description": "Borrow a complimentary bike from the park's seasonal Bike Library to ride the coastal paths."
+    "description": "Borrow a complimentary bike from the park's seasonal Bike Library to ride the coastal paths.",
+    "source_title": "NYS Parks — Shirley Chisholm Bike Library",
+    "source_url": "https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_SHIRLEY_3",
@@ -2436,10 +3099,13 @@
     "title": "Gateway Center Cafe & Snack Stop",
     "category": "Food & Coffee",
     "estimated_cost": 14,
-    "cost_label": "$10–$18",
+    "cost_label": "Estimated ~$10–$18",
     "duration_mins": 35,
     "walk_mins": 12,
-    "description": "Grab coffee or a casual lunch across the Jamaica Bay Greenway at Gateway Center."
+    "description": "Grab coffee or a casual lunch across the Jamaica Bay Greenway at Gateway Center.",
+    "source_title": "NYC Parks — Jamaica Bay Greenway",
+    "source_url": "https://www.nycgovparks.org/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_WADSWORTH_1",
@@ -2450,7 +3116,10 @@
     "cost_label": "Free",
     "duration_mins": 60,
     "walk_mins": 0,
-    "description": "Walk the 19th-century coastal fortifications right beside the Verrazzano-Narrows Bridge."
+    "description": "Walk the 19th-century coastal fortifications right beside the Verrazzano-Narrows Bridge.",
+    "source_title": "National Park Service — Fort Wadsworth",
+    "source_url": "https://www.nps.gov/places/000/fort-wadsworth.htm",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_WADSWORTH_2",
@@ -2461,7 +3130,10 @@
     "cost_label": "Free",
     "duration_mins": 45,
     "walk_mins": 10,
-    "description": "Follow the FDR Boardwalk south along Lower New York Bay."
+    "description": "Follow the FDR Boardwalk south along Lower New York Bay.",
+    "source_title": "NYC Parks — Franklin D. Roosevelt Boardwalk and Beach",
+    "source_url": "https://www.nycgovparks.org/parks/fdr-boardwalk-and-beach",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_EXT_WADSWORTH_3",
@@ -2469,10 +3141,13 @@
     "title": "New York Avenue Italian Bakery & Espresso",
     "category": "Food & Coffee",
     "estimated_cost": 12,
-    "cost_label": "$8–$15",
+    "cost_label": "Estimated ~$8–$15",
     "duration_mins": 30,
     "walk_mins": 6,
-    "description": "Stop at a local Rosebank bakery for cannoli, sfogliatelle, and espresso."
+    "description": "Stop at a local Rosebank bakery for cannoli, sfogliatelle, and espresso.",
+    "source_title": "Visit Staten Island — North Shore Guide",
+    "source_url": "https://www.visitstatenisland.com/",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B401_1",
@@ -2483,7 +3158,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 0,
-    "description": "Look across the East River at Lower Manhattan and the Williamsburg Bridge from the historic ferry site."
+    "description": "Look across the East River at Lower Manhattan and the Williamsburg Bridge from the historic ferry site.",
+    "source_title": "NYC Parks — Grand Ferry Park",
+    "source_url": "https://www.nycgovparks.org/parks/grand-ferry-park",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B401_2",
@@ -2494,7 +3172,10 @@
     "cost_label": "Free",
     "duration_mins": 35,
     "walk_mins": 3,
-    "description": "Walk two blocks south along River Street into Domino Park."
+    "description": "Walk two blocks south along River Street into Domino Park.",
+    "source_title": "Domino Park — Plan Your Visit",
+    "source_url": "https://www.dominopark.com/plan-your-visit",
+    "checked_on": "2026-12-14"
   },
   {
     "activity_id": "act_B401_3",
@@ -2502,8 +3183,15 @@
     "title": "Grand Street Bakery & Coffee",
     "category": "Food & Coffee",
     "estimated_cost": 13,
-    "cost_label": "$9–$16",
+    "cost_label": "Estimated ~$9–$16",
     "duration_mins": 30,
+    "walk_mins": 4,
+    "description": "Grab coffee and pastries walking east up Grand Street in Williamsburg.",
+    "source_title": "Grand Street BID — District Directory",
+    "source_url": "https://www.grandstreetbk.org/",
+    "checked_on": "2026-12-14"
+  }
+]
     "walk_mins": 4,
     "description": "Grab coffee and pastries walking east up Grand Street in Williamsburg."
   }
