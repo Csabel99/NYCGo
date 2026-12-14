@@ -1,0 +1,57 @@
+[
+  {
+    "activity_id": "act_q471_1",
+    "park_id": "Q471",
+    "title": "Hunter's Point South Kayak Launch & Pier Walk",
+    "category": "Waterfront & Outdoors",
+    "estimated_cost": 0,
+    "cost_label": "Free",
+    "duration_mins": 45,
+    "walk_mins": 4,
+    "description": "Walk the cantilevered overlook and waterfront promenade right next to the park."
+  },
+  {
+    "activity_id": "act_q471_2",
+    "park_id": "Q471",
+    "title": "Coffee & Pastry on Vernon Blvd",
+    "category": "Food & Coffee",
+    "estimated_cost": 12,
+    "cost_label": "$10–$15",
+    "duration_mins": 30,
+    "walk_mins": 6,
+    "description": "Grab an espresso and croissant two blocks east on Vernon Boulevard."
+  },
+  {
+    "activity_id": "act_q471_3",
+    "park_id": "Q471",
+    "title": "NYC Ferry East River Scenic Ride",
+    "category": "Waterfront & Transit",
+    "estimated_cost": 4.5,
+    "cost_label": "$4.50",
+    "duration_mins": 35,
+    "walk_mins": 3,
+    "description": "Board at Hunters Point South landing for skyline views along the East River."
+  },
+  {
+    "activity_id": "act_q471_4",
+    "park_id": "Q471",
+    "title": "MoMA PS1 Contemporary Art Visit",
+    "category": "Museums & Culture",
+    "estimated_cost": 10,
+    "cost_label": "$10 (Free for NYC residents)",
+    "duration_mins": 90,
+    "walk_mins": 14,
+    "description": "Explore contemporary exhibitions in Long Island City; free for NYC residents."
+  },
+  {
+    "activity_id": "act_q471_5",
+    "park_id": "Q471",
+    "title": "Waterfront Dinner in Long Island City",
+    "category": "Dining",
+    "estimated_cost": 38,
+    "cost_label": "$30–$45",
+    "duration_mins": 75,
+    "walk_mins": 7,
+    "description": "Sit-down meal near Center Boulevard with sunset views."
+  }
+]
