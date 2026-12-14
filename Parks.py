@@ -23,8 +23,7 @@ st.html('<style>' + (ROOT / 'styles.css').read_text() + '</style>')
 
 @st.cache_data
 def load_parks(catalog_version):
-    return pd.DataFrame(json.loads((ROOT / 'data/processed/scenic_parks.json').read_text()))
-
+    return pd.DataFrame(json.loads((ROOT / 'data/processed/scenic_parks.json').read_text(encoding='utf-8')))
 
 @st.cache_data
 def photo_data(path, photo_version):
